@@ -1,5 +1,5 @@
 ObjList ol;
-Unit u;
+Obj o;
 int i;
 
 {
@@ -11,14 +11,13 @@ int i;
 
 while (true) {
 	ol = GetPlayerUnits(1, cMilitary);
-	for (i = 0; i < ol.count; i += 1) {
-		u = ol[i].AsUnit();
-		if (u.IsValid())
-			if (u.stamina >= u.maxstamina)
-				if (u.health < u.maxhealth) {
-					u.Heal(30);
-					if (!u.InHolder)
-						CreateFeedback("Heal", u);
+	for (i = ol.count - 1; i >= 0; i -= 1) {
+		o = ol[i];
+		if (o.IsAlive)
+			if (o.stamina >= o.maxstamina)
+				if (o.health < o.maxhealth) {
+					o.Heal(30);
+					CreateFeedback("Heal", o.AsUnit());
 				}
 	}
 	Sleep(5000);

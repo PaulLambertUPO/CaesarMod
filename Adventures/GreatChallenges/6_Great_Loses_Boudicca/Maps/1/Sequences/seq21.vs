@@ -4,12 +4,12 @@ str group_name;
 int i, j;
 
 attack_intervals[1] = 600000 - GetDifficulty() * 60000;
-attack_intervals[2] = 1020000 - GetDifficulty() * 120000;
-attack_intervals[3] = 1020000 - GetDifficulty() * 120000;
-attack_intervals[4] = 1440000 - GetDifficulty() * 180000;
-attack_intervals[5] = 1440000 - GetDifficulty() * 180000;
+attack_intervals[2] = 1050000 - GetDifficulty() * 120000;
+attack_intervals[3] = 1050000 - GetDifficulty() * 120000;
+attack_intervals[4] = 1500000 - GetDifficulty() * 180000;
+attack_intervals[5] = 1500000 - GetDifficulty() * 180000;
 for (i = 1; i <= 5; i += 1)
-	timers[i] = attack_intervals[i] - rand(120001);
+	timers[i] = attack_intervals[i] - rand(150001);
 
 set_names[0] = "S_RomeVillage2";
 set_names[1] = "S_RomeVillage1";
@@ -31,7 +31,7 @@ while (RomeTown.obj.player == 5) {
 		timers[i] -= 10000;
 		if (timers[i] <= 0) {
 			Hero h;
-			timers[i] = attack_intervals[i] - rand(120001);
+			timers[i] = attack_intervals[i] - rand(90001);
 			group_name = "RomanAttackers" + i;
 			SpawnGroupInHolder(group_name, "S_RomeTown");
 			h = Group(group_name + "Hero").GetObjList()[0].AsHero();

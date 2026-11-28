@@ -31,13 +31,17 @@ for (i = 0; i < 7; i += 1) {
 	obj = GetNamedObj("NO_" + n);
 	if (obj.IsEnemy(T_CalgacusArmy.GetObjList()[0])) {
 		RunAIHelper("Capture_S_Sett" + n, "siege", "T_CalgacusArmy", "S_Sett" + n);
-		while (!T_CalgacusArmy.IsEmpty() && obj.IsEnemy(T_CalgacusArmy.GetObjList()[0])) {
+		while (!T_CalgacusArmy.IsEmpty) {
+			if (!obj.IsEnemy(T_CalgacusArmy.GetObjList()[0]))
+				break;
 			if (!IsAIHelperRunning("Capture_S_Sett" + n))
 				RunAIHelper("Capture_S_Sett" + n, "siege", "T_CalgacusArmy", "S_Sett" + n);
 			Sleep(2000);
 		}
 		Sleep(60000);
 	}
+	if (T_CalgacusArmy.IsEmpty)
+		break;
 	T_CalgacusArmy.Heal(2000);
 	T_CalgacusArmy.HealStamina(10);
 }

@@ -1,7 +1,7 @@
 Obj shipyard;
 int timer;
 
-shipyard = NO_AthensShipyard.obj;
+shipyard = NO_AthensShipyard;
 
 while (true) {
 	Sleep(20000);
@@ -11,7 +11,7 @@ while (true) {
 		if (shipyard.player != 1)
 			SpawnGroup("H_Boats");
 	}
-	if (!H_Boats.IsEmpty())
+	if (!H_Boats.IsEmpty)
 		if (shipyard.player != 1)
 			H_Boats.SetCommand("unload", shipyard);
 		else

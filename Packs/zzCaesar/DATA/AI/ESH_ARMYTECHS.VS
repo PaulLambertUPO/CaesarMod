@@ -12,7 +12,7 @@ if (nRace == Carthage) {//Carthage researches are managed in ESH_BuildCarthagini
 		strTech = "Sacred Legion";
 }
 else if (nRace == Germany) {//Germany researches are mainly managed in ESH_BuildGermanArmy
-	if (rand(10) == 0)
+	if (rand(5) == 0)
 		if (set.gold >= AIVar(set.player, AIV_ExcessGold)) {
 			StrArray germanTechs;
 

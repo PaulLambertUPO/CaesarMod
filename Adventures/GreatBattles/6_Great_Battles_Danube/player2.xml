@@ -1,11 +1,11 @@
 	<playerdata
 		id="2"
-		name="Unused"
+		name="Roman allies"
 		race="Carthage"
 		AllowedRaces="All"
 		control="Computer"
 		AI=""
-		difficulty="3"
+		difficulty="0"
 		startx="0"
 		starty="0"
 		color="992"

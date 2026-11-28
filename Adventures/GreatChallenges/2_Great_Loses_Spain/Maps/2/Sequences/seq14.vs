@@ -3,7 +3,8 @@ int i;
 WaitSettlementCapture("S_OutpostDruid", 1, -1);
 
 SpawnNamed("NO_FirstDruid").SetCommand("move", AreaCenter("A_Point1"));
-NO_FirstDruid.obj.AsUnit().SetVisible(true);
+NO_FirstDruid.obj.AsUnit().SetLastAttackTime();
+NO_FirstDruid.obj.SetVisible(true);
 Sleep(4000);
 
 RunConv("FirstDruid");

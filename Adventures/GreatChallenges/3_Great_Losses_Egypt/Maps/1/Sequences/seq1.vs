@@ -157,11 +157,11 @@ while (BadGuys1.obj.player == 4) {
 			Attackers2.AddToGroup("Attackers");
 			Sleep(500);
 			ol_units = Attackers.GetObjList();
+			Sleep(500);
 			ol_units.ClearDead();
 			j = ol_units.count;
-			Sleep(500);
 			for (i = 0; i < j; i += 1)
-				if (ol_units[i].AsHero().IsValid())
+				if (ol_units[i].AsHero().IsValid)
 					ol_units[i].AsHero().SetAutocast(true);
 				else {
 					ol_units[i].AddItem("God's Gift");

@@ -16,6 +16,7 @@ DiplShareView(1, 3, true);
 DiplShareView(3, 1, true);
 
 ETemple.obj.CmdDisable("Chariot of Osiris");
+ETemple.obj.CmdDisable("Venomous revenge");
 EMarket.obj.CmdDisable("BuySlaves");
 CMarket.obj.CmdDisable("Mercenary pact");
 CMarket.obj.CmdDisable("Mercenary heal");
@@ -68,23 +69,23 @@ GiveNote("Altar of the gods.");
 Sleep(10000);
 
 //Teleports
-_PlaceEx("WatchEye", 6511, 10554, 1);
-_PlaceEx("WatchEye", 8004, 10331, 1);
-_PlaceEx("WatchEye", 9549, 10513, 1);
+_PlaceEx(cWatchEye, 6511, 10554, 1);
+_PlaceEx(cWatchEye, 8004, 10331, 1);
+_PlaceEx(cWatchEye, 9549, 10513, 1);
 
 //GodsGift
-_PlaceEx("WatchEye", 7600, 5870, 1);
-_PlaceEx("WatchEye", 7800, 5870, 1);
-_PlaceEx("WatchEye", 8000, 5870, 1);
+_PlaceEx(cWatchEye, 7600, 5870, 1);
+_PlaceEx(cWatchEye, 7800, 5870, 1);
+_PlaceEx(cWatchEye, 8000, 5870, 1);
 
 //A_AdvanceA
-_PlaceEx("WatchEye", 10571, 7040, 1);
-_PlaceEx("WatchEye", 12429, 8134, 1);
-_PlaceEx("WatchEye", 13565, 9615, 1);
-_PlaceEx("WatchEye", 13943, 12484, 1);
+_PlaceEx(cWatchEye, 10571, 7040, 1);
+_PlaceEx(cWatchEye, 12429, 8134, 1);
+_PlaceEx(cWatchEye, 13565, 9615, 1);
+_PlaceEx(cWatchEye, 13943, 12484, 1);
 
 //A_AdvanceB
-_PlaceEx("WatchEye", 5138, 6923, 1);
-_PlaceEx("WatchEye", 3847, 7813, 1);
-_PlaceEx("WatchEye", 2960, 9423, 1);
-_PlaceEx("WatchEye", 3810, 10920, 1);
+_PlaceEx(cWatchEye, 5138, 6923, 1);
+_PlaceEx(cWatchEye, 3847, 7813, 1);
+_PlaceEx(cWatchEye, 2960, 9423, 1);
+_PlaceEx(cWatchEye, 3810, 10920, 1);

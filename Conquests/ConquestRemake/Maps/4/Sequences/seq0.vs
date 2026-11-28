@@ -7,14 +7,12 @@ while (true) {
 	enemy_heroes = GetPlayerUnits(2, cHero);
 	enemy_heroes.AddList(GetPlayerUnits(3, cHero));
 	enemy_heroes.AddList(GetPlayerUnits(4, cHero));
-	enemy_heroes.ClearDead();
-	for (i = 0; i < enemy_heroes.count; i += 1) {
+	for (i = enemy_heroes.count - 1; i >= 0; i -= 1) {
 		u = enemy_heroes[i].AsUnit();
-		if (u.IsValid)
+		if (u.IsAlive)
 			if (u.inherentlevel < 24) {
 				u.SetLevel(u.inherentlevel + 1);
-				if (!u.InHolder())
-					CreateFeedback("Experience", u);
+				CreateFeedback("Experience", u);
 			}
 	}
 }

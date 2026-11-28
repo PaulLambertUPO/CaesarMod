@@ -6,7 +6,7 @@
 		coststamina="10"
 		param="foraging"
 		rollover="Foraging"
-		description="Restores the food of all units by 2 (3 for the caster's).\nIt has a 1 minute cooldown"
+		description="Restores the food of all units by 2 (3 for the caster's).\nIt has a 45 seconds cooldown"
 		key="f">
 		<src obj="Stonehenge" />
 	</cmd>
@@ -17,7 +17,7 @@
 		coststamina="20"
 		param="wisdom"
 		rollover="Wind of wisdom"
-		description="Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 25).\nIt takes 20 seconds"
+		description="Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 30).\nIt takes 20 seconds"
 		key="w">
 		<src obj="Stonehenge" />
 	</cmd>

@@ -216,7 +216,7 @@
 	<scriptobj
 		class="Obelisk1"
 		num="26"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="3"
 	slot0="Snake skin"
@@ -690,7 +690,7 @@
 	<scriptobj
 		class="Tombstone"
 		num="80"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="29169"
@@ -715,7 +715,7 @@
 	<scriptobj
 		class="Tombstone"
 		num="82"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="29356"
@@ -790,7 +790,7 @@
 	<scriptobj
 		class="Ruin_Door02"
 		num="88"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="30408"
@@ -925,7 +925,7 @@
 	<scriptobj
 		class="ScullTree"
 		num="103"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="2"
 	slot0="Ash of druid heart"
@@ -1006,7 +1006,7 @@
 	<scriptobj
 		class="Sed2"
 		num="111"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="25652"
@@ -1123,7 +1123,7 @@
 	<scriptobj
 		class="LionThrone"
 		num="123"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="2"
 	slot0="King's Belt"
@@ -1570,7 +1570,7 @@
 	<scriptobj
 		class="Sed2"
 		num="176"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="21853"
@@ -2021,7 +2021,7 @@
 	<scriptobj
 		class="FacePillar"
 		num="232"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="1"
 	slot0="Bear teeth amulet"
@@ -2081,7 +2081,7 @@
 	<scriptobj
 		class="Chest"
 		num="239"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="1"
 	slot0="Concentration stone"
@@ -2267,7 +2267,7 @@
 	<scriptobj
 		class="Sed2"
 		num="258"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="7800"
@@ -2654,7 +2654,7 @@
 	<scriptobj
 		class="Boulder"
 		num="306"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="1"
 	slot0="Belt of might"
@@ -2970,7 +2970,7 @@
 	<scriptobj
 		class="Ruin_Door02"
 		num="345"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="22574"
@@ -2981,7 +2981,7 @@
 	<scriptobj
 		class="FacePillar"
 		num="346"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="1"
 	slot0="Healing herbs"
@@ -3029,7 +3029,7 @@
 	<scriptobj
 		class="Ruin_Door01"
 		num="350"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="22400"
@@ -3084,7 +3084,7 @@
 	<scriptobj
 		class="Ruin_Door02"
 		num="355"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="22633"
@@ -3095,7 +3095,7 @@
 	<scriptobj
 		class="Ruin_Door02"
 		num="356"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="22535"
@@ -3106,7 +3106,7 @@
 	<scriptobj
 		class="Ruin_Door02"
 		num="357"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="22645"
@@ -3117,7 +3117,7 @@
 	<scriptobj
 		class="Ruin_Door02"
 		num="358"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="22677"
@@ -3436,7 +3436,7 @@
 	<scriptobj
 		class="Witch hut"
 		num="396"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="12863"
@@ -3577,7 +3577,7 @@
 	<scriptobj
 		class="Flame"
 		num="411"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="0"
 	x="16491"
@@ -3836,7 +3836,7 @@
 	<scriptobj
 		class="Obelisk2"
 		num="443"
-	player="1"
+	player="15"
 	healthperc="100"
 	inventorysize="1"
 	slot0="Snake skin"

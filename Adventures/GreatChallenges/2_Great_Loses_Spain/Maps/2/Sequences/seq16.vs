@@ -7,8 +7,8 @@ bool found = false;
 ol = T_Hidden.GetObjList();
 
 while (!found) {
-	for (i = 0; i < ol.count; i += 1)
-		if (!ObjsInSight(ol[i], cShipBattle).IsEmpty()) {
+	for (i = ol.count - 1; i >= 0; i -= 1)
+		if (!ObjsInSight(ol[i], cShipBattle).IsEmpty) {
 			conv.Init("ShipUraa");
 			conv.SetActor("Loser", ol[i].AsUnit());
 			conv.Run();

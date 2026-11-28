@@ -11,8 +11,8 @@ while (true) {
 		shipyard = GetNamedObj("Sh_" + i);
 		ship_name = "T_Ships" + i;
 		if (shipyard.player == 1)
-			Group(ship_name).Damage(5000);
-		else if (shipyard.health > shipyard.maxhealth / 5) {
+			Group(ship_name).Damage(500000);
+		else if (shipyard.health >= 1250) {
 			ol = SpawnGroup(ship_name);
 			ol.SetPlayer(shipyard.player);
 			for (j = ol.count - 1; j >= 0; j -= 1)

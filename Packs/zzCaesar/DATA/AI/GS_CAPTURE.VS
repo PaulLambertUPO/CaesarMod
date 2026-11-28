@@ -1,7 +1,7 @@
 //void, GAIKA gaika
 
 int aiPlayer, nSleepGS, squadState;
-bool bIsStronghold = false, bIsOutpost = false, bIsTTent = false;
+bool bIsStrongholdOrVillage = false, bIsOutpost = false, bIsGuardPost = false, bIsTTent = false;
 point gaikaCenter;
 Settlement set;
 Squad squad;
@@ -11,9 +11,14 @@ nSleepGS = AIVar(aiPlayer, AIV_Sleep_GS);
 gaikaCenter = gaika.Center;
 set = gaika.settlement;//always valid (checked in "GetGAIKAStrat.vs")
 if (set.IsStronghold)
-	bIsStronghold = true;
-else if (set.IsOutpost)
+	bIsStrongholdOrVillage = true;
+else if (set.IsVillage)
+	bIsStrongholdOrVillage = true;
+else if (set.IsOutpost) {
 	bIsOutpost = true;
+	if (set.GetCentralBuilding().IsHeirOf("GGuardPost"))
+		bIsGuardPost = true;
+}
 else if (set.IsTTent)
 	bIsTTent = true;
 
@@ -29,8 +34,10 @@ else if (set.IsTTent)
 		//evaluate the gaika army: do not wait for the rest of army if the current one is enough
 		gaika.Count(AI_STAYING, aiPlayer, ownC, allyC, enemyC, enemyHiddenC);
 		enemyC -= enemyHiddenC;
-		if (bIsStronghold)
+		if (bIsStrongholdOrVillage)//both settlement types can have walls/gates
 			enemyC -= set.GetNumSentries();
+		else if (bIsGuardPost)//this condition must stay before the outpost one otherwise it would always be overlapped since the latter is a parent
+			enemyC -= gaika.Count(AI_ENEMY, aiPlayer, "Sentry");
 		else if (bIsOutpost)
 			enemyC += gaika.Count(AI_ENEMY, aiPlayer, "Peasant");//count peasants because they contribute to the attack rate of outpost towers
 		gaika.Eval(AI_STAYING, aiPlayer, own, ally, enemy, enemy_hidden);
@@ -87,8 +94,10 @@ else if (set.IsTTent)
 
 		gaika.Count(AI_STAYING, aiPlayer, ownC, allyC, enemyC, enemyHiddenC);
 		enemyC -= enemyHiddenC;
-		if (bIsStronghold)
+		if (bIsStrongholdOrVillage)//both settlement types can have walls/gates
 			enemyC -= set.GetNumSentries();
+		else if (bIsGuardPost)//this condition must stay before the outpost one otherwise it would always be overlapped since the latter is a parent
+			enemyC -= gaika.Count(AI_ENEMY, aiPlayer, "Sentry");
 		else if (bIsOutpost)
 			enemyC += gaika.Count(AI_ENEMY, aiPlayer, "Peasant");
 		gaika.Eval(AI_STAYING, aiPlayer, own, ally, enemy, enemy_hidden);
@@ -113,14 +122,15 @@ else if (set.IsTTent)
 			if (nMaxCatapsUnits <= 0)
 				nMaxCatapsUnits = 1;
 		}
-		if (!bIsOutpost)
-			bNoCataps = true;
-		else if (enemyC <= 0)
-			bNoCataps = true;
-		else if (nMaxCatapsUnits <= 0)
-			bNoCataps = true;
+		if (bIsOutpost)
+			if (enemyC <= 0)
+				bNoCataps = true;
+			else if (nMaxCatapsUnits <= 0)
+				bNoCataps = true;
+			else
+				bNoCataps = false;
 		else
-			bNoCataps = false;
+			bNoCataps = true;
 
 		state = SS_Capture;
 		if (bIsOutpost) {

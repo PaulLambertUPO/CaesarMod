@@ -9118,7 +9118,7 @@
 	<scriptobj
 		class="BHighlander"
 		num="673"
-	Level="0"
+	Level="7"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -9132,7 +9132,7 @@
 	<scriptobj
 		class="BDruid"
 		num="674"
-	Level="0"
+	Level="14"
 	UnitFlags="131072"
 	player="1"
 	healthperc="100"
@@ -9300,8 +9300,8 @@
 	<scriptobj
 		class="BJavelineer"
 		num="689"
-	Level="0"
-	UnitFlags="131072"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9312,80 +9312,10 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="BShieldBearer"
-		num="690"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="13943"
-	y="5254"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BShieldBearer"
-		num="691"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="13957"
-	y="5277"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BShieldBearer"
-		num="692"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="13995"
-	y="5312"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BShieldBearer"
-		num="693"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="14031"
-	y="5363"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BShieldBearer"
-		num="694"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="13996"
-	y="5324"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
 		class="BJavelineer"
-		num="695"
-	Level="0"
-	UnitFlags="131072"
+		num="690"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9397,23 +9327,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="696"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="13965"
-	y="5303"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BJavelineer"
-		num="697"
-	Level="0"
-	UnitFlags="131072"
+		num="691"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9425,9 +9341,9 @@
 	dir.y="-111"/>
 	<scriptobj
 		class="BJavelineer"
-		num="698"
-	Level="0"
-	UnitFlags="131072"
+		num="692"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9439,9 +9355,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="699"
-	Level="0"
-	UnitFlags="131072"
+		num="693"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9453,9 +9369,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="700"
-	Level="0"
-	UnitFlags="131072"
+		num="694"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9467,9 +9383,9 @@
 	dir.y="-111"/>
 	<scriptobj
 		class="BHighlander"
-		num="701"
-	Level="0"
-	UnitFlags="131072"
+		num="695"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9481,23 +9397,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="702"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="13915"
-	y="5306"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BHighlander"
-		num="703"
-	Level="0"
-	UnitFlags="131072"
+		num="696"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9509,9 +9411,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="704"
-	Level="0"
-	UnitFlags="131072"
+		num="697"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9523,9 +9425,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="705"
-	Level="0"
-	UnitFlags="131072"
+		num="698"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9537,9 +9439,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="706"
-	Level="0"
-	UnitFlags="131072"
+		num="699"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9551,9 +9453,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="707"
-	Level="0"
-	UnitFlags="131072"
+		num="700"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9565,9 +9467,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="708"
-	Level="0"
-	UnitFlags="131072"
+		num="701"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9579,9 +9481,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="709"
-	Level="0"
-	UnitFlags="131072"
+		num="702"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9592,24 +9494,10 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="BShieldBearer"
-		num="710"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="14026"
-	y="5353"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
 		class="BJavelineer"
-		num="711"
-	Level="0"
-	UnitFlags="131072"
+		num="703"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9621,8 +9509,8 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="712"
-	Level="0"
+		num="704"
+	Level="7"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -9635,8 +9523,120 @@
 	dir.y="22"/>
 	<scriptobj
 		class="BHighlander"
+		num="705"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13928"
+	y="5367"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="706"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13891"
+	y="5334"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="707"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13862"
+	y="5285"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="708"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13845"
+	y="5260"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="709"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13903"
+	y="5277"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="710"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13865"
+	y="5245"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BJavelineer"
+		num="711"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13965"
+	y="5303"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="712"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13915"
+	y="5306"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
 		num="713"
-	Level="0"
+	Level="7"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -9692,7 +9692,7 @@
 	<scriptobj
 		class="BHighlander"
 		num="717"
-	Level="0"
+	Level="7"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -9845,8 +9845,8 @@
 	<scriptobj
 		class="BJavelineer"
 		num="728"
-	Level="0"
-	UnitFlags="131072"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9859,8 +9859,8 @@
 	<scriptobj
 		class="BJavelineer"
 		num="729"
-	Level="0"
-	UnitFlags="131072"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9871,24 +9871,10 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="BShieldBearer"
-		num="730"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="14047"
-	y="5389"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
 		class="BHighlander"
-		num="731"
-	Level="0"
-	UnitFlags="131072"
+		num="730"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9900,9 +9886,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="732"
-	Level="0"
-	UnitFlags="131072"
+		num="731"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9914,9 +9900,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="733"
-	Level="0"
-	UnitFlags="131072"
+		num="732"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9928,9 +9914,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="734"
-	Level="0"
-	UnitFlags="131072"
+		num="733"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9942,9 +9928,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="735"
-	Level="0"
-	UnitFlags="131072"
+		num="734"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9956,9 +9942,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="736"
-	Level="0"
-	UnitFlags="131072"
+		num="735"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9970,9 +9956,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="737"
-	Level="0"
-	UnitFlags="131072"
+		num="736"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9984,9 +9970,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="738"
-	Level="0"
-	UnitFlags="131072"
+		num="737"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -9998,9 +9984,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="739"
-	Level="0"
-	UnitFlags="131072"
+		num="738"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10012,9 +9998,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BHighlander"
-		num="740"
-	Level="0"
-	UnitFlags="131072"
+		num="739"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10026,14 +10012,14 @@
 	dir.y="1"/>
 	<scriptobj
 		class="GHeroWoman"
-		num="741"
+		num="740"
 	hsAdministration="0"
 	hsTeamAttack="10"
 	hsBattleCry="0"
-	hsAssault="0"
+	hsAssault="5"
 	hsEuphoria="0"
 	display_name="Boudicca"
-	Level="9"
+	Level="14"
 	UnitFlags="393216"
 	Icon="gameres/icons/boadicea.bmp"
 	player="1"
@@ -10046,10 +10032,66 @@
 	dir.x="152"
 	dir.y="-66"/>
 	<scriptobj
-		class="BJavelineer"
+		class="BHighlander"
+		num="741"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="14020"
+	y="5470"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
 		num="742"
-	Level="0"
-	UnitFlags="131072"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="14052"
+	y="5491"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="743"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="14078"
+	y="5529"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BHighlander"
+		num="744"
+	Level="7"
+	UnitFlags="393216"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="13923"
+	y="5384"
+	flags="0xA8400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="BJavelineer"
+		num="745"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10061,9 +10103,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="743"
-	Level="0"
-	UnitFlags="131072"
+		num="746"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10075,9 +10117,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="744"
-	Level="0"
-	UnitFlags="131072"
+		num="747"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10089,9 +10131,9 @@
 	dir.y="1"/>
 	<scriptobj
 		class="BJavelineer"
-		num="745"
-	Level="0"
-	UnitFlags="131072"
+		num="748"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10102,52 +10144,10 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="BShieldBearer"
-		num="746"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="14091"
-	y="5423"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BShieldBearer"
-		num="747"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="14097"
-	y="5426"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="BShieldBearer"
-		num="748"
-	Level="0"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="14103"
-	y="5428"
-	flags="0xA8400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
 		class="BHighlander"
 		num="749"
-	Level="0"
-	UnitFlags="131072"
+	Level="7"
+	UnitFlags="393216"
 	player="1"
 	healthperc="100"
 	stamina="10"
@@ -10160,7 +10160,7 @@
 	<scriptobj
 		class="BHighlander"
 		num="750"
-	Level="0"
+	Level="7"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -10185,7 +10185,7 @@
 	<scriptobj
 		class="BHighlander"
 		num="752"
-	Level="0"
+	Level="7"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -22085,11 +22085,11 @@
 			id="0"
 			player="1"
 			classoffirstbuilding="BTownhall"
-			maxpopulation="140"
+			maxpopulation="150"
 			extrasentries="0"
 			maxgold="100000"
 			maxfood="100000"
-			population="100"
+			population="140"
 			gold="10000"
 			food="6000"
 			icon=""
@@ -25170,47 +25170,37 @@
 			<obj
 				num="689"/>
 			<obj
-				num="696"/>
-			<obj
-				num="699"/>
-			<obj
-				num="709"/>
-			<obj
-				num="695"/>
-			<obj
-				num="701"/>
-			<obj
-				num="702"/>
-			<obj
-				num="703"/>
-			<obj
-				num="704"/>
-			<obj
-				num="705"/>
-			<obj
-				num="706"/>
-			<obj
-				num="707"/>
-			<obj
-				num="690"/>
-			<obj
-				num="691"/>
-			<obj
-				num="692"/>
+				num="711"/>
 			<obj
 				num="693"/>
 			<obj
-				num="710"/>
+				num="702"/>
 			<obj
-				num="694"/>
+				num="690"/>
+			<obj
+				num="695"/>
+			<obj
+				num="712"/>
+			<obj
+				num="696"/>
 			<obj
 				num="697"/>
 			<obj
 				num="698"/>
 			<obj
+				num="699"/>
+			<obj
+				num="700"/>
+			<obj
+				num="691"/>
+			<obj
+				num="692"/>
+			<obj
 				num="728"/>
 			<obj
 				num="729"/>
+			<obj
+				num="730"/>
 			<obj
 				num="731"/>
 			<obj
@@ -25218,31 +25208,19 @@
 			<obj
 				num="733"/>
 			<obj
-				num="734"/>
+				num="739"/>
 			<obj
-				num="740"/>
+				num="734"/>
 			<obj
 				num="735"/>
 			<obj
-				num="736"/>
+				num="738"/>
 			<obj
-				num="739"/>
+				num="736"/>
 			<obj
 				num="737"/>
 			<obj
-				num="738"/>
-			<obj
-				num="730"/>
-			<obj
-				num="742"/>
-			<obj
-				num="743"/>
-			<obj
-				num="744"/>
-			<obj
 				num="745"/>
-			<obj
-				num="749"/>
 			<obj
 				num="746"/>
 			<obj
@@ -25250,11 +25228,33 @@
 			<obj
 				num="748"/>
 			<obj
-				num="700"/>
+				num="749"/>
+			<obj
+				num="694"/>
+			<obj
+				num="701"/>
+			<obj
+				num="703"/>
+			<obj
+				num="741"/>
+			<obj
+				num="705"/>
+			<obj
+				num="706"/>
+			<obj
+				num="707"/>
 			<obj
 				num="708"/>
 			<obj
-				num="711"/>
+				num="709"/>
+			<obj
+				num="742"/>
+			<obj
+				num="743"/>
+			<obj
+				num="744"/>
+			<obj
+				num="710"/>
 		</group>
 		<group
 			name="DungeonDruids"
@@ -27960,7 +27960,7 @@
 			<obj
 				num="717"/>
 			<obj
-				num="712"/>
+				num="704"/>
 		</group>
 		<group
 			name="IntroRomanArmy"
@@ -30996,7 +30996,7 @@
 			name="Natasha"
 			type="0">
 			<obj
-				num="741"/>
+				num="740"/>
 		</group>
 		<group
 			name="PatrolHero1"

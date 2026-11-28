@@ -50,30 +50,43 @@ if (GetConst("NoSentries") == 0) {
 
 			while (true) {
 				if (.IsBroken || plr != .player) {//kill all sentries and reset level timer and sentry class
+					//use Clear to make sure IsAlive is not called on handles that the game might give to other objects
 					if (s1.IsAlive)
 						s1.Damage(s1.health);
+					s1.Clear();
 					if (s2.IsAlive)
 						s2.Damage(s2.health);
+					s2.Clear();
 					if (s3.IsAlive)
 						s3.Damage(s3.health);
+					s3.Clear();
 					if (s4.IsAlive)
 						s4.Damage(s4.health);
+					s4.Clear();
 					if (s5.IsAlive)
 						s5.Damage(s5.health);
+					s5.Clear();
 					if (s6.IsAlive)
 						s6.Damage(s6.health);
+					s6.Clear();
 					if (s7.IsAlive)
 						s7.Damage(s7.health);
+					s7.Clear();
 					if (s8.IsAlive)
 						s8.Damage(s8.health);
+					s8.Clear();
 					if (s9.IsAlive)
 						s9.Damage(s9.health);
+					s9.Clear();
 					if (s10.IsAlive)
 						s10.Damage(s10.health);
+					s10.Clear();
 					if (s11.IsAlive)
 						s11.Damage(s11.health);
+					s11.Clear();
 					if (s12.IsAlive)
 						s12.Damage(s12.health);
+					s12.Clear();
 
 					if (set.IsIndependent)
 						return;
@@ -125,6 +138,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s1.Clear();
 						t1 -= 1;
 						if (t1 <= 0) {
 							s1 = Place(sentry_class, p1, plr).AsUnit();
@@ -150,6 +164,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s2.Clear();
 						t2 -= 1;
 						if (t2 <= 0) {
 							s2 = Place(sentry_class, p2, plr).AsUnit();
@@ -175,6 +190,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s3.Clear();
 						t3 -= 1;
 						if (t3 <= 0) {
 							s3 = Place(sentry_class, p3, plr).AsUnit();
@@ -200,6 +216,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s4.Clear();
 						t4 -= 1;
 						if (t4 <= 0) {
 							s4 = Place(sentry_class, p4, plr).AsUnit();
@@ -225,6 +242,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s5.Clear();
 						t5 -= 1;
 						if (t5 <= 0) {
 							s5 = Place(sentry_class, p5, plr).AsUnit();
@@ -250,6 +268,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s6.Clear();
 						t6 -= 1;
 						if (t6 <= 0) {
 							s6 = Place(sentry_class, p6, plr).AsUnit();
@@ -275,6 +294,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s7.Clear();
 						t7 -= 1;
 						if (t7 <= 0) {
 							s7 = Place(sentry_class, p7, plr).AsUnit();
@@ -300,6 +320,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s8.Clear();
 						t8 -= 1;
 						if (t8 <= 0) {
 							s8 = Place(sentry_class, p8, plr).AsUnit();
@@ -325,6 +346,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s9.Clear();
 						t9 -= 1;
 						if (t9 <= 0) {
 							s9 = Place(sentry_class, p9, plr).AsUnit();
@@ -350,6 +372,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s10.Clear();
 						t10 -= 1;
 						if (t10 <= 0) {
 							s10 = Place(sentry_class, p10, plr).AsUnit();
@@ -375,6 +398,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s11.Clear();
 						t11 -= 1;
 						if (t11 <= 0) {
 							s11 = Place(sentry_class, p11, plr).AsUnit();
@@ -400,6 +424,7 @@ if (GetConst("NoSentries") == 0) {
 						}
 					}
 					else {
+						s12.Clear();
 						t12 -= 1;
 						if (t12 <= 0) {
 							s12 = Place(sentry_class, p12, plr).AsUnit();

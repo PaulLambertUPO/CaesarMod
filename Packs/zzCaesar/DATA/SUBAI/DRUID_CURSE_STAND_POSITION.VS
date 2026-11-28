@@ -111,7 +111,7 @@ if (.IsValid)
 							}
 					}
 
-					.Idle(1000);
+					Sleep(1000);
 				}
 		}
 

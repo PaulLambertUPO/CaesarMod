@@ -1,7 +1,7 @@
 Hero h;
 ObjList ol;
 int i, captured_heroes, timer_first_blood;
-bool all_captured = false, first_blood = false;
+bool all_captured = false, first_blood = true;
 
 for (i = 1; i <= 5; i += 1) {
 	h = GetNamedObj("NO_PatrolHero" + i).obj.AsHero();
@@ -15,17 +15,17 @@ timer_first_blood = 900000 - GetDifficulty() * 300000;
 
 while (!all_captured) {
 	Sleep(1000);
-	if (!first_blood) {
+	if (first_blood) {
 		timer_first_blood -= 1000;
 		if (timer_first_blood <= 0) {
-			first_blood = true;
+			first_blood = false;
 			RunSequence("FirstBlood");
 		}
 	}
 	ol.ClearDead();
-	for (i = 0; i < ol.count; i += 1) {
+	for (i = ol.count - 1; i >= 0; i -= 1) {
 		h = ol[i].AsHero();
-		if (h.IsValid) {
+		if (h.IsAlive)
 			if (!h.HasArmy) {
 				Conversation conv;
 				captured_heroes += 1;
@@ -58,12 +58,11 @@ while (!all_captured) {
 					NO_5.SetPlayer(1);
 				}
 			}
-		}
 	}
 	all_captured = ol.count <= 0;
 }
 
 RemoveNote("B_Chieftains");
 
-if (!first_blood)
+if (first_blood)
 	RunSequence("FirstBlood");

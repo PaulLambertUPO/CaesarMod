@@ -66,7 +66,7 @@
 		costgold="1500"
 		execdelay="20000"
 		rollover="Wrath of Jupiter"
-		description="Allows priests to sacrifice themselves to strike the chosen unit with a non-lethal lightning, dealing up to 250 damage (40 if it is a hero).\nThe same effect also applies to the units that kill the priests"
+		description="Allows priests to sacrifice themselves to strike the chosen unit with a lightning, dealing 250 damage (40 if it is a hero).\nThe same effect also applies to the units that kill the priests, but the lightning is not lethal"
 		method="research"
 		param="ReqSet, Altar of Jupiter, default, NamePlr, Wrath of Jupiter, default">
 		<src obj="RTemple" />

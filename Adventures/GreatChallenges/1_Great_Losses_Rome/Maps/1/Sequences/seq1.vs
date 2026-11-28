@@ -30,6 +30,8 @@ for (i = 1; i <= 7; i += 1)
 
 EnvWriteInt(GetSettlement("S_OuterTown"), "SentriesLevel", 50);
 
+EnvWriteString(1, "Mercenary pact", "researched");
+
 SpawnGroupInHolder("Q_OstiaGuard", "S_Ostia");
 SpawnGroupInHolder("Q_FrontGuard1", "S_OuterTown");
 SpawnGroupInHolder("Q_FrontGuard2", "S_OuterTown");

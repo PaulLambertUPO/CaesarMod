@@ -33,7 +33,7 @@ if (!g.Explored(aiPlayer)) {
 if (!g.Revealed(aiPlayer))
 	if (!bIsStronghold)
 		if (time - g.LastSeen(aiPlayer) >= 600000)
-			enemy = 1;//expect few enemies if non-stronghold GAIKA not visited for 10 minutes
+			enemy = 1;//expect few enemies if non-stronghold GAIKA has not been visited for 10 minutes
 
 if (enemy > 0) {//add enemies from adjacent revealed GAIKAs
 	int ownSt, allySt;
@@ -64,8 +64,10 @@ if (bValidSet)
 			bCap = false;//no minimum when defending owned settlements
 	}
 	else if (bIsStronghold) {
-		if (set.IsIndependent)
-			return 1500;
+		if (set.IsIndependent) {
+			if (enemy <= 0)
+				return 1500;
+		}
 		if (bEnemySet) {
 			if (bMin)
 				nEval = 5001;

@@ -376,7 +376,7 @@
 <translationtableentry text="Ship" result="Nave da guerra" />
 <translationtableentry text="Ships" result="Navi da guerra" />
 <translationtableentry text="Rome Ship" result="Nave romana" />
-<translationtableentry text="Rome Ships" result="Nave romane" />
+<translationtableentry text="Rome Ships" result="Navi romane" />
 <translationtableentry text="Egypt Ship" result="Nave egizia" />
 <translationtableentry text="Egypt Ships" result="Navi egizie" />
 <translationtableentry text="Boat" result="Barca" />
@@ -903,7 +903,7 @@
 <translationtableentry text="Battle tactics" result="Tattiche di combattimento" />
 <translationtableentry text="Doubles the experience gained by all units at every kill" result="Raddoppia l'esperienza guadagnata da tutte le unità a ogni uccisione" />
 <translationtableentry text="Legendary Heroes" result="Eroi leggendari" />
-<translationtableentry text="Increases the health of heroes by 2 and that of Trident Warriors by 20 at every kill" result="Aumenta la salute degli eroi di 2 punti e quella dei Guerrieri di Fand di 20 a ogni uccisione" />
+<translationtableentry text="Increases the health of heroes by 2 and that of Trident Warriors by 25 at every kill" result="Aumenta la salute degli eroi di 2 punti e quella dei Guerrieri di Fand di 25 a ogni uccisione" />
 <translationtableentry text="Hire Keltill" result="Convoca Keltill" />
 <translationtableentry text="Hires the powerful Keltill, great Gaul chieftain" result="Convoca il potente Keltill, grande capitano gallico" />
 <translationtableentry text="Hire Larax" result="Convoca Eletto" />
@@ -966,7 +966,7 @@
 <translationtableentry text="Light of Horus III" result="Luce di Horus III" />
 <translationtableentry text="Makes new warriors and heroes level 6 (8 for Horus warriors)" result="Rende tutti i nuovi guerrieri ed eroi di livello 6 (8 per i guerrieri di Horus)" />
 <translationtableentry text="Divine synergy" result="Sinergia divina" />
-<translationtableentry text="Reduces new divine warriors cost to 230 gold" result="Riduce il costo dei nuovi guerrieri divini a 230 oro" />
+<translationtableentry text="Reduces new divine warriors cost to 240 gold" result="Riduce il costo dei nuovi guerrieri divini a 240 oro" />
 <translationtableentry text="Requires Cult of Anubis and Cult of Horus" result="Richiede Offerta ad Anubis e Offerta a Horus" />
 <translationtableentry text="Statue of Amon-Ra" result="Erigi statua ad Amon-Ra" />
 <translationtableentry text="Increases the maximum health of every unit by 5 for each level up" result="Aumenta la salute massima di ogni unità di 5 punti per ogni aumento di livello" />
@@ -1063,7 +1063,7 @@
 <translationtableentry text="Gambler's Day" result="Esperienza divina" />
 <translationtableentry text="Gives every warrior a 45% chance to reach the level of the enemy upon killing a more experienced one (100% in the case of non-summoned animals)" result="Fornisce a ogni guerriero una probabilità del 45% di raggiungere il livello del nemico ogni volta che ne uccide uno più esperto (100% nel caso di animali non invocati)" />
 <translationtableentry text="Gambler's Test" result="Destrezza divina" />
-<translationtableentry text="Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 10% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it)" result="Fornisce a ogni guerriero una probabilità dell'1% di uccidere all'istante un nemico meno esperto (non ha effetto sugli eroi) e una probabilità del 10% di ottenere permanentemente 1 punto di attacco bonus a ogni uccisione (gli eroi non possono ottenerlo)" />
+<translationtableentry text="Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 15% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it)" result="Fornisce a ogni guerriero una probabilità dell'1% di uccidere all'istante un nemico meno esperto (non ha effetto sugli eroi) e una probabilità del 15% di ottenere permanentemente 1 punto di attacco bonus a ogni uccisione (gli eroi non possono ottenerlo)" />
 <translationtableentry text="Gambler's Luck" result="Fortuna divina" />
 <translationtableentry text="Gives every warrior a 33% chance to completely restore the health when below 33% at every kill" result="Fornisce a ogni guerriero una probabilità del 33% di ripristinare completamente la salute quando è inferiore al 33% a ogni uccisione" />
 <translationtableentry text="Gambler's All-in" result="Tutto per tutto" />
@@ -1100,7 +1100,7 @@
 <translationtableentry text="Cloud of Plague" result="Flagello" />
 <translationtableentry text="Allows priests to sacrifice themselves to create a cloud of plague which deals 40 damage to all units periodically for about 12 seconds" result="Consente ai sacerdoti di sacrificarsi per creare una nube velenosa che infligge 40 punti di danno a tutte le unità periodicamente per circa 12 secondi" />
 <translationtableentry text="Wrath of Jupiter" result="Ira di Giove" />
-<translationtableentry text="Allows priests to sacrifice themselves to strike the chosen unit with a non-lethal lightning, dealing up to 250 damage (40 if it is a hero).\nThe same effect also applies to the units that kill the priests" result="Consente ai sacerdoti di sacrificarsi per far cadere un fulmine non letale su un'unità a scelta, infliggendole fino a 250 punti di danno (40 se è un eroe).\nLo stesso effetto si attiva anche sulle unità che uccidono i sacerdoti" />
+<translationtableentry text="Allows priests to sacrifice themselves to strike the chosen unit with a lightning, dealing 250 damage (40 if it is a hero).\nThe same effect also applies to the units that kill the priests, but the lightning is not lethal" result="Consente ai sacerdoti di sacrificarsi per far cadere un fulmine su un'unità a scelta, infliggendole 250 punti di danno (40 se è un eroe).\nLo stesso effetto si attiva anche sulle unità che uccidono i sacerdoti, ma il fulmine non è letale" />
 <translationtableentry text="Equips new warriors with a God's gift, which heals the owner at the first kill and then disappears" result="Equipaggia i nuovi guerrieri col Dono degli dei, che guarisce il possessore alla prima uccisione e poi scompare" />
 <translationtableentry text="Call Druid" result="Convoca druido" />
 <translationtableentry text="Ritual Chamber" result="Camera dei rituali" />
@@ -1250,9 +1250,9 @@
 <!-- end shipyard commands -->
 <!-- start stonehenge commands and announcements -->
 <translationtableentry text="Foraging" result="Nutrizione" />
-<translationtableentry text="Restores the food of all units by 2 (3 for the caster's).\nIt has a 1 minute cooldown" result="Ripristina i viveri di tutte le unità di 2 punti (3 per quelle del lanciatore).\nHa una ricarica di 1 minuto" />
+<translationtableentry text="Restores the food of all units by 2 (3 for the caster's).\nIt has a 45 seconds cooldown" result="Ripristina i viveri di tutte le unità di 2 punti (3 per quelle del lanciatore).\nHa una ricarica di 45 secondi" />
 <translationtableentry text="Wind of wisdom" result="Vento della saggezza" />
-<translationtableentry text="Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 25).\nIt takes 20 seconds" result="Aumenta il livello di tutte le unità di 1 punto e l'esperienza di altri 5 punti per quelle del lanciatore (fino al livello 25).\nRichiede 20 secondi" />
+<translationtableentry text="Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 30).\nIt takes 20 seconds" result="Aumenta il livello di tutte le unità di 1 punto e l'esperienza di altri 5 punti per quelle del lanciatore (fino al livello 30).\nRichiede 20 secondi" />
 <translationtableentry text="Soothing rain" result="Rituale della vitalità" />
 <translationtableentry text="Every 5 seconds restores the stamina of all units by 5 (10 for the caster's).\nIt lasts 30 seconds" result="Ogni 5 secondi ripristina l'energia di tutte le unità di 5 punti (10 per quelle del lanciatore).\nDura 30 secondi" />
 <translationtableentry text="Exhausting rain" result="Rituale dello sfinimento" />
@@ -1443,7 +1443,7 @@
 <translationtableentry text="Creates a cloud of plague that deals 40 damage to all units periodically for about 12 seconds (at the cost of life)" result="Crea una nube velenosa che infligge 40 punti di danno a tutte le unità periodicamente per circa 12 secondi (a costo della vita)" />
 <translationtableentry text="Create Cover of Mercy" result="Manto della misericordia" />
 <translationtableentry text="Creates a cloud that reduces all combat damage allies receive by 50% for about 25 seconds (at the cost of life)" result="Crea una nube protettrice che riduce del 50% il danno subìto dagli alleati per circa 25 secondi (a costo della vita)" />
-<translationtableentry text="Channels the Wrath of Jupiter to strike the target with a non-lethal lightning, dealing up to 40 damage to heroes and up to 250 to all other units (at the cost of life)" result="Incanala l'ira di Giove per colpire il bersaglio con un fulmine non letale, infliggendo fino a 40 punti di danno se è un eroe e fino a 250 a tutte le altre unità (a costo della vita)" />
+<translationtableentry text="Channels the Wrath of Jupiter to strike the target with a lightning, dealing 40 damage to heroes and 250 to all other units (at the cost of life)" result="Incanala l'ira di Giove per colpire il bersaglio con un fulmine, infliggendo 40 punti di danno se è un eroe e 250 a tutte le altre unità (a costo della vita)" />
 <translationtableentry text="Click to hurt this unit" result="Clicca per danneggiare questa unità" />
 <translationtableentry text="Transform into ghoul" result="Trasformazione in spirito" />
 <translationtableentry text="The unit transforms into a ghoul that remains under your control for about 10 seconds" result="L'unità si trasforma in uno spirito che rimane sotto il tuo controllo per circa 10 secondi" />

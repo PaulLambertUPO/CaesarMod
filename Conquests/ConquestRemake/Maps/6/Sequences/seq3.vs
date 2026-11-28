@@ -99,7 +99,7 @@ while (true) {
 		if (set4.player != 1)
 			set4.SetGold(set4.gold + 20);
 		if (set5.player != 1)
-			if (!set5.IsIndependent())
+			if (!set5.IsIndependent)
 				set5.SetGold(set5.gold + 20);
 	}
 	else if (difficulty == 2) {
@@ -110,12 +110,13 @@ while (true) {
 		if (set4.player != 1)
 			set4.SetGold(set4.gold + 50);
 		if (set5.player != 1)
-			if (!set5.IsIndependent())
+			if (!set5.IsIndependent)
 				set5.SetGold(set5.gold + 50);
 	}
-	StoneDruids.Heal(200);
 	if (set3.player != 1)
-		if (set3.player != 7)
+		if (set3.player != 7) {
+			StoneDruids.Heal(200);
 			StoneDruids.SetPlayer(set3.player + 8);
+		}
 	Sleep(2000);
 }

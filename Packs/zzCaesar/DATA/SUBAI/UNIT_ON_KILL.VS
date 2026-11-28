@@ -43,17 +43,17 @@ if (.IsValid)
 				if (.IsHeirOf("RChariot")) {
 					if (IsResearched(plr, "Roman Triumph"))
 						if (This.maxstamina < 20) {//see comments above
-						.AddBonus(0, 0, 0, 1, 0);
-						.RemoveBonus(0, 0, 0, 1, 0);
-					}
+							.AddBonus(0, 0, 0, 1, 0);
+							.RemoveBonus(0, 0, 0, 1, 0);
+						}
 				}
 				else if (.IsHeirOf("GTridentWarrior"))
 					if (IsResearched(plr, "Legendary Heroes")) {
-						.AddBonus(0, 0, 0, 20, 0);//see comments above
-						.AddBonus(0, 0, 0, -20, 0);
-						.RemoveBonus(0, 0, 0, -20, 0);
+						.AddBonus(0, 0, 0, 25, 0);//see comments above
+						.AddBonus(0, 0, 0, -25, 0);
+						.RemoveBonus(0, 0, 0, -25, 0);
 					}
-				if (rand(10) == 0)
+				if (rand(100) < 15)
 					if (IsResearched(plr, "Gambler's Test")) {
 						.AddBonus(1, 0, 0, 0, 0);
 						CreateFeedback("Frenzy", this);

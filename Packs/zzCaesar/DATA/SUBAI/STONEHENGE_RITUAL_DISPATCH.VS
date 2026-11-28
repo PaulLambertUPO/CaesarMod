@@ -21,16 +21,12 @@ if (.command == "idle") {
 
 		pt_pos = .pos;
 
-		if (.IsHeirOf("Shrine")) {
+		if (.IsHeirOf("Shrine"))
 			u_class = "LionMStonehenge";
-			i = 1 + cost / 4;
-		}
-		else {
+		else
 			u_class = "WolfStonehenge";
-			i = 1 + cost / 3;
-		}
 
-		while (i > 0) {
+		for (i = cost / 6; i >= 0; i -= 1)
 			for (j = 0; j < 10; j += 1) {
 				pt = pt_pos + RandomOffset(375);
 				if (IsPassable3x3(pt)) {
@@ -40,7 +36,5 @@ if (.command == "idle") {
 					break;
 				}
 			}
-			i -= 1;
-		}
 	}
 }

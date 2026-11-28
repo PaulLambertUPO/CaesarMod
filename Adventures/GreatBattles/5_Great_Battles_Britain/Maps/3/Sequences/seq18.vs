@@ -12,6 +12,9 @@ SetAIVar(5, AIV_UseTeleports, 0);
 set37 = GetSettlement("S_Sett37");
 set29 = GetSettlement("S_Sett29");
 
+set37.GetCentralBuilding().Research("Britain Spears");
+set29.GetCentralBuilding().Research("Britain Large Shields");
+
 bonus_gold = 10 + GetDifficulty() * 10;
 
 while (true) {

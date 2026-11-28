@@ -2,7 +2,7 @@
 
 	<properties race="RepublicanRome" />
 	<properties maxhealth="200" />
-	<properties damage="16" armor_slash="14" armor_pierce="14" />
+	<properties damage="18" armor_slash="14" armor_pierce="14" />
 	<properties speed="70" />
 	<properties unit_specials="Deflection" />
 

@@ -1,13 +1,13 @@
 int assault_interval, timer;
 
-assault_interval = 180000 - GetDifficulty() * 30000;
+assault_interval = 210000 - GetDifficulty() * 30000;
 timer = assault_interval;
 
 WaitEnvIntBetween("/En_IntroEnds", 1, 1, -1);
 
 while (true) {
-	Sleep(5000);
-	timer -= 5000;
+	Sleep(10000);
+	timer -= 10000;
 	if (timer <= 0) {
 		timer = assault_interval;
 		if (NO_GaulCentral.obj.player != 1)

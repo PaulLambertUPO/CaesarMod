@@ -63,6 +63,15 @@
 			locationx="1159"
 			locationy="3724"/>
 		<note
+			id="PelusioShipyard"
+			title="Pelusio shipyard"
+			text="As long as you own the shipyard and the town of Pelusio, you will receive naval reinforcements from Rome and Greece."
+			icon="gameres/noteicons/info.bmp"
+			map="Egypt"
+			show_on_minimap="1"
+			locationx="13111"
+			locationy="3301"/>
+		<note
 			id="DesertTribes"
 			title="Sudanese tribes"
 			text="Sudanese tribes, from the upper Nile, continually try to take the city of Memphis and arrive at the gates of Alexandria. Be careful of them because, although they cause a lot of problems for the Egyptians, they can also be very dangerous for Rome, especially if they manage to capture Memphis."

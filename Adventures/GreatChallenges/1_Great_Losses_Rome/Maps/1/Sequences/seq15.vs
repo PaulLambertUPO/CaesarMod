@@ -1,4 +1,4 @@
-int i;
+int i, spawns;
 bool broken_gate = false;
 
 GetSettlement("S_TraitorTown").AllowCapture(false);
@@ -18,10 +18,15 @@ RunConv("C_Conv4");
 NO_TraitorTown.SetPlayer(1);
 NO_TraitorVillage.SetPlayer(1);
 RemoveNote("Destroy one of the gates to Rome.");
-for (i = 5 - GetDifficulty(); i > 0; i -= 1)
-	SpawnGroupInHolder("Q_TraitorHoplites", "S_TraitorTown").RemoveFromGroup("Q_TraitorHoplites");
 NO_Traitor.SetCommand("enter", NO_TraitorTown);
 NO_TraitorAdviser.SetCommand("enter", NO_TraitorTown);
 Sleep(5000);
 NO_Traitor.Erase();
 NO_TraitorAdviser.Erase();
+spawns = 5 - GetDifficulty();
+while (true) {
+	if (NO_TraitorTown.obj.player == 1)
+		for (i = 0; i < spawns; i += 1)
+			SpawnGroupInHolder("Q_TraitorHoplites", "S_TraitorTown").RemoveFromGroup("Q_TraitorHoplites");
+	Sleep(600000);
+}

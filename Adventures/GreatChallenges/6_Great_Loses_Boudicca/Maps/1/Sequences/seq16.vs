@@ -8,13 +8,10 @@ WaitQueryCountBetween(Subtract(ClassPlayerAreaObjs(cUnit, 1, "A_SkeletonAmbush")
 	SpawnGroup("SkeletonAmbush");
 
 	ol = SkeletonGuards.GetObjList();
-	ol.ClearDead();
-	for (i = 0; i < ol.count; i += 1) {
-		u = ol[i].AsUnit();
-		if (u.IsValid) {
-			u.AddItem("Charm of Athena");
-			u.AddItem("God's Gift");
-		}
+	for (i = ol.count - 1; i >= 0; i -= 1) {
+		ol[i].AddItem("Charm of Athena");
+		ol[i].AddItem("God's Gift");
+		ol[i].AsUnit().SetSpecial(keen_sight, true);
 	}
 
 	RunAIHelper("AmbushSkeleton", "guard area", "SkeletonGuards", "A_SkeletonAmbush");

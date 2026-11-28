@@ -12,7 +12,7 @@ for (i = 2; i <= 37; i += 1) {
 		ol = SpawnGroupInHolder("T_" + set_name, set_name);
 	else
 		ol = SpawnGroup("T_" + set_name);
-	for (j = 0; j < ol.count; j += 1)
+	for (j = ol.count - 1; j >= 0; j -= 1)
 		if (ol[j].AsHero().IsValid)
 			ol[j].AsHero().SetAutocast(true);
 }

@@ -11,8 +11,8 @@ Natasha.SetCommand("attack", TalkPriest);
 Sleep(2500);
 
 CreateFeedback("Lightning3", ElectrocutedDruid.obj.AsUnit());
-ElectrocutedDruid.Damage(700);
-TalkPriest.Damage(700);
+ElectrocutedDruid.Damage(100000);
+TalkPriest.Damage(100000);
 
 WaitEmptyQuery(IntroEnemies, -1);
 

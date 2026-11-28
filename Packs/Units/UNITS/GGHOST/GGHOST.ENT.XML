@@ -74,20 +74,20 @@
 <frame idx="16" duration="1000"/>
 <frame idx="17" duration="0"/>
 </anim>
-<anim idx="13" name="idle" startstate="1" endstate="1" frames="12" duration="2220" default_duration="222" action_time="0" step="0">
+<anim idx="13" name="idle" startstate="1" endstate="1" frames="12" duration="1880" default_duration="188" action_time="0" step="0">
 <replace layer="1" image="2" offsetx="-75" offsety="-100"/>
 <replace layer="2" image="9" offsetx="-75" offsety="-100"/>
 <frame idx="1" duration="0"/>
-<frame idx="2" duration="222"/>
-<frame idx="3" duration="222"/>
-<frame idx="4" duration="222"/>
-<frame idx="5" duration="222"/>
-<frame idx="6" duration="222"/>
-<frame idx="7" duration="222"/>
-<frame idx="8" duration="222"/>
-<frame idx="9" duration="222"/>
-<frame idx="10" duration="222"/>
-<frame idx="11" duration="222"/>
+<frame idx="2" duration="188"/>
+<frame idx="3" duration="188"/>
+<frame idx="4" duration="188"/>
+<frame idx="5" duration="188"/>
+<frame idx="6" duration="188"/>
+<frame idx="7" duration="188"/>
+<frame idx="8" duration="188"/>
+<frame idx="9" duration="188"/>
+<frame idx="10" duration="188"/>
+<frame idx="11" duration="188"/>
 <frame idx="12" duration="0"/>
 </anim>
 <anim idx="17" name="resurrect" startstate="1" endstate="1" frames="34" duration="992" default_duration="31" action_time="248" step="0">

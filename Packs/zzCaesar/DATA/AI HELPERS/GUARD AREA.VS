@@ -22,7 +22,7 @@ while (true) {
 			if (u.IsAlive)
 				if (u.hero.IsDead)
 					if (AreaDistTo(u.pos, area_name) >= 525)//return to the area when too far
-						u.SetCommand("move", area_centre);
+						u.SetCommand("move", RandomPointInCircle(area_centre, 300));
 					else if (u.command == "engage") {//this check must stay before the validity one to avoid resetting the advance_aggressive command
 						if (target.IsDead)
 							target = u.BestTargetInSquadSight();//the first/new enemy sighted is marked as the main target

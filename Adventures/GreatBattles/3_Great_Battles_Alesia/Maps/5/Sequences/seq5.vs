@@ -20,4 +20,6 @@ for (w = 1; w <= waves; w += 1) {
 	}
 }
 
+Sleep(60000);
+
 EnvWriteInt("/En_AllWavesGone", 1);

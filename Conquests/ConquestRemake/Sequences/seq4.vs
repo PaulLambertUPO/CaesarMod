@@ -5,12 +5,11 @@ int i;
 
 b = NO_Town1.obj.AsBuilding();
 p = b.pos;
-p.Set(p.x, p.y - 150);
 
 b.Research("Battle tactics");
 
 for (i = 0; i < 6; i += 1) {
-	u = Place("GTridentWarrior", p, 1).AsUnit();
+	u = Place(cGTridentWarrior, p, 1).AsUnit();
 	u.SetLevel(18);
 	u.SetFeeding(false);
 	u.AddItem("Bear teeth amulet");

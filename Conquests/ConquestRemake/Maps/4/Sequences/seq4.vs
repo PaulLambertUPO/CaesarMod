@@ -1,42 +1,42 @@
-bool guard1 = false, guard2 = false, guard3 = false;
+bool to_guard_1 = true, to_guard_2 = true, to_guard_3 = true;
 
 Q_Stonehenge1.SetCommand("stand_position");
 Q_Stonehenge2.SetCommand("stand_position");
 Q_Stonehenge3.SetCommand("stand_position");
 
-while (!guard1 || !guard2 || !guard3) {
+while (to_guard_1 || to_guard_2 || to_guard_3) {
 	Sleep(2000);
-	if (!guard1)
+	if (to_guard_1)
 		if (!Union(
 					Union(
 						ClassPlayerAreaObjs(cMilitary, 1, "A_Stonehenge1"),
 						ClassPlayerAreaObjs(cMilitary, 7, "A_Stonehenge1")
 					),
 					ClassPlayerAreaObjs(cMilitary, 8, "A_Stonehenge1")
-				).IsEmpty()) {
+				).IsEmpty) {
 			RunAIHelper("Stonehenge1", "guard area", "Q_Stonehenge1", "A_Stonehenge1");
-			guard1 = true;
+			to_guard_1 = false;
 		}
-	if (!guard2)
+	if (to_guard_2)
 		if (!Union(
 					Union(
 						ClassPlayerAreaObjs(cMilitary, 1, "A_Stonehenge2"),
 						ClassPlayerAreaObjs(cMilitary, 7, "A_Stonehenge2")
 					),
 					ClassPlayerAreaObjs(cMilitary, 8, "A_Stonehenge2")
-				).IsEmpty()) {
+				).IsEmpty) {
 			RunAIHelper("Stonehenge2", "guard area", "Q_Stonehenge2", "A_Stonehenge2");
-			guard2 = true;
+			to_guard_2 = false;
 		}
-	if (!guard3)
+	if (to_guard_3)
 		if (!Union(
 					Union(
 						ClassPlayerAreaObjs(cMilitary, 1, "A_Stonehenge3"),
 						ClassPlayerAreaObjs(cMilitary, 7, "A_Stonehenge3")
 					),
 					ClassPlayerAreaObjs(cMilitary, 8, "A_Stonehenge3")
-				).IsEmpty()) {
+				).IsEmpty) {
 			RunAIHelper("Stonehenge3", "guard area", "Q_Stonehenge3", "A_Stonehenge3");
-			guard3 = true;
+			to_guard_3 = false;
 		}
 }

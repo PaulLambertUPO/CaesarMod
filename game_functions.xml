@@ -1921,11 +1921,11 @@
 <func name="Unit::SetBuilding" returns="void">
 	<param type="Building" />
 </func>
-<!-- Checks if the unit has the specified special -->
+<!-- Checks if the unit has the specified special | WARNING: if "special" is passed to the function, it returns true for heroes even if they do not have it -->
 <func name="Unit::HasSpecial" returns="bool">
 	<param type="int" /><!-- special -->
 </func>
-<!-- Checks if the unit has the "freedom" special -->
+<!-- Checks if the unit has the "freedom" special | WARNING: the function returns true for heroes even if they do not have "freedom" -->
 <func name="Unit::HasFreedom" returns="bool">
 </func>
 <!-- Gives or removes the specified special for the unit -->

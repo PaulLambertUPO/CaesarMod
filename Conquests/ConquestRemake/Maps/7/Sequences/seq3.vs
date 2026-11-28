@@ -5,19 +5,15 @@ difficulty = GetDifficulty();
 
 {
 	ObjList defenders;
-	Unit u;
 	int i;
 
 	H_Defenders.SetCommand("stand_position");
 	defenders = H_Defenders.GetObjList();
-	for (i = 0; i < defenders.count; i += 1) {
-		u = defenders[i].AsUnit();
-		if (u.IsValid) {
-			u.AddItem("Emblem of Democracy");
-			u.AddItem("Emblem of Oligarchy");
-			u.AddItem("Charm of Athena");
-			u.AddItem("Charm of Aegle");
-		}
+	for (i = defenders.count - 1; i >= 0; i -= 1) {
+		defenders[i].AddItem("Emblem of Democracy");
+		defenders[i].AddItem("Emblem of Oligarchy");
+		defenders[i].AddItem("Charm of Athena");
+		defenders[i].AddItem("Charm of Aegle");
 	}
 	H_Chariot.SetCommand("patrol", AreaCenter("A_Patrol"));
 }

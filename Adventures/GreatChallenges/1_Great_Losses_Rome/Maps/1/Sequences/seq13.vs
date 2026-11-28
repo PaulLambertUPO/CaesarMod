@@ -23,7 +23,7 @@ while (true) {
 		Sleep(120000 - difficulty * 60000);
 		SpawnGroup("Q_ReinforcementBoat");
 		Q_ReinforcementBoat.SetCommand("move", AreaCenter("A_BoatDest"));
-		WaitQueryCountBetween(ClassPlayerAreaObjs(cShipL, 7, "A_ShipArrival"), 1, -1, 15000);
+		WaitNonEmptyQuery(ClassPlayerAreaObjs(cShipL, 7, "A_ShipArrival"), 15000);
 		Sleep(5000);
 		SpawnGroup("Q_OstiaReinforcementRome");
 		Q_OstiaReinforcementRome.SetPlayer(4);
@@ -49,14 +49,14 @@ while (true) {
 		}
 		Sleep(5000);
 		Q_ReinforcementBoat.SetCommand("move", AreaCenter("A_BoatFinalRun"));
-		WaitQueryCountBetween(ClassPlayerAreaObjs(cShipL, 7, "A_BoatFinalRun"), 1, -1, 15000);
+		WaitNonEmptyQuery(ClassPlayerAreaObjs(cShipL, 7, "A_BoatFinalRun"), 15000);
 		Q_ReinforcementBoat.Erase();
 	}
 	else {
 		Sleep(difficulty * 60000);
 		SpawnGroup("Q_ReinforcementBoat");
 		Q_ReinforcementBoat.SetCommand("move", AreaCenter("A_BoatDest"));
-		WaitQueryCountBetween(ClassPlayerAreaObjs(cShipL, 7, "A_ShipArrival"), 1, -1, 15000);
+		WaitNonEmptyQuery(ClassPlayerAreaObjs(cShipL, 7, "A_ShipArrival"), 15000);
 		Sleep(5000);
 		r = rand(100);
 		if (r < 40) {
@@ -79,7 +79,7 @@ while (true) {
 		}
 		Sleep(5000);
 		Q_ReinforcementBoat.SetCommand("move", AreaCenter("A_BoatFinalRun"));
-		WaitQueryCountBetween(ClassPlayerAreaObjs(cShipL, 7, "A_BoatFinalRun"), 1, -1, 15000);
+		WaitNonEmptyQuery(ClassPlayerAreaObjs(cShipL, 7, "A_BoatFinalRun"), 15000);
 		Q_ReinforcementBoat.Erase();
 	}
 }

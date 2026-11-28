@@ -20,7 +20,7 @@
 		queueicon="gameres/icons/upgrades/cult of Osiris.bmp"
 		researchcommand="yes"
 		groupverifier="data/subai/research_verify.vs"
-		costgold="3000"
+		costgold="2500"
 		execdelay="30000"
 		rollover="Cult of Osiris"
 		description="Makes new priests level 10"

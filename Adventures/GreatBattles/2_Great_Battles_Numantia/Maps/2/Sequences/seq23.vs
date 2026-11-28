@@ -3,16 +3,14 @@ Conversation conv;
 int i, r;
 bool i_flag = false, c_flag = false;
 
-for (i = 1; i <= 40; i += 1)
-	if (GetSettlement("S_" + i).IsOutpost)
-		outposts.Add(GetNamedObj("NO_" + i));
+outposts = GetSettlements(cOutpost, 0);
 
 while (outposts.count > 0) {
-	for (i = 0; i < outposts.count; i += 1) {
+	for (i = outposts.count - 1; i >= 0; i -= 1) {
 		if (outposts[i].player == 1) {
 			if (outposts[i].IsHeirOf("IOutpost")) {
 				r += 1;
-				SpawnGroupInHolder("B_Prisoners" + r, outposts[i].AsBuilding().settlement.name);
+				SpawnGroupInHolder("B_Prisoners" + r, outposts[i]);
 				if (!i_flag) {
 					conv.Init("FreePrisoners");
 					conv.SetActor("Prisoner", Group("B_Prisoners" + r).GetObjList()[0].AsUnit());
@@ -21,8 +19,8 @@ while (outposts.count > 0) {
 				}
 			}
 			else if (outposts[i].IsHeirOf("COutpost")) {
-				GetNamedObj("CH_" + outposts[i].name).obj.AsItemHolder().AddItem("Healing water");
-				SpawnGroupInHolder("B_Camel", outposts[i].AsBuilding().settlement.name);
+				GetNamedObj("CH_" + outposts[i].name).obj.AddItem("Healing water");
+				SpawnGroupInHolder("B_Camel", outposts[i]);
 				if (!c_flag) {
 					conv.Init("FreshFood");
 					conv.SetActor("Camel", Group("B_Camel").GetObjList()[0].AsUnit());
@@ -40,7 +38,7 @@ while (outposts.count > 0) {
 				vect.Rot(rand(361));
 				pt = outposts[i].pos + vect;
 
-				SpawnGroupInHolder("B_DarkGuy", outposts[i].AsBuilding().settlement.name);
+				SpawnGroupInHolder("B_DarkGuy", outposts[i]);
 				u = B_DarkGuy.GetObjList()[0].AsUnit();
 				u.SetCommand("move", pt);
 				Sleep(4000);
@@ -49,7 +47,7 @@ while (outposts.count > 0) {
 				conv.SetActor("DarkGuy", u);
 				conv.Run();
 				chosen_unit = ConvResult("Polymorph");
-				SpawnGroupInHolder(chosen_unit, outposts[i].AsBuilding().settlement.name);
+				SpawnGroupInHolder(chosen_unit, outposts[i]);
 				u.SetCommand("idle");
 				pt = u.pos;
 				u.Erase();

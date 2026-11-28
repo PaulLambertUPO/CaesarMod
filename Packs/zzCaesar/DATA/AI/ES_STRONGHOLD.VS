@@ -252,7 +252,7 @@ while (set.player == aiPlayer) {
 	//unlock more army units
 	if (set.gold >= nSquanderGoldAmount)
 		set.AIRun("ESH_ArmyTechs.vs");
-	else if (rand(80) == 0)
+	else if (rand(15) == 0)
 		set.AIRun("ESH_ArmyTechs.vs");
 	else if (bResearchTrainingComplete)
 		if (!bAssUnderFire)

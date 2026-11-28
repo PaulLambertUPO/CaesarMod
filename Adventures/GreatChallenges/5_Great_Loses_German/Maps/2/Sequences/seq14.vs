@@ -4,7 +4,7 @@ bool ambush_started = false;
 
 WaitQueryCountBetween(Q_FinalWave, 1, -1, -1);
 
-while (!Q_FinalWave.IsEmpty()) {
+while (!Q_FinalWave.IsEmpty) {
 	if (!ambush_started)
 		if (WaitQueryCountBetween(Intersect(AreaObjs("A_FinalAmbush", cMilitary), Q_FinalWave), 1, -1, 1000)) {
 			ol_ranged = Union(
@@ -22,7 +22,7 @@ while (!Q_FinalWave.IsEmpty()) {
 				ol_melee.AddToGroup("Q_TheEnd");
 				Sleep(5000);
 				View(AreaCenter("A_FinalAmbush"), false);
-				if (NO_hero.obj.AsUnit().InHolder()) {
+				if (NO_hero.obj.AsUnit().InHolder) {
 					NO_hero.obj.AsHero().DetachArmy();
 					NO_hero.obj.SetPos(AreaCenter("A_FinalAmbushArminius"));
 					NO_hero.SetCommand("advance", AreaCenter("A_MidRomanDest12"));
@@ -30,7 +30,7 @@ while (!Q_FinalWave.IsEmpty()) {
 				ol_ranged.ClearDead();
 				ol_melee.ClearDead();
 				j = 1;
-				for (i = 0; i < ol_ranged.count; i += 1) {
+				for (i = ol_ranged.count - 1; i >= 0; i -= 1) {
 					ol_ranged[i].AsUnit().SetLevel(ol_ranged[i].AsUnit().inherentlevel + 26);
 					ol_ranged[i].SetPos(AreaCenter("A_FinalAAmbush" + j));
 					j += 1;
@@ -38,7 +38,7 @@ while (!Q_FinalWave.IsEmpty()) {
 						j = 1;
 				}
 				j = 1;
-				for (i = 0; i < ol_melee.count; i += 1) {
+				for (i = ol_melee.count - 1; i >= 0; i -= 1) {
 					ol_melee[i].AsUnit().SetLevel(ol_melee[i].AsUnit().inherentlevel + 26);
 					ol_melee[i].SetPos(AreaCenter("A_FinalIAmbush" + j));
 					j += 1;

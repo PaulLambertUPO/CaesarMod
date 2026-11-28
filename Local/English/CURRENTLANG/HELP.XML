@@ -1128,7 +1128,7 @@ Greece can choose whether to follow a democratic form of government like Athens 
 				<entry hcenter="1" font="large">Hastatus</entry>
 				<entry image="UI/Icons/RHastatus.bmp">The hastatus has the following stats and specials:</entry>
 				<entry image="UI/InfoBar/Common/Heart Ico.bmp">Health 200</entry>
-				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Damage 16</entry>
+				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Damage 18</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Armor 14</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Speed 70</entry>
 				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Cost 100 gold</entry>
@@ -1330,7 +1330,7 @@ Greece can choose whether to follow a democratic form of government like Athens 
 				<entry hcenter="1" font="large">Liberatus</entry>
 				<entry image="UI/Icons/RLiberatus.bmp">The liberatus has the following stats and specials:</entry>
 				<entry image="UI/InfoBar/Common/Heart Ico.bmp">Health 480</entry>
-				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Damage 42</entry>
+				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Damage 48</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Armor 14</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Speed 90</entry>
 				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Cost 2000 gold (10 liberati)</entry>
@@ -1383,7 +1383,7 @@ The priest sacrifices himself to create a cloud of plague in the chosen point fo
 				</entry>
 				<entry vcenter="1" image="UI/Help/RCmdBar/Actions/Jupiter.bmp">
 Wrath of Jupiter
-The priest sacrifices himself to strike the chosen unit with a non-lethal lightning, dealing up to 250 damage (40 if it is a hero).
+The priest sacrifices himself to strike the chosen unit with a lightning, dealing 250 damage (40 if it is a hero).
 				</entry>
 				<entry font="large">See also</entry>
 				<entry vcenter="1" image="UI/Icons/RTemple.bmp" link="/contents/buildings/RTemple">Called in the Temple</entry>
@@ -2255,7 +2255,7 @@ The druid sacrifices himself to distribute up to 1000 health among nearby allies
 				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Damage 36</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Armor 8</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Speed 90</entry>
-				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Cost 280 or 230 gold</entry>
+				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Cost 280 or 240 gold</entry>
 				<entry image="UI/InfoBar/Common/Pop_Cost.bmp">Cost 1 population</entry>
 				<entry image="UI/Help/Train Ico.bmp">Training time 20 seconds</entry>
 				<entry />
@@ -2275,7 +2275,7 @@ The druid sacrifices himself to distribute up to 1000 health among nearby allies
 				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Damage 36</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Armor 8</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Speed 90</entry>
-				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Cost 280 or 230 gold</entry>
+				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Cost 280 or 240 gold</entry>
 				<entry image="UI/InfoBar/Common/Pop_Cost.bmp">Cost 1 population</entry>
 				<entry image="UI/Help/Train Ico.bmp">Training time 20 seconds</entry>
 				<entry />
@@ -2502,6 +2502,7 @@ The Teuton archer changes equipment and transforms into a Teuton raider (only in
 				<entry image="UI/Help/Speed Ico.bmp">Speed 160</entry>
 				<entry />
 				<entry image="UI/InfoBar/Unit Specials/Charge.bmp" link="/contents/specials/ucharge">Charge</entry>
+				<entry image="UI/InfoBar/Unit Specials/Revenge.bmp" link="/contents/specials/revenge">Revenge</entry>
 				<entry />
 				<entry font="large">Commands</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Train TTeutonRider.bmp" link="/contents/units/TTeutonRider">
@@ -3853,12 +3854,12 @@ Time: 12 - 6 - 3 - 1.5 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Actions/Train EAnubisWarrior.bmp" link="/contents/units/EAnubisWarrior">
 Equip Anubis warrior
-Cost: 280 or 230 gold and 1 population
+Cost: 280 or 240 gold and 1 population
 Time: 20 - 10 - 5 - 2.5 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Actions/Train EHorusWarrior.bmp" link="/contents/units/EHorusWarrior">
 Equip Horus warrior
-Cost: 280 or 230 gold and 1 population
+Cost: 280 or 240 gold and 1 population
 Time: 20 - 10 - 5 - 2.5 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Actions/Train EGuardian.bmp" link="/contents/units/EGuardian">
@@ -4737,7 +4738,7 @@ Time: 30 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/GCmdBar/Research/Tales of Heroes2.bmp">
 Legendary heroes
-Increases the health of heroes by 2 and that of Trident Warriors by 20 at every kill.
+Increases the health of heroes by 2 and that of Trident Warriors by 25 at every kill.
 Cost: 2000 gold
 Time: 30 seconds
 				</entry>
@@ -5026,8 +5027,8 @@ Time: 20 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Upgrades/Divine Synergy.bmp">
 Divine synergy
-Reduces new divine warriors cost to 230 gold.
-Cost: 1500 gold
+Reduces new divine warriors cost to 240 gold.
+Cost: 2000 gold
 Time: 25 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Research/Statue of Amon-Ra.bmp">
@@ -5469,7 +5470,7 @@ Time: 30 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/BCmdBar/Research/Gamblers Test.bmp">
 Gambler's test
-Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 10% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it).
+Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 15% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it).
 Cost: 1500 gold
 Time: 30 seconds
 				</entry>
@@ -5691,7 +5692,7 @@ Time: 20 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/RCmdBar/Actions/Jupiter.bmp">
 Wrath of Jupiter
-Allows priests to sacrifice themselves to strike the chosen unit with a non-lethal lightning, dealing up to 250 damage (40 if it is a hero). The same effect also applies to the units that kill the priests.
+Allows priests to sacrifice themselves to strike the chosen unit with a lightning, dealing 250 damage (40 if it is a hero). The same effect also applies to the units that kill the priests, but the lightning is not lethal.
 Cost: 1500 gold
 Time: 20 seconds
 				</entry>
@@ -5918,7 +5919,7 @@ Time: 20 - 10 - 5 - 2.5 seconds
 				<entry vcenter="1" image="UI/Help/ECmdBar/Research/Cult of Osiris.bmp">
 Cult of Osiris
 Makes new priests level 10.
-Cost: 3000 gold
+Cost: 2500 gold
 Time: 30 seconds
 				</entry>
 				<entry vcenter="1" image="UI/Help/CCmdBar/Actions/Zombify.bmp" link="/contents/units/Ghost">
@@ -6163,7 +6164,7 @@ It allows to exchange food for gold or vice versa (20 food for 10 gold o vice ve
 				<entry>Gaul outpost</entry>
 				<entry vcenter="1" image="UI/Icons/GTridentWarrior.bmp" link="/contents/units/GTridentWarrior">6 trident warriors (level 12 - 30)</entry>
 				<entry>German outpost</entry>
-				<entry vcenter="1" image="UI/Icons/TValkyrie.bmp" link="/contents/units/TValkyrie">10 valkyries (level 10 - 24)</entry>
+				<entry vcenter="1" image="UI/Icons/TValkyrie.bmp" link="/contents/units/TValkyrie">12 valkyries (level 10 - 24)</entry>
 				<entry font="large">Commands</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Attack Arrows.bmp">
 Attack
@@ -6382,12 +6383,12 @@ Spells have a better effect for the caster, so it is essential to fight to maint
 				<entry font="large">Commands</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Foraging.bmp">
 Foraging
-Restores the food of all units by 2 (3 for the caster's). It has a 1 minute cooldown.
+Restores the food of all units by 2 (3 for the caster's). It has a 45 seconds cooldown.
 Cost: 10 energy
 				</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Wise Wind.bmp">
 Wind of wisdom
-Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 25). It takes 20 seconds.
+Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 30). It takes 20 seconds.
 Cost: 20 energy
 				</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Exhaust.bmp">

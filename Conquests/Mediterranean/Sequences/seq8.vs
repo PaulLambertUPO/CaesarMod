@@ -1,35 +1,30 @@
 ObjList neutral_buildings, nearby_units;
-Building b;
-int i;
+Obj o;
+int i, c;
 
-neutral_buildings = Union(ClassPlayerObjs(cBaseVillage, 15), ClassPlayerObjs(cBaseShipyard, 15)).GetObjList();
+neutral_buildings = GetSettlements(cBaseVillage, 15);
+neutral_buildings.AddList(GetSettlements(cBaseShipyard, 15));
 
 while (neutral_buildings.count > 0) {
 	for (i = neutral_buildings.count - 1; i >= 0; i -= 1) {
-		b = neutral_buildings[i].AsBuilding();
-		if (b.IsValid) {
-			nearby_units = ObjsInRange(b, cMilitary, 850).GetObjList();
-			nearby_units.ClearDead();
-			if (nearby_units.count > 0) {
-				int j, p;
-				p = nearby_units[rand(nearby_units.count)].player;
-				while (j < 10 && p > 5) {
-					p = nearby_units[rand(nearby_units.count)].player;
-					j += 1;
-				}
-				//enemy support players must be changed to their real counterparts
-				if (p <= 5) {
+		o = neutral_buildings[i];
+		nearby_units = o.AsBuilding().settlement.ObjectsAround(cMilitary);
+		c = nearby_units.count;
+		if (c > 0) {
+			int j, p;
+			for (j = 0; j < 10; j += 1) {
+				p = nearby_units[rand(c)].player;
+				if (p <= 5) {//enemy support players must be changed to their real counterparts
 					if (p == 4)
 						p = 2;
 					else if (p == 5)
 						p = 3;
-					b.SetPlayer(p);
-					neutral_buildings.Remove(b);
+					o.SetPlayer(p);
+					neutral_buildings.Remove(o);
+					break;
 				}
 			}
 		}
-		else
-			neutral_buildings.Remove(b);
 	}
 	Sleep(1500);
 }

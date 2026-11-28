@@ -1,6 +1,6 @@
 //void, Obj This
 
-Sleep(250 + rand(251));
+Sleep(20000 + rand(10001));
 
 {
 	Unit this;
@@ -9,12 +9,12 @@ Sleep(250 + rand(251));
 
 	if (.IsValid)
 		while (.IsAlive) {
-			Sleep(20000 + rand(10001));
 			if (.AI)
 				if (.HasSpecial(cripple))
 					.ExecCmd("cripple_to_penetration", .pos, this, false);
 				else if (.HasSpecial(penetration))
 					.ExecCmd("penetration_to_cripple", .pos, this, false);
+			Sleep(20000 + rand(10001));
 		}
 }
 

@@ -35,6 +35,9 @@ RunSequence("LoseTowns");
 GiveNote("Outposts");
 RunSequence("OutpostsGoldTrade");
 
+GiveNote("PelusioShipyard");
+RunSequence("NavalHelp");
+
 RunSequence("AlexandriaWealth");
 RunSequence("NavalAttacks");
 RunSequence("CarthageAttacks");

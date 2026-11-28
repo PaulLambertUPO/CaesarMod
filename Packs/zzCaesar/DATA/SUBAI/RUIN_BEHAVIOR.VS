@@ -46,31 +46,36 @@ Sleep(750 + rand(751));
 		if (set.UnitsCount > 0) {
 			h = set.Units[0].AsHero();
 
-			if (h.IsValid)
-				if (h.IsAlive) {
-					h.Deselect();
-					Sleep(10000);//this time must be lesser than the one in "hero_sleep.vs"
-					if (h.IsAlive)
-						if (h.GetHolderSett() == set) {
-							int i;
+			if (h.IsAlive) {
+				h.Deselect();
+				Sleep(10000);//this time combined with the loop sleep below must be lesser than the one in "hero_sleep.vs"
+				if (h.IsAlive)
+					if (h.GetHolderSett() == set) {
+						int i;
 
-							i = h.health - h.maxhealth / 5;
-							if (i > 0)
-								h.Damage(i);
+						i = h.health - h.maxhealth / 5;
+						if (i > 0)
+							h.Damage(i);
 
-							if (h.free_item_slots > 0) {
-								i = EnvReadInt(this, "minlevel");
-								if (h.inherentlevel >= i)
-									if (.GiveItem(item_treasure, h)) {
-										EnvWriteInt(this, "minlevel", i + .levelperitem);
-										spawn_item = true;
-										item_spawn_timer = 600;
-									}
-							}
-
-							h.SetCommand("move", .GetExitPoint(h, .pos) + Point(10, 80));
+						if (h.free_item_slots > 0) {
+							i = EnvReadInt(this, "minlevel");
+							if (h.inherentlevel >= i)
+								if (.GiveItem(item_treasure, h)) {
+									if (h.HasSpecial(sneak))
+										h.SetLastAttackTime();
+									if (!h.IsVisible)
+										h.SetVisible(true);
+									EnvWriteInt(this, "minlevel", i + .levelperitem);
+									spawn_item = true;
+									item_spawn_timer = 600;
+								}
 						}
-				}
+
+						h.KillCommand();//the command should always be "sleep"
+						if (h.command == "idle")
+							h.AddCommand(true, "advance", .GetExitPoint(h, .pos) + Point(10, 80));
+					}
+			}
 		}
 
 		Sleep(1000);

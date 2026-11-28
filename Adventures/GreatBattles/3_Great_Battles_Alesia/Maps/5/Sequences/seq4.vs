@@ -102,7 +102,7 @@ Sleep(5000);
 View(AreaCenter("A_IntroView3"), true);
 Sleep(5000);
 View(AreaCenter("A_IntroView2"), false);
-Sleep(10000);
+Sleep(15000);
 View(AreaCenter("A_ExtraPosition"), false);
 Sleep(8000);
 SetFog(true);

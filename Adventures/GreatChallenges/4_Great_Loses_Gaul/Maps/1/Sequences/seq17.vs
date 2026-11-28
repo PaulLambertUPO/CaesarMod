@@ -6,18 +6,14 @@ WaitQueryCountBetween(G_GergoviaFrontLine, 0, 16, -1);
 
 {
 	ObjList ol;
-	Unit u;
 	int i;
 
 	ol = SpawnGroup("G_GergoviaAmbush");
 
-	for (i = 0; i < ol.count; i += 1) {
-		u = ol[i].AsUnit();
-		if (u.IsValid) {
-			u.AddItem("Bear teeth amulet");
-			u.AddItem("Belt of might");
-			u.AddItem("Herb amulet of luck");
-		}
+	for (i = ol.count - 1; i >= 0; i -= 1) {
+		ol[i].AddItem("Bear teeth amulet");
+		ol[i].AddItem("Belt of might");
+		ol[i].AddItem("Herb amulet of luck");
 	}
 
 	ol.AddToGroup("G_GergoviaFrontLine");

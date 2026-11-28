@@ -15,7 +15,7 @@ EnvWriteInt(GetSettlement("GhostSett1"), "no_villagers", 1);
 EnvWriteInt(GetSettlement("GhostSett2"), "no_villagers", 1);
 
 for (i = 1; i <= 4; i += 1)
-	GetNamedObj("G_Gate" + i).obj.SetCommand("open_permanent");
+	GetNamedObj("G_Gate" + i).SetCommand("open_permanent");
 
 holder = HoldGhoulTown.obj.AsItemHolder();
 
@@ -74,4 +74,4 @@ EnvWriteInt(GetSettlement("GhostSett1"), "no_villagers", 0);
 EnvWriteInt(GetSettlement("GhostSett2"), "no_villagers", 0);
 
 for (i = 1; i <= 4; i += 1)
-	GetNamedObj("G_Gate" + i).obj.SetCommand("idle");
+	GetNamedObj("G_Gate" + i).SetCommand("idle");

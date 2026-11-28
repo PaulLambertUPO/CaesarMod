@@ -1,33 +1,31 @@
-Building shipyard;
 int timer = 900000;
-
-shipyard = NO_AthensShipyard.obj.AsBuilding();
 
 while (true) {
 	Sleep(5000);
 	timer -= 5000;
 	if (timer <= 0) {
 		timer = 900000;
-		if (shipyard.player == 2) {
+		if (NO_AthensShipyard.obj.player == 2) {
 			SpawnNamed("H_Ship").AsUnit().SetSpeedFactor(140);
 			SpawnGroupInHolder("H_Reinforcements", H_Ship);
 		}
-		else if (shipyard.player == 3) {
+		else if (NO_AthensShipyard.obj.player == 3) {
 			SpawnNamed("H_Ship").AsUnit().SetSpeedFactor(140);
 			SpawnGroupInHolder("H_Reinforcements", H_Ship);
 		}
 	}
-	if (!H_Ship.IsEmpty()) {
+	if (!H_Ship.IsEmpty) {
 		Ship sh;
 		sh = H_Ship.obj.AsShip();
-		if (sh.IsValid)
+		if (sh.IsAlive)
 			if (sh.UnitsCount <= 0)
-				sh.Damage(sh.maxhealth);
+				sh.Damage(sh.health);
 			else if (sh.command != "unboardall")
 				sh.SetCommand("unboardall", GetRandomPointInArea("A_Unboard"));
 	}
-	else if (!H_Reinforcements.IsEmpty()) {
+	else if (!H_Reinforcements.IsEmpty) {
 		Obj town;
+
 		town = NO_Town2;
 		if (town.player != 2)
 			if (town.player != 3) {

@@ -10,6 +10,7 @@ if (.IsValid)
 		Obj o;
 		point pt_dir;
 		int i;
+		bool ai_mainly_ranged_army;
 
 		.FormSetupAndMoveTo(pt, 0, 0, true);
 
@@ -21,22 +22,51 @@ if (.IsValid)
 
 		while (true) {
 			if (.IsEnemyInSquadSight) {
-				if (.BestTargetInSquadSightMisZeroDamage.IsAlive) {
-					.AddCommand(true, "advance", pt);
-					.AddCommand(true, "engage");
-					Sleep(30);//prevent possible loops with other commands
-					return;
-				}
-				h_army = .army;
-				for (i = h_army.count - 1; i >= 0; i -= 1) {
-					o = h_army[i];
-					if (o.IsAlive)
-						if (o.AsUnit().BestTargetInSquadSightMisZeroDamage.IsAlive) {
-							.AddCommand(true, "advance", pt);
-							.AddCommand(true, "engage");
-							Sleep(30);//prevent possible loops with other commands
-							return;
+				if (.AI) {//this part is thought to help AI heroes invading through gates (British ones in particular)
+					h_army = .army;
+					h_army.Add(this);
+					ai_mainly_ranged_army = .IsRanged + h_army.ObjClass("Ranged").count > h_army.count / 2;
+					for (i = h_army.count - 1; i >= 0; i -= 1) {
+						o = h_army[i];
+						if (o.IsAlive) {
+							o = o.AsUnit().BestTargetInSquadSightMisZeroDamage;
+							if (o.IsAlive) {
+								if (o.IsSentry) {
+									if (ai_mainly_ranged_army) {
+										.AddCommand(true, "advance", pt);
+										.AddCommand(true, "engage");
+										Sleep(30);//prevent possible loops with other commands
+										return;
+									}
+								}
+								else {
+									.AddCommand(true, "advance", pt);
+									.AddCommand(true, "engage");
+									Sleep(30);//prevent possible loops with other commands
+									return;
+								}
+							}
 						}
+					}
+				}
+				else {
+					if (.BestTargetInSquadSightMisZeroDamage.IsAlive) {
+						.AddCommand(true, "advance", pt);
+						.AddCommand(true, "engage");
+						Sleep(30);//prevent possible loops with other commands
+						return;
+					}
+					h_army = .army;
+					for (i = h_army.count - 1; i >= 0; i -= 1) {
+						o = h_army[i];
+						if (o.IsAlive)
+							if (o.AsUnit().BestTargetInSquadSightMisZeroDamage.IsAlive) {
+								.AddCommand(true, "advance", pt);
+								.AddCommand(true, "engage");
+								Sleep(30);//prevent possible loops with other commands
+								return;
+							}
+					}
 				}
 			}
 			if (!.HasPath)

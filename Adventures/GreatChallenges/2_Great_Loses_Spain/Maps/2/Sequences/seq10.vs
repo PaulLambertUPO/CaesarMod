@@ -19,9 +19,10 @@ SetShortcutSel(1, 1, NO_Viriato.GetObjList());
 NO_Catriona.SetCommand("standstill");
 
 ol = T_StartArmy.GetObjList();
-for (i = 0; i < ol.count; i += 1)
-	ol[i].AsUnit().AddItem("Veteran Guild");
-ol.SetCommand("attach", NO_Viriato);
+for (i = ol.count - 1; i >= 0; i -= 1) {
+	ol[i].AddItem("Veteran Guild");
+	ol[i].SetCommand("attach", NO_Viriato);
+}
 
 RunConv("Start");
 

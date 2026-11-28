@@ -1128,7 +1128,7 @@ La Grecia può scegliere se seguire una forma di governo democratica come Atene 
 				<entry hcenter="1" font="large">Legionario</entry>
 				<entry image="UI/Icons/RHastatus.bmp">Il legionario ha i seguenti parametri e caratteristiche:</entry>
 				<entry image="UI/InfoBar/Common/Heart Ico.bmp">Salute 200</entry>
-				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Attacco 16</entry>
+				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Attacco 18</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Difesa 14</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Velocità 70</entry>
 				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Costo 100 oro</entry>
@@ -1330,7 +1330,7 @@ La Grecia può scegliere se seguire una forma di governo democratica come Atene 
 				<entry hcenter="1" font="large">Liberatus</entry>
 				<entry image="UI/Icons/RLiberatus.bmp">Il liberatus ha i seguenti parametri e caratteristiche:</entry>
 				<entry image="UI/InfoBar/Common/Heart Ico.bmp">Salute 480</entry>
-				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Attacco 42</entry>
+				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Attacco 48</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Difesa 14</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Velocità 90</entry>
 				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Costo 2000 oro (10 Liberati)</entry>
@@ -1383,7 +1383,7 @@ Il sacerdote si sacrifica per creare una nube velenosa nel punto selezionato per
 				</entry>
 				<entry vcenter="1" image="UI/Help/RCmdBar/Actions/Jupiter.bmp">
 Ira di Giove
-Il sacerdote si sacrifica per far cadere un fulmine non letale sull'unità selezionata, infliggendole fino a 250 punti di danno (40 se è un eroe).
+Il sacerdote si sacrifica per far cadere un fulmine sull'unità selezionata, infliggendole 250 punti di danno (40 se è un eroe).
 				</entry>
 				<entry font="large">Vedi anche</entry>
 				<entry vcenter="1" image="UI/Icons/RTemple.bmp" link="/contents/buildings/RTemple">Si convoca nel Tempio</entry>
@@ -2255,7 +2255,7 @@ Il druido si sacrifica per distribuire fino a 1000 punti di salute tra gli allea
 				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Attacco 36</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Difesa 8</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Velocità 90</entry>
-				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Costo 280 o 230 oro</entry>
+				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Costo 280 o 240 oro</entry>
 				<entry image="UI/InfoBar/Common/Pop_Cost.bmp">Costo 1 popolazione</entry>
 				<entry image="UI/Help/Train Ico.bmp">Tempo di reclutamento 20 secondi</entry>
 				<entry />
@@ -2275,7 +2275,7 @@ Il druido si sacrifica per distribuire fino a 1000 punti di salute tra gli allea
 				<entry image="UI/InfoBar/Common/Atack Ico.bmp">Attacco 36</entry>
 				<entry image="UI/InfoBar/Common/Defense Ico.bmp">Difesa 8</entry>
 				<entry image="UI/Help/Speed Ico.bmp">Velocità 90</entry>
-				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Costo 280 o 230 oro</entry>
+				<entry image="UI/InfoBar/Common/Gold_Cost.bmp">Costo 280 o 240 oro</entry>
 				<entry image="UI/InfoBar/Common/Pop_Cost.bmp">Costo 1 popolazione</entry>
 				<entry image="UI/Help/Train Ico.bmp">Tempo di reclutamento 20 secondi</entry>
 				<entry />
@@ -2502,6 +2502,7 @@ L'arciere teutonico cambia equipaggiamento e diventa un incursore teutonico (sol
 				<entry image="UI/Help/Speed Ico.bmp">Velocità 160</entry>
 				<entry />
 				<entry image="UI/InfoBar/Unit Specials/Charge.bmp" link="/contents/specials/ucharge">Carica</entry>
+				<entry image="UI/InfoBar/Unit Specials/Revenge.bmp" link="/contents/specials/revenge">Vendetta</entry>
 				<entry />
 				<entry font="large">Comandi</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Train TTeutonRider.bmp" link="/contents/units/TTeutonRider">
@@ -3853,12 +3854,12 @@ Tempo: 12 - 6 - 3 - 1,5 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Actions/Train EAnubisWarrior.bmp" link="/contents/units/EAnubisWarrior">
 Equipaggia guerriero di Anubis
-Costo: 280 o 230 oro e 1 popolazione
+Costo: 280 o 240 oro e 1 popolazione
 Tempo: 20 - 10 - 5 - 2,5 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Actions/Train EHorusWarrior.bmp" link="/contents/units/EHorusWarrior">
 Equipaggia guerriero di Horus
-Costo: 280 o 230 oro e 1 popolazione
+Costo: 280 o 240 oro e 1 popolazione
 Tempo: 20 - 10 - 5 - 2,5 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Actions/Train EGuardian.bmp" link="/contents/units/EGuardian">
@@ -4737,7 +4738,7 @@ Tempo: 30 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/GCmdBar/Research/Tales of Heroes2.bmp">
 Eroi leggendari
-Aumenta la salute degli eroi di 2 punti e quella dei Guerrieri di Fand di 20 a ogni uccisione.
+Aumenta la salute degli eroi di 2 punti e quella dei Guerrieri di Fand di 25 a ogni uccisione.
 Costo: 2000 oro
 Tempo: 30 secondi
 				</entry>
@@ -5026,8 +5027,8 @@ Tempo: 20 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Upgrades/Divine Synergy.bmp">
 Sinergia divina
-Riduce il costo dei nuovi guerrieri divini a 230 oro.
-Costo: 1500 oro
+Riduce il costo dei nuovi guerrieri divini a 240 oro.
+Costo: 2000 oro
 Tempo: 25 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/ECmdBar/Research/Statue of Amon-Ra.bmp">
@@ -5469,7 +5470,7 @@ Tempo: 30 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/BCmdBar/Research/Gamblers Test.bmp">
 Destrezza divina
-Fornisce a ogni guerriero una probabilità dell'1% di uccidere all'istante un nemico meno esperto (non ha effetto sugli eroi) e una probabilità del 10% di ottenere permanentemente 1 punto di attacco bonus a ogni uccisione (gli eroi non possono ottenerlo).
+Fornisce a ogni guerriero una probabilità dell'1% di uccidere all'istante un nemico meno esperto (non ha effetto sugli eroi) e una probabilità del 15% di ottenere permanentemente 1 punto di attacco bonus a ogni uccisione (gli eroi non possono ottenerlo).
 Costo: 1500 oro
 Tempo: 30 secondi
 				</entry>
@@ -5691,7 +5692,7 @@ Tempo: 20 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/RCmdBar/Actions/Jupiter.bmp">
 Ira di Giove
-Consente ai sacerdoti di sacrificarsi per far cadere un fulmine non letale su un'unità a scelta, infliggendole fino a 250 punti di danno (40 se è un eroe). Lo stesso effetto si attiva anche sulle unità che uccidono i sacerdoti.
+Consente ai sacerdoti di sacrificarsi per far cadere un fulmine su un'unità a scelta, infliggendole 250 punti di danno (40 se è un eroe). Lo stesso effetto si attiva anche sulle unità che uccidono i sacerdoti, ma il fulmine non è letale.
 Costo: 1500 oro
 Tempo: 20 secondi
 				</entry>
@@ -5918,7 +5919,7 @@ Tempo: 20 - 10 - 5 - 2,5 secondi
 				<entry vcenter="1" image="UI/Help/ECmdBar/Research/Cult of Osiris.bmp">
 Offerta a Osiris
 Rende i nuovi sacerdoti di livello 10.
-Costo: 3000 oro
+Costo: 2500 oro
 Tempo: 30 secondi
 				</entry>
 				<entry vcenter="1" image="UI/Help/CCmdBar/Actions/Zombify.bmp" link="/contents/units/Ghost">
@@ -6163,7 +6164,7 @@ Consente di scambiare viveri con oro o viceversa (20 viveri in cambio di 10 oro 
 				<entry>Forte gallico</entry>
 				<entry vcenter="1" image="UI/Icons/GTridentWarrior.bmp" link="/contents/units/GTridentWarrior">6 guerrieri di Fand (livello 12 - 30)</entry>
 				<entry>Forte germanico</entry>
-				<entry vcenter="1" image="UI/Icons/TValkyrie.bmp" link="/contents/units/TValkyrie">10 valchirie (livello 10 - 24)</entry>
+				<entry vcenter="1" image="UI/Icons/TValkyrie.bmp" link="/contents/units/TValkyrie">12 valchirie (livello 10 - 24)</entry>
 				<entry font="large">Comandi</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Attack Arrows.bmp">
 Attacca
@@ -6382,12 +6383,12 @@ Gli incantesimi hanno un effetto più efficace per il lanciatore, perciò è fon
 				<entry font="large">Comandi</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Foraging.bmp">
 Nutrizione
-Ripristina i viveri di tutte le unità di 2 punti (3 per quelle del lanciatore). Ha una ricarica di 1 minuto.
+Ripristina i viveri di tutte le unità di 2 punti (3 per quelle del lanciatore). Ha una ricarica di 45 secondi.
 Costo: 10 energia
 				</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Wise Wind.bmp">
 Vento della saggezza
-Aumenta il livello di tutte le unità di 1 punto e l'esperienza di altri 5 punti per quelle del lanciatore (fino al livello 25). Richiede 20 secondi.
+Aumenta il livello di tutte le unità di 1 punto e l'esperienza di altri 5 punti per quelle del lanciatore (fino al livello 30). Richiede 20 secondi.
 Costo: 20 energia
 				</entry>
 				<entry vcenter="1" image="UI/Help/CmdBar/Actions/Exhaust.bmp">

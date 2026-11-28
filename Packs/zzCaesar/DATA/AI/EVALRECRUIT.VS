@@ -66,7 +66,7 @@ if (!bAssUnderFire) {
 	Settlement s;
 	bool bFightForFood = false;
 
-	//do not explore with Trident Warriors, Viking Lords or Elephants
+	//do not explore with heroes, Trident Warriors, Viking Lords or Elephants
 	if (sqLeader.HasFreedom) {
 		if (sqLeader.IsHeirOf("GTridentWarrior")) {
 			if (g.Eval(AI_STAYING, aiPlayer, AI_ENEMY) < 500)
@@ -80,9 +80,10 @@ if (!bAssUnderFire) {
 			if (g.Eval(AI_STAYING, aiPlayer, AI_ENEMY) < 500)
 				return -13;
 		if (set.IsValid)
-			if (set.IsIndependent)
-				if (set.IsStronghold)
-					return -14;
+			if (set.IsStronghold)
+				if (set.IsIndependent)
+					if (!sqLeader.AsHero().IsValid)
+						return -14;
 		if (!g.Explored(aiPlayer))
 			return -15;
 	}

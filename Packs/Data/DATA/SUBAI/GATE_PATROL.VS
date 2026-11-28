@@ -66,6 +66,7 @@ if (GetConst("NoSentries") == 0) {
 				Unit sentry_outer_1, sentry_inner_1, sentry_inner_2, sentry_outer_2;
 				str sentry_class_name;
 				int plr, sentry_level;
+				bool has_outer_1 = false, has_inner_1 = false, has_inner_2 = false, has_outer_2 = false;
 
 				set.AddMaxSentries(4);
 
@@ -74,44 +75,48 @@ if (GetConst("NoSentries") == 0) {
 
 				while (true) {
 					if (.IsBroken || plr != .player) {
-						if (sentry_outer_1.IsValid) {
+						if (has_outer_1) {
 							if (sentry_outer_1.IsAlive) {
 								sentry_outer_1.Damage(sentry_outer_1.health);
 								if (plr == .player)
 									set.DelSentry();
 							}
 							sentry_outer_1.Clear();
+							has_outer_1 = false;
 						}
-						if (sentry_inner_1.IsValid) {
+						if (has_inner_1) {
 							if (sentry_inner_1.IsAlive) {
 								sentry_inner_1.Damage(sentry_inner_1.health);
 								if (plr == .player)
 									set.DelSentry();
 							}
 							sentry_inner_1.Clear();
+							has_inner_1 = false;
 						}
-						if (sentry_inner_2.IsValid) {
+						if (has_inner_2) {
 							if (sentry_inner_2.IsAlive) {
 								sentry_inner_2.Damage(sentry_inner_2.health);
 								if (plr == .player)
 									set.DelSentry();
 							}
 							sentry_inner_2.Clear();
+							has_inner_2 = false;
 						}
-						if (sentry_outer_2.IsValid) {
+						if (has_outer_2) {
 							if (sentry_outer_2.IsAlive) {
 								sentry_outer_2.Damage(sentry_outer_2.health);
 								if (plr == .player)
 									set.DelSentry();
 							}
 							sentry_outer_2.Clear();
+							has_outer_2 = false;
 						}
 						plr = .player;
 					}
 					else {
 						sentry_level = MAX(1, EnvReadInt(set, "SentriesLevel"));
 
-						if (sentry_outer_1.IsValid)
+						if (has_outer_1)
 							if (sentry_outer_1.IsAlive) {
 								if (sentry_outer_1.inherentlevel < sentry_level)
 									sentry_outer_1.SetLevel(sentry_level);
@@ -124,15 +129,17 @@ if (GetConst("NoSentries") == 0) {
 							else {
 								set.DelSentry();
 								sentry_outer_1.Clear();
+								has_outer_1 = false;
 							}
 						else if (set.GetSentry()) {
 							sentry_outer_1 = Place(sentry_class_name, exit_1, plr).AsUnit();
+							has_outer_1 = true;
 							sentry_outer_1.SetLevel(sentry_level);
 							sentry_outer_1.SetCommand("goto", pt_outer_1);
 							sentry_outer_1.AddCommand(false, "guard", this);
 						}
 
-						if (sentry_inner_1.IsValid)
+						if (has_inner_1)
 							if (sentry_inner_1.IsAlive) {
 								if (sentry_inner_1.inherentlevel < sentry_level)
 									sentry_inner_1.SetLevel(sentry_level);
@@ -145,15 +152,18 @@ if (GetConst("NoSentries") == 0) {
 							else {
 								set.DelSentry();
 								sentry_inner_1.Clear();
+								has_inner_1 = false;
 							}
-						else if (sentry_outer_1.IsValid) {
+						else if (has_outer_1) {
 							sentry_outer_1.SetCommand("goto", pt_inner_1);
 							sentry_outer_1.AddCommand(false, "guard", this);
 							sentry_inner_1 = sentry_outer_1;
+							has_inner_1 = true;
 							sentry_outer_1.Clear();
+							has_outer_1 = false;
 						}
 
-						if (sentry_outer_2.IsValid)
+						if (has_outer_2)
 							if (sentry_outer_2.IsAlive) {
 								if (sentry_outer_2.inherentlevel < sentry_level)
 									sentry_outer_2.SetLevel(sentry_level);
@@ -166,15 +176,17 @@ if (GetConst("NoSentries") == 0) {
 							else {
 								set.DelSentry();
 								sentry_outer_2.Clear();
+								has_outer_2 = false;
 							}
 						else if (set.GetSentry()) {
 							sentry_outer_2 = Place(sentry_class_name, exit_2, plr).AsUnit();
+							has_outer_2 = true;
 							sentry_outer_2.SetLevel(sentry_level);
 							sentry_outer_2.SetCommand("goto", pt_outer_2);
 							sentry_outer_2.AddCommand(false, "guard", this);
 						}
 
-						if (sentry_inner_2.IsValid)
+						if (has_inner_2)
 							if (sentry_inner_2.IsAlive) {
 								if (sentry_inner_2.inherentlevel < sentry_level)
 									sentry_inner_2.SetLevel(sentry_level);
@@ -187,12 +199,15 @@ if (GetConst("NoSentries") == 0) {
 							else {
 								set.DelSentry();
 								sentry_inner_2.Clear();
+								has_inner_2 = false;
 							}
-						else if (sentry_outer_2.IsValid) {
+						else if (has_outer_2) {
 							sentry_outer_2.SetCommand("goto", pt_inner_2);
 							sentry_outer_2.AddCommand(false, "guard", this);
 							sentry_inner_2 = sentry_outer_2;
+							has_inner_2 = true;
 							sentry_outer_2.Clear();
+							has_outer_2 = false;
 						}
 					}
 

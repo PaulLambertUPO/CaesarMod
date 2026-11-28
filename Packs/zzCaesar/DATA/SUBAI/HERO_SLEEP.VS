@@ -1,3 +1,3 @@
 //void, Obj this
 
-Sleep(15000);//this time must be grater than the one in "ruin_behavior.vs"
+Sleep(15000);//this time must be greater than those in "ruin_behavior.vs"

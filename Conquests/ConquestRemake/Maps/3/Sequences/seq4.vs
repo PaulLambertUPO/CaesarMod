@@ -1,5 +1,5 @@
 ObjList units_to_disease;
-Unit u;
+Obj o;
 int i, j;
 
 while (true) {
@@ -8,12 +8,10 @@ while (true) {
 			ClassPlayerAreaObjs(cUnit, 1, "A_Disease" + i),
 			ClassPlayerAreaObjs(cUnit, 7, "A_Disease" + i)
 		).GetObjList();
-		units_to_disease.ClearDead();
-		for (j = 0; j < units_to_disease.count; j += 1) {
-			u = units_to_disease[j].AsUnit();
-			if (u.IsValid)
-				if (!u.IsDiseased())
-					u.Disease();
+		for (j = units_to_disease.count - 1; j >= 0; j -= 1) {
+			o = units_to_disease[j];
+			if (o.IsAlive)
+				o.AsUnit().Disease();
 		}
 	}
 	Sleep(1000);

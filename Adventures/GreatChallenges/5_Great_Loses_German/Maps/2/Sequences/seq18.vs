@@ -7,7 +7,7 @@ while (NO_Village5.obj.player == 6) {
 		GetNamedObj("NO_Damaged" + i).obj.Damage(5000);
 }
 
-_PlaceEx("WatchEye", 5349, 15237, 1);
+_PlaceEx(cWatchEye, 5349, 15237, 1);
 
 Sleep(2000);
 

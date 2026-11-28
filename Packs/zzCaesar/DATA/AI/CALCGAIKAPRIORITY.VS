@@ -17,8 +17,11 @@ if (set.IsValid) {
 
 	if (!explored)
 		nActualPerc = 70;
-	else if (set.IsStronghold)
-		nActualPerc = 100;
+	else if (set.IsStronghold) {
+		nActualPerc = 95;
+		if (set.IsIndependent)
+			nActualPerc += 5;
+	}
 	else if (set.IsVillage) {
 		nActualPerc = 90;
 		if (set.IsIndependent)
@@ -31,8 +34,11 @@ if (set.IsValid) {
 	}
 	else if (set.IsOutpost) {
 		nActualPerc = 60;
-		if (set.IsIndependent)
+		if (set.IsIndependent) {
 			nActualPerc += 25;
+			if (set.GetCentralBuilding().IsHeirOf("GGuardPost"))
+				nActualPerc += 15;
+		}
 		if (AIVar(aiPlayer, AIV_TradeGold) > 0) {
 			int nRace;
 			nRace = set.GetCentralBuilding().race;

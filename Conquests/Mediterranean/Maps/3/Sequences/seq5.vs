@@ -69,8 +69,9 @@ while (true) {
 		if (set3.player != 1)
 			set3.SetGold(set3.gold + 50);
 	}
-	StoneDruids.Heal(200);
-	if (set3.player != 1)
+	if (set3.player != 1) {
+		StoneDruids.Heal(200);
 		StoneDruids.SetPlayer(set3.player + 2);
+	}
 	Sleep(2000);
 }

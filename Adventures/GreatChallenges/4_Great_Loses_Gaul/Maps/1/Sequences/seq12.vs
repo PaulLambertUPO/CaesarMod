@@ -6,8 +6,7 @@ Sleep(8000);
 StopAIHelper("DefendCorridor4");
 SpawnGroup("G_Spawners4");
 if (EnvReadInt("/En_FinalWave") != 1) {
-	if (!G_Chieftains4.IsEmpty())
-		G_Chieftains4.AddToGroup("G_CorridorDefenders4");
+	G_Chieftains4.AddToGroup("G_CorridorDefenders4");
 	RunAIHelper("DefendCorridor4", "guard area", "G_CorridorDefenders4", "A_Invaders4_2");
 }
 WaitEnvIntBetween("/En_FinalWave", 1, 1, -1);

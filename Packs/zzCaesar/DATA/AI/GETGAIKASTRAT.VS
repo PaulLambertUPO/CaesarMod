@@ -16,8 +16,9 @@ if (nOwn > 0) {
 
 	gaika.Count(AI_STAYING, aiPlayer, nOwnC, nAllyC, nEnemyC, enemyHiddenC);
 
-	bEnemyArmy = nEnemy > 0;
-	if (!bEnemyArmy) {
+	if (nEnemy > 0)
+		bEnemyArmy = true;
+	else {
 		int nOwnLv, nAllyLv, nEnemyLv, nEnemyHiddenLv;
 		gaika.Count(AI_LEAVING, aiPlayer, nOwnLv, nAllyLv, nEnemyLv, nEnemyHiddenLv);
 		bEnemyArmy = nEnemyLv > 0;
@@ -25,15 +26,16 @@ if (nOwn > 0) {
 
 	//settlement
 	if (set.IsValid) {
-		if (set.player == aiPlayer)
+		if (set.player == aiPlayer) {
 			bOwnedSet = true;
-		else if (!DiplGetCeaseFire(set.player, aiPlayer))
-			bEnemySet = true;
-
-		if (bOwnedSet)
 			bCanEnter = true;
-		else if (set.NumGates <= 0)
-			bCanEnter = true;
+		}
+		else {
+			if (!DiplGetCeaseFire(set.player, aiPlayer))
+				bEnemySet = true;
+			if (set.NumGates <= 0)
+				bCanEnter = true;
+		}
 
 		if (set.IsTTent) {//tents always return true even when independent (outposts return false)
 			if (!set.IsIndependent)

@@ -87,7 +87,7 @@ while (true) {
 												sq.Units.SetCommand("advance", ptBld + (sqLeader.pos - ptBld) * nSight / nDist);
 												if (sqGkAiDest > 0)
 													sq.Units.AddCommand(false, "advance", sqGkAiDest.Center);
-												Sleep(100);
+												Sleep(50);
 												continue;
 											}
 										}
@@ -108,7 +108,7 @@ while (true) {
 															sqGkAiDest.Eval(AI_ALL, aiPlayer, own, ally, enemy, enemy_hidden);
 															if (own + ally + sq.Eval > enemy * 2) {
 																sq.SetCmd(SS_KillAll, 0, SF_ADVCHOOSER, "advance", setGkAiDestCentralBuildingPos);
-																Sleep(100);
+																Sleep(50);
 																continue;
 															}
 														}
@@ -166,7 +166,7 @@ while (true) {
 								if (nSqState == SS_IDLE || nSqState == SS_Enter)
 									if (sqGkAiDest > 0 && sqGkIn != sqGkAiDest) {
 										sq.SendTo(sqGkAiDest, 1);
-										Sleep(100);
+										Sleep(50);
 										continue;
 									}
 									else if (sq.Size <= 10)//send units from tents and other small armies at home
@@ -187,7 +187,7 @@ while (true) {
 																		if (SL.Cur.Leader.GetHolderSett().IsTTent)
 																			sq.SetCmd(SS_Flee, 0, SF_ADVCHOOSER, "enter", s.GetCentralBuilding());
 																	SL.Unlock();
-																	Sleep(100);
+																	Sleep(50);
 																	continue;
 																}
 															}
@@ -196,7 +196,7 @@ while (true) {
 														s = NearestStronghold(sqPos, sq.Player);
 														if (s.IsValid) {
 															sq.SetCmd(SS_Flee, 0, SF_ADVCHOOSER, "enter", s.GetCentralBuilding());
-															Sleep(100);
+															Sleep(50);
 															continue;
 														}
 													}
@@ -206,7 +206,7 @@ while (true) {
 																s = NearestStronghold(sqPos, sq.Player);
 																if (s.IsValid) {
 																	sq.SetCmd(SS_Flee, 0, SF_ADVCHOOSER, "enter", s.GetCentralBuilding());
-																	Sleep(100);
+																	Sleep(50);
 																	continue;
 																}
 															}
@@ -246,7 +246,7 @@ while (true) {
 															sqLeaderHero.DetachArmy();
 															sq.SetCmd(SS_Ruins, 0, SF_ADVCHOOSER, "enter", ruins);
 															sqLeader.AddCommand(false, "enter", setGkInCentralBuilding);
-															Sleep(100);
+															Sleep(50);
 															continue;
 														}
 													}
@@ -254,14 +254,22 @@ while (true) {
 							if (sqLeader.items_count > 0)//use items
 								if (bSqLeaderIsHero) {
 									if (sqLeader.HasItem("Poison Mushroom"))
-										if (sqLeader.HasItem("Healing herbs"))
-											sqLeader.UseItem("Poison Mushroom");
-										else if (sqLeader.HasItem("Ash of druid heart"))
-											sqLeader.UseItem("Poison Mushroom");
-										else if (sqLeader.HasItem("Ring of Power"))
-											sqLeader.UseItem("Poison Mushroom");
-										else if (sqLeader.HasItem("Elephant Tusk"))
-											sqLeader.UseItem("Poison Mushroom");
+										if (sqLeader.HasItem("Healing herbs")) {
+											if (sqLeader.UseItem("Poison Mushroom"))
+												Sleep(3);
+										}
+										else if (sqLeader.HasItem("Ash of druid heart")) {
+											if (sqLeader.UseItem("Poison Mushroom"))
+												Sleep(3);
+										}
+										else if (sqLeader.HasItem("Ring of Power")) {
+											if (sqLeader.UseItem("Poison Mushroom"))
+												Sleep(3);
+										}
+										else if (sqLeader.HasItem("Elephant Tusk")) {
+											if (sqLeader.UseItem("Poison Mushroom"))
+												Sleep(3);
+										}
 										else {
 											Item water_bowl, water_bag;
 											int amount_bowl, amount_bag;
@@ -275,7 +283,8 @@ while (true) {
 												amount_bag = water_bag.use_count;
 
 											if (sqLeader.maxhealth / 2 <= MAX(amount_bowl, amount_bag))//use if possible to heal at least 50% max health with water
-												sqLeader.UseItem("Poison Mushroom");
+												if (sqLeader.UseItem("Poison Mushroom"))
+													Sleep(3);
 										}
 
 									if (sqLeader.HasItem("Healing herbs"))
@@ -373,7 +382,7 @@ while (true) {
 													sq.SetCmd(SS_Enter, 0, SF_ADVCHOOSER, "enter", setGkInCentralBuilding);
 											else
 												sq.ClrCmd(SS_IDLE, 0, SF_ADVCHOOSER);
-											Sleep(100);
+											Sleep(50);
 											continue;
 										}
 										else if (bCoward)
@@ -381,7 +390,7 @@ while (true) {
 												if (sqLeader.health >= sqLeader.maxhealth / 2)
 													if (sq.health >= sq.maxhealth / 2) {
 														sq.SetState(SS_Approach);
-														Sleep(100);
+														Sleep(50);
 														continue;
 													}
 								}
@@ -480,7 +489,7 @@ while (true) {
 																SetMAIKA(sq.SrcGAIKA, sqGkAiDest, sqGkIn);
 																if (bGoAround)
 																	if (sq.CalcGoAround()) {
-																		Sleep(100);
+																		Sleep(50);
 																		continue;
 																	}
 															}
@@ -508,7 +517,7 @@ while (true) {
 														sq.SendTo(gFlee, 1000);
 													else
 														sq.SendTo(gFlee, 1);
-													Sleep(100);
+													Sleep(50);
 													continue;
 												}
 											}
@@ -516,7 +525,7 @@ while (true) {
 
 										if (bTakeItems)
 											if (sq.TakeNearbyItems(sqLeader.sight)) {
-												Sleep(100);
+												Sleep(50);
 												continue;
 											}
 									}
@@ -588,7 +597,7 @@ while (true) {
 															else if (bValidSetGkIn)
 																sq.SetCmd(SS_Attach, 0, SF_ADVCHOOSER, "enter", setGkInCentralBuilding);
 															if (bAttached) {
-																Sleep(100);
+																Sleep(50);
 																continue;
 															}
 														}
@@ -606,7 +615,7 @@ while (true) {
 																			//best hero eval after attaching > cur hero eval after detaching
 																			if (ev * (1 + bestHero.inherentlevel / 50) > (101 - min) * (1 + sqLeader.inherentlevel / 5)) {
 																				sqLeaderHero.DetachArmy();
-																				Sleep(100);
+																				Sleep(50);
 																				continue;
 																			}
 																		}
@@ -616,7 +625,7 @@ while (true) {
 									if (sqLeader.command == "idle" || sqLeader.command == "stand_position") {
 										sq.DelOrder();
 										sq.ClrCmd(SS_IDLE, 0, SF_ADVCHOOSER);
-										Sleep(100);
+										Sleep(50);
 										continue;
 									}
 							}
@@ -632,7 +641,7 @@ while (true) {
 														SetMAIKA(sq.SrcGAIKA, sqGkAiDest, sqGkIn);
 														if (bGoAround)
 															if (sq.CalcGoAround()) {
-																Sleep(100);
+																Sleep(50);
 																continue;
 															}
 													}

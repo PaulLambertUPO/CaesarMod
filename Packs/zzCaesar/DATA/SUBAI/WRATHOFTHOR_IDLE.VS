@@ -12,7 +12,7 @@ while (.stamina > 0) {
 	pt = RandomPointInCircle(pt_pos, rad);
 	CreateFeedback("Lightning3", pt);
 	ObjsInCircle(pt, 40, "Unit").Damage(60);
-	Sleep(250 + rand(251));
+	Sleep(200 + rand(301));
 }
 
 //wait for "summoning_behavior.vs" to erase the object

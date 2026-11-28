@@ -6,7 +6,7 @@ difficulty = GetDifficulty();
 Sleep(300000 - difficulty * 60000);
 
 while (true) {
-	r = rand(3) + 2;
+	r = rand(4) + 2;
 	while (r > 0) {
 		SpawnGroup("Q_MainGoulWave" + (rand(3) + 1));
 		SpawnGroup("Q_MainGoulWave" + (rand(3) + 1));
@@ -14,7 +14,7 @@ while (true) {
 			SpawnGroup("Q_MainGoulWave4").RemoveFromGroup("Q_MainGoulWave5");
 		else
 			SpawnGroup("Q_MainGoulWave5").RemoveFromGroup("Q_MainGoulWave4");
-		if (!Q_PreviousMain.IsEmpty()) {
+		if (!Q_PreviousMain.IsEmpty) {
 			Q_PreviousMain.AddToGroup("Q_MainGaulArmy1");
 			Q_PreviousMain.AddToGroup("Q_MainGaulArmy2");
 			Q_PreviousMain.RemoveFromGroup("Q_PreviousMain");
@@ -26,87 +26,82 @@ while (true) {
 		t = 120000;
 	}
 	else {
-		l = 6;
-		t = 300000;
+		l = 5;
+		t = 480000;
 	}
-	ol_temp = Q_MainGaulArmy.GetObjList();
-	for (i = 0; i < ol_temp.count; i += 1) {
-		ol_temp[i].AsUnit().SetFood(20);
-		ol_temp[i].AsUnit().SetLevel(l * (1 + difficulty));
+	ol_temp = Union(Q_MainGaulArmy, Q_MainGaulArmyArchers).GetObjList();
+	for (i = ol_temp.count - 1; i >= 0; i -= 1) {
+		ol_temp[i].AsUnit().SetFood(40);
+		ol_temp[i].AsUnit().SetLevel(l * (2 + difficulty));
 	}
-	ol_temp = Q_MainGaulArmyArchers.GetObjList();
-	for (i = 0; i < ol_temp.count; i += 1) {
-		ol_temp[i].AsUnit().SetFood(20);
-		ol_temp[i].AsUnit().SetLevel(l * (1 + difficulty));
-	}
-	if (!Q_MainGaulArmy1.IsEmpty())
-		AttackArea(Q_MainGaulArmy1, "A_LeftPos1");
-	if (!Q_MainGoulWave4.IsEmpty())
-		AttackArea(Q_MainGoulWave4, "A_LeftPos1");
-	if (!Q_MainGaulArmy2.IsEmpty())
-		AttackArea(Q_MainGaulArmy2, "A_MiddlePos1");
-	if (!Q_MainGoulWave5.IsEmpty())
-		AttackArea(Q_MainGoulWave5, "A_MiddlePos1");
+	AttackArea(Q_MainGaulArmy1, "A_LeftPos1");
+	AttackArea(Q_MainGoulWave4, "A_LeftPos1");
+	AttackArea(Q_MainGaulArmy2, "A_MiddlePos1");
+	AttackArea(Q_MainGoulWave5, "A_MiddlePos1");
 	Sleep(35000);
-	if (!Q_MainGaulArmy1.IsEmpty())
-		AttackArea(Q_MainGaulArmy1, "A_LeftPos2");
-	if (!Q_MainGoulWave4.IsEmpty())
-		AttackArea(Q_MainGoulWave4, "A_LeftPos2");
-	if (!Q_MainGaulArmy2.IsEmpty())
-		AttackArea(Q_MainGaulArmy2, "A_MiddlePos2");
-	if (!Q_MainGoulWave5.IsEmpty())
-		AttackArea(Q_MainGoulWave5, "A_MiddlePos2");
+	AttackArea(Q_MainGaulArmy1, "A_LeftPos2");
+	AttackArea(Q_MainGoulWave4, "A_LeftPos2");
+	AttackArea(Q_MainGaulArmy2, "A_MiddlePos2");
+	AttackArea(Q_MainGoulWave5, "A_MiddlePos2");
 	Sleep(60000);
-	if (!Q_MainGaulArmy1.IsEmpty())
-		AttackArea(Q_MainGaulArmy1, "A_LeftPos3");
-	if (!Q_MainGoulWave4.IsEmpty())
-		AttackArea(Q_MainGoulWave4, "A_LeftPos3");
-	if (!Q_MainGaulArmy2.IsEmpty())
-		AttackArea(Q_MainGaulArmy2, "A_MiddlePos3");
-	if (!Q_MainGoulWave5.IsEmpty())
-		AttackArea(Q_MainGoulWave5, "A_MiddlePos3");
+	AttackArea(Q_MainGaulArmy1, "A_LeftPos3");
+	AttackArea(Q_MainGoulWave4, "A_LeftPos3");
+	AttackArea(Q_MainGaulArmy2, "A_MiddlePos3");
+	AttackArea(Q_MainGoulWave5, "A_MiddlePos3");
 	Sleep(120000);
-	if (!Q_MainGoulWave4.IsEmpty())
-		Q_MainGoulWave4.SetCommand("attack", NO_LeftPos.obj.pos);
-	if (!Q_MainGoulWave5.IsEmpty())
-		Q_MainGoulWave5.SetCommand("attack", NO_MiddlePos.obj.pos);
-	Sleep(40000);
-	if (!Q_MainGoulWave4.IsEmpty()) {
+	AttackArea(Q_MainGaulArmy1, "A_LeftPos4");
+	AttackArea(Q_MainGoulWave4, "A_LeftPos4");
+	AttackArea(Q_MainGaulArmy2, "A_MiddlePos4");
+	AttackArea(Q_MainGoulWave5, "A_MiddlePos4");
+	Sleep(30000);
+	if (!Q_MainGoulWave4.IsEmpty) {
 		Q_MainGoulWave4.SetCommand("attack", NO_LeftPos);
 		EnvWriteInt("/En_ArchersAlone", 1);
 	}
-	if (!Q_MainGoulWave5.IsEmpty()) {
+	if (!Q_MainGoulWave5.IsEmpty) {
 		Q_MainGoulWave5.SetCommand("attack", NO_MiddlePos);
 		EnvWriteInt("/En_ArchersAlone", 1);
 	}
 	army_status = 0;
 	while (army_status == 0) {
-		if (WaitHealthBetween(Q_LeftPos, 0, 10, 2000))
+		if (WaitHealthBetween(Q_LeftPos, 0, 20, 2000))
 			army_status = 1;
-		else if (WaitHealthBetween(Q_MiddlePos, 0, 10, 2000))
-			army_status = 1;
-		if (Q_MainGoulWave4.IsEmpty())
-			if (Q_MainGoulWave5.IsEmpty())
-				army_status = 2;
+		else if (WaitHealthBetween(Q_MiddlePos, 0, 20, 2000))
+			army_status = 2;
+		if (Q_MainGoulWave4.IsEmpty)
+			if (Q_MainGoulWave5.IsEmpty)
+				army_status = 3;
 	}
 	if (army_status == 1) {
-		RunAIHelper("AttackingRomanTown2", "guard area", "Q_MainGaulArmy", "A_Village7");
-		RunAIHelper("AttackingRomanTown3", "guard area", "Q_MainGaulArmyArchers", "A_Village7");
+		AttackArea(Union(Q_MainGaulArmy, Q_MainGaulArmyArchers), "A_LeftPos4");
+		Sleep(10000);
+		AttackArea(Union(Q_MainGaulArmy, Q_MainGaulArmyArchers), "A_Village7");
+		Sleep(10000);
+		ol_temp = Union(Q_MainGaulArmy, Q_MainGaulArmyArchers).GetObjList();
+		ol_temp.RemoveFromAllGroups();
+		ol_temp.AddToGroup("MainAttack" + wave);
+		RunAIHelper("MainAttack" + wave, "guard area", "MainAttack" + wave, "A_Village7");
+	}
+	else if (army_status == 2) {
+		AttackArea(Union(Q_MainGaulArmy, Q_MainGaulArmyArchers), "A_MiddlePos4");
+		Sleep(10000);
+		AttackArea(Union(Q_MainGaulArmy, Q_MainGaulArmyArchers), "A_Village7");
+		Sleep(10000);
+		ol_temp = Union(Q_MainGaulArmy, Q_MainGaulArmyArchers).GetObjList();
+		ol_temp.RemoveFromAllGroups();
+		ol_temp.AddToGroup("MainAttack" + wave);
+		RunAIHelper("MainAttack" + wave, "guard area", "MainAttack" + wave, "A_Village7");
 	}
 	else {
-		if (!Q_MainGaulArmy1.IsEmpty()) {
+		if (!Q_MainGaulArmy1.IsEmpty) {
 			Q_MainGaulArmy1.AddToGroup("Q_PreviousMain");
-			ol_temp = Q_MainGaulArmy1.GetObjList();
-			for (i = 0; i < ol_temp.count; i += 1)
-				ol_temp[i].AsUnit().SetFood(0);
+			Q_MainGaulArmy1.SetFood(0);
 			AttackArea(Q_MainGaulArmy1, "A_GermanCamp");
 			EnvWriteInt("/En_SendChasers", 1);
 		}
-		if (!Q_MainGaulArmy2.IsEmpty()) {
+		if (!Q_MainGaulArmy2.IsEmpty) {
 			Q_MainGaulArmy2.AddToGroup("Q_PreviousMain");
-			ol_temp = Q_MainGaulArmy2.GetObjList();
-			for (i = 0; i < ol_temp.count; i += 1)
-				ol_temp[i].AsUnit().SetFood(0);
+			Q_MainGaulArmy2.SetFood(0);
 			AttackArea(Q_MainGaulArmy2, "A_GermanCamp");
 			EnvWriteInt("/En_SendChasers", 1);
 		}

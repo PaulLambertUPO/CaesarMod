@@ -75,4 +75,10 @@
 			wizard=""
 			script="CurrentMap/sequences/seq13.vs">
 		</sequence>
+		<sequence
+			name="NavalHelp"
+			wizard=""
+			script="CurrentMap/sequences/seq14.vs"
+			autorunallowed="no">
+		</sequence>
 	</sequences>

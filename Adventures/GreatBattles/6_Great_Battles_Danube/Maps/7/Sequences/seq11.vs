@@ -24,5 +24,4 @@ UnblockUserInput();
 
 EnvWriteInt("/En_LocalResistenceSpotted", 1);
 WaitEmptyQuery(ClassPlayerAreaObjs(cMilitary, 4, "A_Village1"), -1);
-if (!Q_AlliesFirstBlood.IsEmpty())
-	AttackArea(Q_AlliesFirstBlood, "A_Hideout");
+AttackArea(Q_AlliesFirstBlood, "A_Hideout");

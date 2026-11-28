@@ -11998,14 +11998,14 @@
 	<scriptobj
 		class="Fountain3"
 		num="884"
-	player="4"
+	player="1"
 	healthperc="100"
 	inventorysize="2"
 	slot0="Golden Ankh"
 	slot1="Gem of Wisdom"
 	x="9466"
 	y="3557"
-	flags="0x80000008"
+	flags="0x80000001"
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
@@ -12056,14 +12056,14 @@
 	<scriptobj
 		class="Fountain3"
 		num="888"
-	player="4"
+	player="1"
 	healthperc="100"
 	inventorysize="2"
 	slot0="Silver Ankh"
 	slot1="Gem of Wisdom"
 	x="13680"
 	y="5147"
-	flags="0x80000008"
+	flags="0x80000001"
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
@@ -15621,8 +15621,25 @@
 	dir.x="90"
 	dir.y="-110"/>
 	<scriptobj
-		class="EPriest"
+		class="AdvArea"
 		num="1166"
+	nextmap=""
+	targetarea=""
+	type="1"
+	ptx="15311"
+	pty="10310"
+	r="1000"
+	player="1"
+	healthperc="100"
+	inventorysize="0"
+	x="15311"
+	y="10310"
+	flags="0x80000001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="EPriest"
+		num="1167"
 	display_name="High priest"
 	Level="0"
 	UnitFlags="262144"
@@ -15637,7 +15654,7 @@
 	dir.y="93"/>
 	<scriptobj
 		class="SphinxSmall4"
-		num="1167"
+		num="1168"
 	x="15750"
 	y="10365"
 	flags="0x80000000"
@@ -15645,7 +15662,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="COLUMN ALONE1"
-		num="1168"
+		num="1169"
 	x="15860"
 	y="10473"
 	flags="0x80000000"
@@ -15653,7 +15670,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="SphinxSmall1"
-		num="1169"
+		num="1170"
 	x="15974"
 	y="10342"
 	flags="0x80000000"
@@ -15661,7 +15678,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rock Medium 07"
-		num="1170"
+		num="1171"
 	x="6737"
 	y="10533"
 	flags="0x80000000"
@@ -15669,7 +15686,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rock Medium 04"
-		num="1171"
+		num="1172"
 	x="7586"
 	y="10598"
 	flags="0x80000000"
@@ -15677,7 +15694,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rock Medium 07"
-		num="1172"
+		num="1173"
 	x="9810"
 	y="10677"
 	flags="0x80000000"
@@ -15685,7 +15702,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rock Medium 02"
-		num="1173"
+		num="1174"
 	x="10062"
 	y="10583"
 	flags="0x80000000"
@@ -15693,7 +15710,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="SphinxSmall2"
-		num="1174"
+		num="1175"
 	x="15760"
 	y="10557"
 	flags="0x80000000"
@@ -15701,7 +15718,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="SphinxSmall3"
-		num="1175"
+		num="1176"
 	x="15949"
 	y="10594"
 	flags="0x80000000"
@@ -15709,7 +15726,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1176"
+		num="1177"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -15726,7 +15743,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rock Medium 03"
-		num="1177"
+		num="1178"
 	x="6741"
 	y="10786"
 	flags="0x80000000"
@@ -15734,7 +15751,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="COLUMNS2"
-		num="1178"
+		num="1179"
 	x="15456"
 	y="10898"
 	flags="0x80000000"
@@ -15742,24 +15759,10 @@
 	dir.y="1"/>
 	<scriptobj
 		class="COLUMNS2"
-		num="1179"
+		num="1180"
 	x="15214"
 	y="11155"
 	flags="0x80000000"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="EAxetrower"
-		num="1180"
-	Level="4"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="7401"
-	y="12450"
-	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
@@ -15772,7 +15775,7 @@
 	stamina="10"
 	inventorysize="0"
 	x="7401"
-	y="12500"
+	y="12450"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15785,8 +15788,8 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7451"
-	y="12450"
+	x="7401"
+	y="12500"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15800,7 +15803,7 @@
 	stamina="10"
 	inventorysize="0"
 	x="7451"
-	y="12500"
+	y="12450"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15813,7 +15816,7 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7501"
+	x="7451"
 	y="12500"
 	flags="0xA0400001"
 	dir.x="0"
@@ -15827,8 +15830,8 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7551"
-	y="12450"
+	x="7501"
+	y="12500"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15842,7 +15845,7 @@
 	stamina="10"
 	inventorysize="0"
 	x="7551"
-	y="12500"
+	y="12450"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15855,8 +15858,8 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7601"
-	y="12450"
+	x="7551"
+	y="12500"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15870,13 +15873,27 @@
 	stamina="10"
 	inventorysize="0"
 	x="7601"
-	y="12500"
+	y="12450"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
 		class="EAxetrower"
 		num="1189"
+	Level="4"
+	UnitFlags="131072"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="7601"
+	y="12500"
+	flags="0xA0400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="EAxetrower"
+		num="1190"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -15890,7 +15907,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EAxetrower"
-		num="1190"
+		num="1191"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -15904,20 +15921,6 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EAxetrower"
-		num="1191"
-	Level="4"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="7825"
-	y="12503"
-	flags="0xA0400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="EAxetrower"
 		num="1192"
 	Level="4"
 	UnitFlags="131072"
@@ -15925,7 +15928,7 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7875"
+	x="7825"
 	y="12503"
 	flags="0xA0400001"
 	dir.x="0"
@@ -15939,8 +15942,8 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7925"
-	y="12453"
+	x="7875"
+	y="12503"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -15954,13 +15957,27 @@
 	stamina="10"
 	inventorysize="0"
 	x="7925"
+	y="12453"
+	flags="0xA0400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="EAxetrower"
+		num="1195"
+	Level="4"
+	UnitFlags="131072"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="7925"
 	y="12503"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
 		class="EHero1"
-		num="1195"
+		num="1196"
 	hsTeamAttack="0"
 	hsQuickMarch="0"
 	hsHealing="0"
@@ -15981,7 +15998,7 @@
 	dir.y="40"/>
 	<scriptobj
 		class="EAxetrower"
-		num="1196"
+		num="1197"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -15995,7 +16012,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EPriest"
-		num="1197"
+		num="1198"
 	display_name="Grand priest"
 	Level="0"
 	UnitFlags="262144"
@@ -16010,20 +16027,6 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EAxetrower"
-		num="1198"
-	Level="4"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="7975"
-	y="12453"
-	flags="0xA0400001"
-	dir.x="0"
-	dir.y="1"/>
-	<scriptobj
-		class="EAxetrower"
 		num="1199"
 	Level="4"
 	UnitFlags="131072"
@@ -16032,7 +16035,7 @@
 	stamina="10"
 	inventorysize="0"
 	x="7975"
-	y="12503"
+	y="12453"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -16045,8 +16048,8 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="8025"
-	y="12453"
+	x="7975"
+	y="12503"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
@@ -16060,13 +16063,27 @@
 	stamina="10"
 	inventorysize="0"
 	x="8025"
+	y="12453"
+	flags="0xA0400001"
+	dir.x="0"
+	dir.y="1"/>
+	<scriptobj
+		class="EAxetrower"
+		num="1202"
+	Level="4"
+	UnitFlags="131072"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="8025"
 	y="12503"
 	flags="0xA0400001"
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1202"
+		num="1203"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16083,7 +16100,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1203"
+		num="1204"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16100,7 +16117,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHero3"
-		num="1204"
+		num="1205"
 	hsTeamDefense="0"
 	hsQuickMarch="0"
 	hsHealing="0"
@@ -16121,7 +16138,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1205"
+		num="1206"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16138,7 +16155,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="COLUMN ALONE1"
-		num="1206"
+		num="1207"
 	x="1519"
 	y="13307"
 	flags="0x80000000"
@@ -16146,7 +16163,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1207"
+		num="1208"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16157,7 +16174,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1208"
+		num="1209"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16168,7 +16185,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EGuardian"
-		num="1209"
+		num="1210"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16182,7 +16199,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1210"
+		num="1211"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16196,7 +16213,7 @@
 	dir.y="903"/>
 	<scriptobj
 		class="AdvArea"
-		num="1211"
+		num="1212"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16213,7 +16230,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EGuardian"
-		num="1212"
+		num="1213"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16227,7 +16244,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1213"
+		num="1214"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16239,20 +16256,6 @@
 	flags="0xA0400001"
 	dir.x="19"
 	dir.y="903"/>
-	<scriptobj
-		class="EGuardian"
-		num="1214"
-	Level="4"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="7207"
-	y="13069"
-	flags="0xA0400001"
-	dir.x="-11"
-	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
 		num="1215"
@@ -16263,13 +16266,27 @@
 	stamina="10"
 	inventorysize="0"
 	x="7207"
+	y="13069"
+	flags="0xA0400001"
+	dir.x="-11"
+	dir.y="933"/>
+	<scriptobj
+		class="EGuardian"
+		num="1216"
+	Level="4"
+	UnitFlags="131072"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="7207"
 	y="13099"
 	flags="0xA0400001"
 	dir.x="-11"
 	dir.y="903"/>
 	<scriptobj
 		class="EGuardian"
-		num="1216"
+		num="1217"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16283,7 +16300,7 @@
 	dir.y="903"/>
 	<scriptobj
 		class="EGuardian"
-		num="1217"
+		num="1218"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16297,7 +16314,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1218"
+		num="1219"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16311,7 +16328,7 @@
 	dir.y="903"/>
 	<scriptobj
 		class="EGuardian"
-		num="1219"
+		num="1220"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16325,7 +16342,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1220"
+		num="1221"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16339,7 +16356,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1221"
+		num="1222"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16351,20 +16368,6 @@
 	flags="0xA0400001"
 	dir.x="-131"
 	dir.y="903"/>
-	<scriptobj
-		class="EGuardian"
-		num="1222"
-	Level="4"
-	UnitFlags="131072"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="7357"
-	y="13069"
-	flags="0xA0400001"
-	dir.x="-161"
-	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
 		num="1223"
@@ -16375,10 +16378,10 @@
 	stamina="10"
 	inventorysize="0"
 	x="7357"
-	y="13099"
+	y="13069"
 	flags="0xA0400001"
 	dir.x="-161"
-	dir.y="903"/>
+	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
 		num="1224"
@@ -16388,11 +16391,11 @@
 	healthperc="100"
 	stamina="10"
 	inventorysize="0"
-	x="7387"
-	y="13069"
+	x="7357"
+	y="13099"
 	flags="0xA0400001"
-	dir.x="-191"
-	dir.y="933"/>
+	dir.x="-161"
+	dir.y="903"/>
 	<scriptobj
 		class="EGuardian"
 		num="1225"
@@ -16403,13 +16406,27 @@
 	stamina="10"
 	inventorysize="0"
 	x="7387"
+	y="13069"
+	flags="0xA0400001"
+	dir.x="-191"
+	dir.y="933"/>
+	<scriptobj
+		class="EGuardian"
+		num="1226"
+	Level="4"
+	UnitFlags="131072"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="7387"
 	y="13099"
 	flags="0xA0400001"
 	dir.x="-191"
 	dir.y="903"/>
 	<scriptobj
 		class="EGuardian"
-		num="1226"
+		num="1227"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16423,7 +16440,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1227"
+		num="1228"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16437,7 +16454,7 @@
 	dir.y="903"/>
 	<scriptobj
 		class="EGuardian"
-		num="1228"
+		num="1229"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16451,7 +16468,7 @@
 	dir.y="933"/>
 	<scriptobj
 		class="EGuardian"
-		num="1229"
+		num="1230"
 	Level="4"
 	UnitFlags="131072"
 	player="1"
@@ -16465,7 +16482,7 @@
 	dir.y="903"/>
 	<scriptobj
 		class="AdvArea"
-		num="1230"
+		num="1231"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16482,7 +16499,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Obelisk2"
-		num="1231"
+		num="1232"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16493,7 +16510,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1232"
+		num="1233"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16504,7 +16521,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EPriest"
-		num="1233"
+		num="1234"
 	Level="9"
 	UnitFlags="262144"
 	player="1"
@@ -16518,7 +16535,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1234"
+		num="1235"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16535,7 +16552,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Camel"
-		num="1235"
+		num="1236"
 	amount="100"
 	type="1"
 	Level="0"
@@ -16551,7 +16568,7 @@
 	dir.y="103"/>
 	<scriptobj
 		class="AdvArea"
-		num="1236"
+		num="1237"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16568,7 +16585,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EVillager"
-		num="1237"
+		num="1238"
 	Level="0"
 	UnitFlags="262144"
 	player="3"
@@ -16582,7 +16599,7 @@
 	dir.y="21"/>
 	<scriptobj
 		class="Flame"
-		num="1238"
+		num="1239"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16593,7 +16610,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1239"
+		num="1240"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16604,7 +16621,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1240"
+		num="1241"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16615,7 +16632,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1241"
+		num="1242"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16626,7 +16643,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1242"
+		num="1243"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16637,7 +16654,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1243"
+		num="1244"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16648,7 +16665,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EPriest"
-		num="1244"
+		num="1245"
 	Level="9"
 	UnitFlags="262144"
 	player="1"
@@ -16662,7 +16679,7 @@
 	dir.y="83"/>
 	<scriptobj
 		class="Flame"
-		num="1245"
+		num="1246"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16673,7 +16690,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1246"
+		num="1247"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16684,7 +16701,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1247"
+		num="1248"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16695,7 +16712,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1248"
+		num="1249"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16706,7 +16723,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1249"
+		num="1250"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16723,7 +16740,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Obelisk2"
-		num="1250"
+		num="1251"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16734,7 +16751,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EPriest"
-		num="1251"
+		num="1252"
 	Level="9"
 	UnitFlags="262144"
 	player="1"
@@ -16748,7 +16765,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1252"
+		num="1253"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16759,7 +16776,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1253"
+		num="1254"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16776,7 +16793,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Obelisk2"
-		num="1254"
+		num="1255"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16787,7 +16804,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1255"
+		num="1256"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16804,7 +16821,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Camel"
-		num="1256"
+		num="1257"
 	amount="100"
 	type="1"
 	Level="0"
@@ -16820,7 +16837,7 @@
 	dir.y="132"/>
 	<scriptobj
 		class="Flame"
-		num="1257"
+		num="1258"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16831,7 +16848,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1258"
+		num="1259"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16848,7 +16865,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Obelisk2"
-		num="1259"
+		num="1260"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16859,7 +16876,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1260"
+		num="1261"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16870,7 +16887,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EPriest"
-		num="1261"
+		num="1262"
 	Level="9"
 	UnitFlags="262144"
 	player="1"
@@ -16884,7 +16901,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1262"
+		num="1263"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16895,7 +16912,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1263"
+		num="1264"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16906,7 +16923,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Flame"
-		num="1264"
+		num="1265"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16917,7 +16934,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1265"
+		num="1266"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -16934,7 +16951,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EVillager"
-		num="1266"
+		num="1267"
 	Level="0"
 	UnitFlags="262144"
 	player="3"
@@ -16948,7 +16965,7 @@
 	dir.y="160"/>
 	<scriptobj
 		class="Flame"
-		num="1267"
+		num="1268"
 	player="1"
 	healthperc="100"
 	inventorysize="0"
@@ -16959,7 +16976,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Camel"
-		num="1268"
+		num="1269"
 	amount="100"
 	type="1"
 	Level="0"
@@ -16975,7 +16992,7 @@
 	dir.y="84"/>
 	<scriptobj
 		class="EWVillager"
-		num="1269"
+		num="1270"
 	Level="0"
 	UnitFlags="262144"
 	player="3"
@@ -16989,7 +17006,7 @@
 	dir.y="16"/>
 	<scriptobj
 		class="AdvArea"
-		num="1270"
+		num="1271"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -17006,7 +17023,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="AdvArea"
-		num="1271"
+		num="1272"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -17023,7 +17040,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CBerberAssassin"
-		num="1272"
+		num="1273"
 	display_name="Mercenary leader"
 	Level="0"
 	UnitFlags="262144"
@@ -17038,7 +17055,7 @@
 	dir.y="-106"/>
 	<scriptobj
 		class="AdvArea"
-		num="1273"
+		num="1274"
 	nextmap=""
 	targetarea=""
 	type="1"
@@ -17055,7 +17072,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWVillager"
-		num="1274"
+		num="1275"
 	Level="0"
 	UnitFlags="262144"
 	player="3"
@@ -17069,7 +17086,7 @@
 	dir.y="18"/>
 	<scriptobj
 		class="Camel"
-		num="1275"
+		num="1276"
 	amount="100"
 	type="1"
 	Level="0"
@@ -17085,7 +17102,7 @@
 	dir.y="100"/>
 	<scriptobj
 		class="CWarElephant"
-		num="1276"
+		num="1277"
 	Level="11"
 	UnitFlags="393216"
 	player="1"
@@ -17099,7 +17116,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CWarElephant"
-		num="1277"
+		num="1278"
 	Level="11"
 	UnitFlags="393216"
 	player="1"
@@ -17113,7 +17130,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CWarElephant"
-		num="1278"
+		num="1279"
 	Level="11"
 	UnitFlags="393216"
 	player="1"
@@ -17127,7 +17144,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CWarElephant"
-		num="1279"
+		num="1280"
 	Level="11"
 	UnitFlags="393216"
 	player="1"
@@ -17141,7 +17158,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CWarElephant"
-		num="1280"
+		num="1281"
 	Level="11"
 	UnitFlags="393216"
 	player="1"
@@ -17155,7 +17172,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CWarElephant"
-		num="1281"
+		num="1282"
 	Level="11"
 	UnitFlags="393216"
 	player="1"
@@ -17182,7 +17199,7 @@
 			name="S_Town">
 	<scriptobj
 		class="ETower"
-		num="1282"
+		num="1283"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17194,7 +17211,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsN"
-		num="1283"
+		num="1284"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17206,7 +17223,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1284"
+		num="1285"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17218,7 +17235,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1285"
+		num="1286"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17230,7 +17247,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsN"
-		num="1286"
+		num="1287"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17242,7 +17259,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1287"
+		num="1288"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17254,7 +17271,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsNW"
-		num="1288"
+		num="1289"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17266,7 +17283,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1289"
+		num="1290"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17278,7 +17295,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EMarket"
-		num="1290"
+		num="1291"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17290,7 +17307,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="CTavern"
-		num="1291"
+		num="1292"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17302,7 +17319,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsW"
-		num="1292"
+		num="1293"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17314,7 +17331,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1293"
+		num="1294"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17326,7 +17343,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETempleOfOsiris"
-		num="1294"
+		num="1295"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17338,7 +17355,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsNE"
-		num="1295"
+		num="1296"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17350,7 +17367,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1296"
+		num="1297"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17362,7 +17379,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1297"
+		num="1298"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17374,7 +17391,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsW"
-		num="1298"
+		num="1299"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17386,7 +17403,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1299"
+		num="1300"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17398,7 +17415,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETempleOfHorusAndAnubis"
-		num="1300"
+		num="1301"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17410,7 +17427,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1301"
+		num="1302"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17422,7 +17439,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsE"
-		num="1302"
+		num="1303"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17434,7 +17451,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1303"
+		num="1304"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17446,7 +17463,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1304"
+		num="1305"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17458,7 +17475,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsW"
-		num="1305"
+		num="1306"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17470,7 +17487,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETownhall"
-		num="1306"
+		num="1307"
 	data="-1"
 	display_name="Herakleopolis Magna"
 	player="1"
@@ -17484,7 +17501,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1307"
+		num="1308"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17496,7 +17513,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsE"
-		num="1308"
+		num="1309"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17508,7 +17525,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsW"
-		num="1309"
+		num="1310"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17520,7 +17537,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1310"
+		num="1311"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17532,7 +17549,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsW"
-		num="1311"
+		num="1312"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17544,7 +17561,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EBarracks"
-		num="1312"
+		num="1313"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17556,7 +17573,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EBlacksmith"
-		num="1313"
+		num="1314"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17568,7 +17585,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1314"
+		num="1315"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17580,7 +17597,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsE"
-		num="1315"
+		num="1316"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17592,7 +17609,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsE"
-		num="1316"
+		num="1317"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17604,7 +17621,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1317"
+		num="1318"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17616,7 +17633,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsSW"
-		num="1318"
+		num="1319"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17628,7 +17645,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsSE"
-		num="1319"
+		num="1320"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17640,7 +17657,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1320"
+		num="1321"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17652,7 +17669,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1321"
+		num="1322"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17664,7 +17681,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1322"
+		num="1323"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17676,7 +17693,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1323"
+		num="1324"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17688,7 +17705,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsS"
-		num="1324"
+		num="1325"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17700,7 +17717,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1325"
+		num="1326"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17712,7 +17729,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1326"
+		num="1327"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17724,7 +17741,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="ETower"
-		num="1327"
+		num="1328"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17736,7 +17753,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EWallsS"
-		num="1328"
+		num="1329"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -17762,7 +17779,7 @@
 			name="S_BadGuys2">
 	<scriptobj
 		class="RTower01"
-		num="1329"
+		num="1330"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17774,7 +17791,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1330"
+		num="1331"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17786,7 +17803,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1331"
+		num="1332"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17798,7 +17815,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1332"
+		num="1333"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17810,7 +17827,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsN"
-		num="1333"
+		num="1334"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17822,7 +17839,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse06"
-		num="1334"
+		num="1335"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17834,7 +17851,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1335"
+		num="1336"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17846,7 +17863,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1336"
+		num="1337"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17858,7 +17875,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsN"
-		num="1337"
+		num="1338"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17870,7 +17887,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1338"
+		num="1339"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17882,7 +17899,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1339"
+		num="1340"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17894,7 +17911,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1340"
+		num="1341"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17906,7 +17923,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse06"
-		num="1341"
+		num="1342"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17918,7 +17935,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1342"
+		num="1343"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17930,7 +17947,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse06"
-		num="1343"
+		num="1344"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17942,7 +17959,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1344"
+		num="1345"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17954,7 +17971,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1345"
+		num="1346"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17966,7 +17983,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1346"
+		num="1347"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -17978,7 +17995,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTownhall"
-		num="1347"
+		num="1348"
 	data="-1"
 	display_name="Saqqara"
 	player="4"
@@ -17992,7 +18009,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1348"
+		num="1349"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18004,7 +18021,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1349"
+		num="1350"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18016,7 +18033,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1350"
+		num="1351"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18028,7 +18045,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsW"
-		num="1351"
+		num="1352"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18040,7 +18057,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1352"
+		num="1353"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18052,7 +18069,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1353"
+		num="1354"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18064,7 +18081,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse05"
-		num="1354"
+		num="1355"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18076,7 +18093,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1355"
+		num="1356"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18088,7 +18105,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1356"
+		num="1357"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18100,7 +18117,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsW"
-		num="1357"
+		num="1358"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18112,7 +18129,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1358"
+		num="1359"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18124,7 +18141,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse05"
-		num="1359"
+		num="1360"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18136,7 +18153,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTavern"
-		num="1360"
+		num="1361"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18148,7 +18165,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsE"
-		num="1361"
+		num="1362"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18160,7 +18177,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1362"
+		num="1363"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18172,7 +18189,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1363"
+		num="1364"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18184,7 +18201,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1364"
+		num="1365"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18196,7 +18213,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1365"
+		num="1366"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18208,7 +18225,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse05"
-		num="1366"
+		num="1367"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18220,7 +18237,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="Rhouse05"
-		num="1367"
+		num="1368"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18232,7 +18249,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1368"
+		num="1369"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18244,7 +18261,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGateE"
-		num="1369"
+		num="1370"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18256,7 +18273,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1370"
+		num="1371"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18268,7 +18285,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1371"
+		num="1372"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18280,7 +18297,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTavern"
-		num="1372"
+		num="1373"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18292,7 +18309,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1373"
+		num="1374"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18304,7 +18321,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1374"
+		num="1375"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18316,7 +18333,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1375"
+		num="1376"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18328,7 +18345,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1376"
+		num="1377"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18340,7 +18357,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSE"
-		num="1377"
+		num="1378"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18352,7 +18369,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1378"
+		num="1379"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18364,7 +18381,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1379"
+		num="1380"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18376,7 +18393,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1380"
+		num="1381"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18388,7 +18405,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGateSE"
-		num="1381"
+		num="1382"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18400,7 +18417,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1382"
+		num="1383"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18412,7 +18429,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSE"
-		num="1383"
+		num="1384"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18424,7 +18441,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1384"
+		num="1385"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18436,7 +18453,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1385"
+		num="1386"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18448,7 +18465,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsS"
-		num="1386"
+		num="1387"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18474,7 +18491,7 @@
 			name="S_BadGuys1">
 	<scriptobj
 		class="RWallsN"
-		num="1387"
+		num="1388"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18486,7 +18503,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1388"
+		num="1389"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18498,7 +18515,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsN"
-		num="1389"
+		num="1390"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18510,7 +18527,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1390"
+		num="1391"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18522,7 +18539,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1391"
+		num="1392"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18534,7 +18551,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1392"
+		num="1393"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18546,7 +18563,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1393"
+		num="1394"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18558,7 +18575,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1394"
+		num="1395"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18570,7 +18587,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1395"
+		num="1396"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18582,7 +18599,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1396"
+		num="1397"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18594,7 +18611,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsN"
-		num="1397"
+		num="1398"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18606,7 +18623,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1398"
+		num="1399"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18618,7 +18635,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsN"
-		num="1399"
+		num="1400"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18630,7 +18647,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1400"
+		num="1401"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18642,7 +18659,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsN"
-		num="1401"
+		num="1402"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18654,7 +18671,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1402"
+		num="1403"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18666,7 +18683,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsW"
-		num="1403"
+		num="1404"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18678,7 +18695,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1404"
+		num="1405"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18690,7 +18707,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RArena"
-		num="1405"
+		num="1406"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18702,7 +18719,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1406"
+		num="1407"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18714,7 +18731,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1407"
+		num="1408"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18726,7 +18743,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNE"
-		num="1408"
+		num="1409"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18738,7 +18755,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1409"
+		num="1410"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18750,7 +18767,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsW"
-		num="1410"
+		num="1411"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18762,7 +18779,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTownhall"
-		num="1411"
+		num="1412"
 	data="-1"
 	display_name="Memphis"
 	player="4"
@@ -18776,7 +18793,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsE"
-		num="1412"
+		num="1413"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18788,7 +18805,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1413"
+		num="1414"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18800,7 +18817,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1414"
+		num="1415"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18812,7 +18829,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1415"
+		num="1416"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18824,7 +18841,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1416"
+		num="1417"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18836,7 +18853,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1417"
+		num="1418"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18848,7 +18865,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1418"
+		num="1419"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18860,7 +18877,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTemple"
-		num="1419"
+		num="1420"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18872,7 +18889,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1420"
+		num="1421"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18884,7 +18901,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsE"
-		num="1421"
+		num="1422"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18896,7 +18913,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1422"
+		num="1423"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18908,7 +18925,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1423"
+		num="1424"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18920,7 +18937,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsNW"
-		num="1424"
+		num="1425"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18932,7 +18949,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1425"
+		num="1426"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18944,7 +18961,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1426"
+		num="1427"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18956,7 +18973,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTemple"
-		num="1427"
+		num="1428"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18968,7 +18985,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1428"
+		num="1429"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18980,7 +18997,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsE"
-		num="1429"
+		num="1430"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -18992,7 +19009,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsW"
-		num="1430"
+		num="1431"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19004,7 +19021,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1431"
+		num="1432"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19016,7 +19033,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1432"
+		num="1433"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19028,7 +19045,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1433"
+		num="1434"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19040,7 +19057,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1434"
+		num="1435"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19052,7 +19069,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1435"
+		num="1436"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19064,7 +19081,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RArena"
-		num="1436"
+		num="1437"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19076,7 +19093,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsE"
-		num="1437"
+		num="1438"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19088,7 +19105,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1438"
+		num="1439"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19100,7 +19117,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsE"
-		num="1439"
+		num="1440"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19112,7 +19129,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGateSW"
-		num="1440"
+		num="1441"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19124,7 +19141,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1441"
+		num="1442"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19136,7 +19153,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1442"
+		num="1443"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19148,7 +19165,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSE"
-		num="1443"
+		num="1444"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19160,7 +19177,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1444"
+		num="1445"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19172,7 +19189,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1445"
+		num="1446"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19184,7 +19201,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1446"
+		num="1447"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19196,7 +19213,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1447"
+		num="1448"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19208,7 +19225,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1448"
+		num="1449"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19220,7 +19237,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsS"
-		num="1449"
+		num="1450"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19232,7 +19249,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsS"
-		num="1450"
+		num="1451"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19244,7 +19261,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSE"
-		num="1451"
+		num="1452"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19256,7 +19273,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1452"
+		num="1453"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19268,7 +19285,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1453"
+		num="1454"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19280,7 +19297,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGateS"
-		num="1454"
+		num="1455"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19292,7 +19309,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1455"
+		num="1456"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19304,7 +19321,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1456"
+		num="1457"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19316,7 +19333,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSE"
-		num="1457"
+		num="1458"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19328,7 +19345,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1458"
+		num="1459"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19340,7 +19357,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1459"
+		num="1460"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19352,7 +19369,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1460"
+		num="1461"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19364,7 +19381,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSW"
-		num="1461"
+		num="1462"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19376,7 +19393,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1462"
+		num="1463"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19388,7 +19405,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsS"
-		num="1463"
+		num="1464"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19400,7 +19417,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RTower01"
-		num="1464"
+		num="1465"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19412,7 +19429,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RWallsSE"
-		num="1465"
+		num="1466"
 	player="4"
 	healthperc="100"
 	stamina="20"
@@ -19438,7 +19455,7 @@
 			name="">
 	<scriptobj
 		class="Teleport_2"
-		num="1466"
+		num="1467"
 	destination_set="4"
 	player="15"
 	healthperc="100"
@@ -19465,7 +19482,7 @@
 			name="">
 	<scriptobj
 		class="Teleport_2"
-		num="1467"
+		num="1468"
 	destination_set="3"
 	player="15"
 	healthperc="100"
@@ -19492,7 +19509,7 @@
 			name="">
 	<scriptobj
 		class="Teleport_1"
-		num="1468"
+		num="1469"
 	destination_set="6"
 	player="15"
 	healthperc="100"
@@ -19519,7 +19536,7 @@
 			name="">
 	<scriptobj
 		class="Teleport_1"
-		num="1469"
+		num="1470"
 	destination_set="5"
 	player="15"
 	healthperc="100"
@@ -19546,7 +19563,7 @@
 			name="">
 	<scriptobj
 		class="Teleport_1"
-		num="1470"
+		num="1471"
 	destination_set="8"
 	player="15"
 	healthperc="100"
@@ -19573,7 +19590,7 @@
 			name="">
 	<scriptobj
 		class="Teleport_1"
-		num="1471"
+		num="1472"
 	destination_set="7"
 	player="15"
 	healthperc="100"
@@ -19589,18 +19606,18 @@
 			id="9"
 			player="1"
 			classoffirstbuilding="EVillage"
-			maxpopulation="40"
+			maxpopulation="30"
 			extrasentries="0"
 			maxgold="5000"
 			maxfood="5000"
-			population="40"
+			population="30"
 			gold="0"
 			food="100"
 			icon=""
 			name="S_Village1">
 	<scriptobj
 		class="EHouse1"
-		num="1472"
+		num="1473"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19612,7 +19629,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse2"
-		num="1473"
+		num="1474"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19624,7 +19641,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1474"
+		num="1475"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19636,7 +19653,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EVillage"
-		num="1475"
+		num="1476"
 	data="-1"
 	player="1"
 	healthperc="100"
@@ -19649,7 +19666,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse2"
-		num="1476"
+		num="1477"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19661,7 +19678,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse2"
-		num="1477"
+		num="1478"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19676,18 +19693,18 @@
 			id="10"
 			player="1"
 			classoffirstbuilding="EVillage"
-			maxpopulation="40"
+			maxpopulation="30"
 			extrasentries="0"
 			maxgold="5000"
 			maxfood="5000"
-			population="40"
+			population="30"
 			gold="0"
 			food="100"
 			icon=""
 			name="S_Village3">
 	<scriptobj
 		class="EHouse1"
-		num="1478"
+		num="1479"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19699,7 +19716,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse2"
-		num="1479"
+		num="1480"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19711,7 +19728,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EVillage"
-		num="1480"
+		num="1481"
 	data="-1"
 	player="1"
 	healthperc="100"
@@ -19724,7 +19741,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse3"
-		num="1481"
+		num="1482"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19736,7 +19753,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1482"
+		num="1483"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19748,7 +19765,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1483"
+		num="1484"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19774,7 +19791,7 @@
 			name="S_TributeFort">
 	<scriptobj
 		class="EOutpost"
-		num="1484"
+		num="1485"
 	player="2"
 	healthperc="100"
 	stamina="20"
@@ -19789,18 +19806,18 @@
 			id="12"
 			player="1"
 			classoffirstbuilding="EVillage"
-			maxpopulation="40"
+			maxpopulation="30"
 			extrasentries="0"
 			maxgold="5000"
 			maxfood="5000"
-			population="40"
+			population="30"
 			gold="0"
 			food="100"
 			icon=""
 			name="S_Village2">
 	<scriptobj
 		class="EHouse2"
-		num="1485"
+		num="1486"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19812,7 +19829,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1486"
+		num="1487"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19824,7 +19841,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse2"
-		num="1487"
+		num="1488"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19836,7 +19853,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EVillage"
-		num="1488"
+		num="1489"
 	data="-1"
 	player="1"
 	healthperc="100"
@@ -19849,7 +19866,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1489"
+		num="1490"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19861,7 +19878,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse3"
-		num="1490"
+		num="1491"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19876,18 +19893,18 @@
 			id="13"
 			player="1"
 			classoffirstbuilding="EVillage"
-			maxpopulation="40"
+			maxpopulation="30"
 			extrasentries="0"
 			maxgold="5000"
 			maxfood="5000"
-			population="40"
+			population="30"
 			gold="0"
 			food="100"
 			icon=""
 			name="S_Village4">
 	<scriptobj
 		class="EHouse3"
-		num="1491"
+		num="1492"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19899,7 +19916,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1492"
+		num="1493"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19911,7 +19928,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EVillage"
-		num="1493"
+		num="1494"
 	data="-1"
 	player="1"
 	healthperc="100"
@@ -19924,7 +19941,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse3"
-		num="1494"
+		num="1495"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19936,7 +19953,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1495"
+		num="1496"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19948,7 +19965,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="EHouse1"
-		num="1496"
+		num="1497"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -19974,7 +19991,7 @@
 			name="">
 	<scriptobj
 		class="EOutpost"
-		num="1497"
+		num="1498"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -20000,7 +20017,7 @@
 			name="">
 	<scriptobj
 		class="EOutpost"
-		num="1498"
+		num="1499"
 	player="1"
 	healthperc="100"
 	stamina="20"
@@ -20026,7 +20043,7 @@
 			name="">
 	<scriptobj
 		class="Shrine"
-		num="1499"
+		num="1500"
 	data="-1"
 	player="1"
 	healthperc="100"
@@ -20060,9 +20077,7 @@
 			name="AxeThrowers"
 			type="1">
 			<obj
-				num="1196"/>
-			<obj
-				num="1180"/>
+				num="1197"/>
 			<obj
 				num="1181"/>
 			<obj
@@ -20092,13 +20107,15 @@
 			<obj
 				num="1194"/>
 			<obj
-				num="1198"/>
+				num="1195"/>
 			<obj
 				num="1199"/>
 			<obj
 				num="1200"/>
 			<obj
 				num="1201"/>
+			<obj
+				num="1202"/>
 		</group>
 		<group
 			name="BG1"
@@ -21444,25 +21461,25 @@
 			name="Camel1"
 			type="1">
 			<obj
-				num="1235"/>
+				num="1236"/>
 		</group>
 		<group
 			name="Camel2"
 			type="1">
 			<obj
-				num="1268"/>
+				num="1269"/>
 		</group>
 		<group
 			name="Camel3"
 			type="1">
 			<obj
-				num="1275"/>
+				num="1276"/>
 		</group>
 		<group
 			name="Camel4"
 			type="1">
 			<obj
-				num="1256"/>
+				num="1257"/>
 		</group>
 		<group
 			name="DefenceLeft"
@@ -21822,17 +21839,17 @@
 			name="Elephants"
 			type="1">
 			<obj
-				num="1279"/>
-			<obj
-				num="1278"/>
-			<obj
 				num="1280"/>
 			<obj
-				num="1276"/>
+				num="1279"/>
+			<obj
+				num="1281"/>
 			<obj
 				num="1277"/>
 			<obj
-				num="1281"/>
+				num="1278"/>
+			<obj
+				num="1282"/>
 		</group>
 		<group
 			name="Final"
@@ -22212,13 +22229,11 @@
 			name="NileGuardians"
 			type="1">
 			<obj
-				num="1229"/>
-			<obj
-				num="1209"/>
+				num="1230"/>
 			<obj
 				num="1210"/>
 			<obj
-				num="1212"/>
+				num="1211"/>
 			<obj
 				num="1213"/>
 			<obj
@@ -22251,18 +22266,20 @@
 				num="1227"/>
 			<obj
 				num="1228"/>
+			<obj
+				num="1229"/>
 		</group>
 		<group
 			name="Priest"
 			type="1">
 			<obj
-				num="1233"/>
+				num="1234"/>
 			<obj
-				num="1244"/>
+				num="1245"/>
 			<obj
-				num="1261"/>
+				num="1262"/>
 			<obj
-				num="1251"/>
+				num="1252"/>
 		</group>
 		<group
 			name="Ptolemy"
@@ -22274,25 +22291,25 @@
 			name="Slave1"
 			type="1">
 			<obj
-				num="1237"/>
+				num="1238"/>
 		</group>
 		<group
 			name="Slave2"
 			type="1">
 			<obj
-				num="1269"/>
+				num="1270"/>
 		</group>
 		<group
 			name="Slave3"
 			type="1">
 			<obj
-				num="1274"/>
+				num="1275"/>
 		</group>
 		<group
 			name="Slave4"
 			type="1">
 			<obj
-				num="1266"/>
+				num="1267"/>
 		</group>
 		<group
 			name="TempDefence"
@@ -22334,31 +22351,31 @@
 			name="A_AdvanceA4"
 			type="0">
 			<obj
-				num="1202"/>
+				num="1203"/>
 		</group>
 		<group
 			name="A_AdvanceA5"
 			type="0">
 			<obj
-				num="1270"/>
+				num="1271"/>
 		</group>
 		<group
 			name="A_AdvanceA6"
 			type="0">
 			<obj
-				num="1255"/>
+				num="1256"/>
 		</group>
 		<group
 			name="A_AdvanceA7"
 			type="0">
 			<obj
-				num="1273"/>
+				num="1274"/>
 		</group>
 		<group
 			name="A_AdvanceA8"
 			type="0">
 			<obj
-				num="1203"/>
+				num="1204"/>
 		</group>
 		<group
 			name="A_AdvanceB1"
@@ -22382,61 +22399,61 @@
 			name="A_AdvanceB4"
 			type="0">
 			<obj
-				num="1176"/>
+				num="1177"/>
 		</group>
 		<group
 			name="A_AdvanceB5"
 			type="0">
 			<obj
-				num="1236"/>
+				num="1237"/>
 		</group>
 		<group
 			name="A_AdvanceB6"
 			type="0">
 			<obj
-				num="1265"/>
+				num="1266"/>
 		</group>
 		<group
 			name="A_AdvanceB7"
 			type="0">
 			<obj
-				num="1271"/>
+				num="1272"/>
 		</group>
 		<group
 			name="A_AdvanceB8"
 			type="0">
 			<obj
-				num="1211"/>
+				num="1212"/>
 		</group>
 		<group
 			name="A_Altar1"
 			type="0">
 			<obj
-				num="1230"/>
+				num="1231"/>
 		</group>
 		<group
 			name="A_Altar2"
 			type="0">
 			<obj
-				num="1253"/>
+				num="1254"/>
 		</group>
 		<group
 			name="A_Altar3"
 			type="0">
 			<obj
-				num="1249"/>
+				num="1250"/>
 		</group>
 		<group
 			name="A_Altar4"
 			type="0">
 			<obj
-				num="1258"/>
+				num="1259"/>
 		</group>
 		<group
 			name="A_Annihilate"
 			type="0">
 			<obj
-				num="1205"/>
+				num="1206"/>
 		</group>
 		<group
 			name="A_CityBG1"
@@ -22460,7 +22477,7 @@
 			name="A_Elephants"
 			type="0">
 			<obj
-				num="1234"/>
+				num="1235"/>
 		</group>
 		<group
 			name="A_MovePointA1"
@@ -22499,64 +22516,70 @@
 				num="1164"/>
 		</group>
 		<group
+			name="A_SacrificeExtended"
+			type="0">
+			<obj
+				num="1166"/>
+		</group>
+		<group
 			name="BG2Town"
 			type="0">
 			<obj
-				num="1347"/>
+				num="1348"/>
 		</group>
 		<group
 			name="BadGuys1"
 			type="0">
 			<obj
-				num="1411"/>
+				num="1412"/>
 		</group>
 		<group
 			name="CMarket"
 			type="0">
 			<obj
-				num="1291"/>
+				num="1292"/>
 		</group>
 		<group
 			name="EMarket"
 			type="0">
 			<obj
-				num="1290"/>
+				num="1291"/>
 		</group>
 		<group
 			name="EShrine"
 			type="0">
 			<obj
-				num="1499"/>
+				num="1500"/>
 		</group>
 		<group
 			name="ETemple"
 			type="0">
 			<obj
-				num="1294"/>
+				num="1295"/>
 		</group>
 		<group
 			name="GoodHero"
 			type="0">
 			<obj
-				num="1195"/>
+				num="1196"/>
 		</group>
 		<group
 			name="GoodHero2"
 			type="0">
 			<obj
-				num="1204"/>
+				num="1205"/>
 		</group>
 		<group
 			name="NO_HighPriest"
 			type="0">
 			<obj
-				num="1197"/>
+				num="1198"/>
 		</group>
 		<group
 			name="NO_Pop"
 			type="0">
 			<obj
-				num="1166"/>
+				num="1167"/>
 		</group>
 		<group
 			name="NO_PtolemyXII"
@@ -22568,7 +22591,7 @@
 			name="NO_mercenary"
 			type="0">
 			<obj
-				num="1272"/>
+				num="1273"/>
 		</group>
 		<group
 			name="Oasis"
@@ -22580,90 +22603,90 @@
 			name="Obelisk1"
 			type="0">
 			<obj
-				num="1231"/>
+				num="1232"/>
 		</group>
 		<group
 			name="Obelisk2"
 			type="0">
 			<obj
-				num="1254"/>
+				num="1255"/>
 		</group>
 		<group
 			name="Obelisk3"
 			type="0">
 			<obj
-				num="1250"/>
+				num="1251"/>
 		</group>
 		<group
 			name="Obelisk4"
 			type="0">
 			<obj
-				num="1259"/>
+				num="1260"/>
 		</group>
 		<group
 			name="Priest1"
 			type="0">
 			<obj
-				num="1233"/>
+				num="1234"/>
 		</group>
 		<group
 			name="Priest2"
 			type="0">
 			<obj
-				num="1244"/>
+				num="1245"/>
 		</group>
 		<group
 			name="Priest3"
 			type="0">
 			<obj
-				num="1251"/>
+				num="1252"/>
 		</group>
 		<group
 			name="Priest4"
 			type="0">
 			<obj
-				num="1261"/>
+				num="1262"/>
 		</group>
 		<group
 			name="Town"
 			type="0">
 			<obj
-				num="1306"/>
+				num="1307"/>
 		</group>
 		<group
 			name="TributeFort"
 			type="0">
 			<obj
-				num="1484"/>
+				num="1485"/>
 		</group>
 		<group
 			name="Village1"
 			type="0">
 			<obj
-				num="1475"/>
+				num="1476"/>
 		</group>
 		<group
 			name="Village2"
 			type="0">
 			<obj
-				num="1488"/>
+				num="1489"/>
 		</group>
 		<group
 			name="Village2"
 			type="0">
 			<obj
-				num="1490"/>
+				num="1491"/>
 		</group>
 		<group
 			name="Village3"
 			type="0">
 			<obj
-				num="1480"/>
+				num="1481"/>
 		</group>
 		<group
 			name="Village4"
 			type="0">
 			<obj
-				num="1493"/>
+				num="1494"/>
 		</group>
 	</mapobject>

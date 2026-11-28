@@ -900,7 +900,7 @@
 <translationtableentry text="Battle tactics" result="Tácticas de combate" />
 <translationtableentry text="Doubles the experience gained by all units at every kill" result="Dobla la experiencia ganada por todas las unidades con cada asesinato" />
 <translationtableentry text="Legendary Heroes" result="Héroes legendarios" />
-<translationtableentry text="Increases the health of heroes by 2 and that of Trident Warriors by 20 at every kill" result="Aumenta la salud de los héroes en 2 puntos y la de los Guerreros de Fand en 20 con cada asesinato" />
+<translationtableentry text="Increases the health of heroes by 2 and that of Trident Warriors by 25 at every kill" result="Aumenta la salud de los héroes en 2 puntos y la de los Guerreros de Fand en 25 con cada asesinato" />
 <translationtableentry text="Hire Keltill" result="Convocar a Keltill" />
 <translationtableentry text="Hires the powerful Keltill, great Gaul chieftain" result="Convoca al poderoso Keltill, gran capitán galo" />
 <translationtableentry text="Hire Larax" result="Convocar a Lárax" />
@@ -963,7 +963,7 @@
 <translationtableentry text="Light of Horus III" result="Luz de Horus III" />
 <translationtableentry text="Makes new warriors and heroes level 6 (8 for Horus warriors)" result="Hace a todos los nuevos guerreros y héroes de nivel 6 (8 para los guerreros de Horus)" />
 <translationtableentry text="Divine synergy" result="Sinergia divina" />
-<translationtableentry text="Reduces new divine warriors cost to 230 gold" result="Reduce el coste de los nuevos guerreros divinos a 230 oro" />
+<translationtableentry text="Reduces new divine warriors cost to 240 gold" result="Reduce el coste de los nuevos guerreros divinos a 240 oro" />
 <translationtableentry text="Requires Cult of Anubis and Cult of Horus" result="Requiere Ofrenda a Anubis y Ofrenda a Horus" />
 <translationtableentry text="Statue of Amon-Ra" result="Erigir estatua de Amon-Ra" />
 <translationtableentry text="Increases the maximum health of every unit by 5 for each level up" result="Aumenta la salud máxima de todas las unisades en 5 puntos por cada aumento de nivel" />
@@ -1060,7 +1060,7 @@
 <translationtableentry text="Gambler's Day" result="Experiencia de los dioses" />
 <translationtableentry text="Gives every warrior a 45% chance to reach the level of the enemy upon killing a more experienced one (100% in the case of non-summoned animals)" result="Proporciona a cada guerrero una probabilidad del 45% de alcanzar el nivel del enemigo cada vez que mata a uno más experimentado (100% en el caso de animales no invocados)" />
 <translationtableentry text="Gambler's Test" result="Destreza de los dioses" />
-<translationtableentry text="Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 10% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it)" result="Proporciona a cada guerrero una probabilidad del 1% de matar instantáneamente a un enemigo menos experimentado (no afecta a los héroes) y una probabilidad del 75% de ganar permanentemente 1 punto de ataque adicional cada vez que mata a un guerrero enemigo (los héroes no pueden ganarlo)" />
+<translationtableentry text="Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 15% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it)" result="Proporciona a cada guerrero una probabilidad del 1% de matar instantáneamente a un enemigo menos experimentado (no afecta a los héroes) y una probabilidad del 15% de ganar permanentemente 1 punto de ataque adicional cada vez que mata a un guerrero enemigo (los héroes no pueden ganarlo)" />
 <translationtableentry text="Gambler's Luck" result="Fortuna de los dioses" />
 <translationtableentry text="Gives every warrior a 33% chance to completely restore the health when below 33% at every kill" result="Proporciona a cada guerrero una probabilidad del 33% de restablecer completamente la salud cuando esté por debajo del 33% cada vez que mata a un enemigo" />
 <translationtableentry text="Gambler's All-in" result="Todo por todo" />
@@ -1097,7 +1097,7 @@
 <translationtableentry text="Cloud of Plague" result="Ritual de la plaga" />
 <translationtableentry text="Allows priests to sacrifice themselves to create a cloud of plague which deals 40 damage to all units periodically for about 12 seconds" result="Permite a los sacerdotes sacrificarse para crear una nube venenosa que inflige periódicamente 40 puntos de daño a todas las unidades durante unos 12 segundos" />
 <translationtableentry text="Wrath of Jupiter" result="Ritual de la ira de Júpiter" />
-<translationtableentry text="Allows priests to sacrifice themselves to strike the chosen unit with a non-lethal lightning, dealing up to 250 damage (40 if it is a hero).\nThe same effect also applies to the units that kill the priests" result="Permite a los sacerdotes sacrificarse para hacer caer un rayo no letal sobre la unidad seleccionada, infligiéndole hasta 250 puntos de daño (40 si es un héroe).\nEl mismo efecto también se activa en las unidades que matan a los sacerdotes" />
+<translationtableentry text="Allows priests to sacrifice themselves to strike the chosen unit with a lightning, dealing 250 damage (40 if it is a hero).\nThe same effect also applies to the units that kill the priests, but the lightning is not lethal" result="Permite a los sacerdotes sacrificarse para hacer caer un rayo sobre la unidad seleccionada, infligiéndole 250 puntos de daño (40 si es un héroe).\nEl mismo efecto también se activa en las unidades que matan a los sacerdotes, pero el rayo no es letal" />
 <translationtableentry text="Equips new warriors with a God's gift, which heals the owner at the first kill and then disappears" result="Equipa a los nuevos guerreros con el Regalo de los dioses, que cura al poseedor con el primer asesinato y luego desaparece" />
 <translationtableentry text="Call Druid" result="Convocar druida" />
 <translationtableentry text="Ritual Chamber" result="Cámara de los rituales" />
@@ -1247,9 +1247,9 @@
 <!-- end shipyard commands -->
 <!-- start stonehenge commands and announcements -->
 <translationtableentry text="Foraging" result="Nutrición" />
-<translationtableentry text="Restores the food of all units by 2 (3 for the caster's).\nIt has a 1 minute cooldown" result="Restablece los víveres de todas las unidades en 2 puntos (3 para las del lanzador).\nTiene una recarga de 1 minuto" />
+<translationtableentry text="Restores the food of all units by 2 (3 for the caster's).\nIt has a 45 seconds cooldown" result="Restablece los víveres de todas las unidades en 2 puntos (3 para las del lanzador).\nTiene una recarga de 45 segundos" />
 <translationtableentry text="Wind of wisdom" result="Viento de la sabiduría" />
-<translationtableentry text="Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 25).\nIt takes 20 seconds" result="Aumenta el nivel de todas las unidades en 1 punto y la experiencia en 5 puntos más para las del lanzador (hasta el nivel 25).\nRequiere 20 segundos" />
+<translationtableentry text="Increases the level of all units by 1 and the experience by another 5 for the caster's (up to level 30).\nIt takes 20 seconds" result="Aumenta el nivel de todas las unidades en 1 punto y la experiencia en 5 puntos más para las del lanzador (hasta el nivel 30).\nRequiere 20 segundos" />
 <translationtableentry text="Soothing rain" result="Ritual de la vitalidad" />
 <translationtableentry text="Every 5 seconds restores the stamina of all units by 5 (10 for the caster's).\nIt lasts 30 seconds" result="Cada 5 segundos restablece la energía de todas las unidades en 5 puntos (10 para las del lanzador).\nDura 30 segundos" />
 <translationtableentry text="Exhausting rain" result="Ritual de la extenuación" />
@@ -1440,7 +1440,7 @@
 <translationtableentry text="Creates a cloud of plague that deals 40 damage to all units periodically for about 12 seconds (at the cost of life)" result="Crea una nube venenosa che inflige periódicamente 40 puntos de daño a todas las unidades durante unos 12 segundos (a costa de la vida)" />
 <translationtableentry text="Create Cover of Mercy" result="Manto de la misericordia" />
 <translationtableentry text="Creates a cloud that reduces all combat damage allies receive by 50% for about 25 seconds (at the cost of life)" result="Crea una nube protectora que reduce en un 50% el daño sufrido por los aliados durante unos 25 segundos (a costa de la vida)" />
-<translationtableentry text="Channels the Wrath of Jupiter to strike the target with a non-lethal lightning, dealing up to 40 damage to heroes and up to 250 to all other units (at the cost of life)" result="Canaliza la ira de Júpiter para golpear al objetivo con un rayo no letal, infligiendo hasta 40 puntos de daño si es un héroe y hasta 250 a todas las demás unidades (a costa de la vida)" />
+<translationtableentry text="Channels the Wrath of Jupiter to strike the target with a lightning, dealing 40 damage to heroes and 250 to all other units (at the cost of life)" result="Canaliza la ira de Júpiter para golpear al objetivo con un rayo, infligiendo 40 puntos de daño si es un héroe y 250 a todas las demás unidades (a costa de la vida)" />
 <translationtableentry text="Click to hurt this unit" result="Haz clic para dañar a esta unidad" />
 <translationtableentry text="Transform into ghoul" result="Transformar en espíritu" />
 <translationtableentry text="The unit transforms into a ghoul that remains under your control for about 10 seconds" result="La unidad se transforma en un espíritu que permanece bajo tu control durante unos 10 segundos" />

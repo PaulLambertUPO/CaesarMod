@@ -28,13 +28,13 @@ if (.IsValid)
 
 							if (u.IsAlive)
 								if (!u.InHolder)
-									if (.CanSee(u)) {//do not kill for consistency with "unit_on_kill.vs"
+									if (.CanSee(u)) {
 										CreateFeedback("Lightning3", u);
 										u.PlaySound("Data/Sound Entities/JupiterAnger.xml");
-										if (u.AsHero())
-											u.Damage(MIN(40, u.health - 1));
+										if (u.AsHero().IsValid)
+											u.Damage(40);
 										else
-											u.Damage(MIN(250, u.health - 1));
+											u.Damage(250);
 										.Damage(.health);
 									}
 						}

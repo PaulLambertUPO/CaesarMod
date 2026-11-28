@@ -544,7 +544,7 @@
 		execdelay="30000"
 		groupverifier="data/subai/research_verify.vs"
 		rollover="Legendary Heroes"
-		description="Increases the health of heroes by 2 and that of Trident Warriors by 20 at every kill"
+		description="Increases the health of heroes by 2 and that of Trident Warriors by 25 at every kill"
 		method="research"
 		researchcommand="yes"
 		param="ReqSet, Fights, default, NamePlr, Legendary Heroes, default">
@@ -1109,11 +1109,11 @@
 		button="upgrades/divine synergy.bmp"
 		key="s"
 		queueicon="gameres/icons/upgrades/divine synergy.bmp"
-		costgold="1500"
+		costgold="2000"
 		execdelay="25000"
 		groupverifier="data/subai/research_verify.vs"
 		rollover="Divine synergy"
-		description="Reduces new divine warriors cost to 230 gold"
+		description="Reduces new divine warriors cost to 240 gold"
 		method="research"
 		researchcommand="yes"
 		param="NameSet, Divine synergy, default">

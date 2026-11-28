@@ -44,15 +44,16 @@ else {
 }
 
 while (true) {
-	if (plr != .player) {//this lets the old units recapture the tent (it should happen only with adventure sequences)
-		if (plr != 15)
-			for (i = all_defenders.count - 1; i >= 0; i -= 1) {
-				u = all_defenders[i].AsUnit();
-				if (u.IsAlive)
-					u.SetFeeding(true);
-			}
+	if (plr != .player) {//avoid making neutral units starve
+		if (plr < 15)
+			if (.player < 15)
+				for (i = all_defenders.count - 1; i >= 0; i -= 1) {
+					u = all_defenders[i].AsUnit();
+					if (u.IsAlive)
+						u.SetFeeding(true);
+				}
 		plr = .player;
-		if (plr == 15)
+		if (plr >= 15)
 			all_defenders.SetPlayer(plr);
 		else {
 			defenders_1.Clear();

@@ -1,18 +1,17 @@
 ObjList enemy_heroes;
-Unit u;
+Obj h;
 int i;
 
 while (true) {
 	enemy_heroes = GetPlayerUnits(2, cHero);
 	enemy_heroes.AddList(GetPlayerUnits(3, cHero));
-	enemy_heroes.ClearDead();
-	for (i = 0; i < enemy_heroes.count; i += 1) {
-		u = enemy_heroes[i].AsUnit();
-		if (u.IsValid) {
-			if (!u.HasItem("Scroll of Death"))
-				u.AddItem("Scroll of Death");
-			if (!u.HasItem("Scroll of Life"))
-				u.AddItem("Scroll of Life");
+	for (i = enemy_heroes.count - 1; i >= 0; i -= 1) {
+		h = enemy_heroes[i];
+		if (h.IsAlive) {
+			if (!h.HasItem("Scroll of Death"))
+				h.AddItem("Scroll of Death");
+			if (!h.HasItem("Scroll of Life"))
+				h.AddItem("Scroll of Life");
 		}
 	}
 	Sleep(60000);

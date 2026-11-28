@@ -4,10 +4,10 @@ str group_name;
 int i, j;
 
 attack_intervals[1] = 600000 - GetDifficulty() * 60000;
-attack_intervals[2] = 1020000 - GetDifficulty() * 120000;
-attack_intervals[3] = 1440000 - GetDifficulty() * 180000;
+attack_intervals[2] = 1050000 - GetDifficulty() * 120000;
+attack_intervals[3] = 1560000 - GetDifficulty() * 180000;
 for (i = 1; i <= 3; i += 1)
-	timers[i] = attack_intervals[i] - rand(120001);
+	timers[i] = attack_intervals[i] - rand(150001);
 
 set_names[0] = "S_BritVillage4";
 set_names[1] = "S_BritonOutpost3";
@@ -24,7 +24,7 @@ while (GreenTown.obj.player == 3) {
 			timers[i] -= 10000;
 			if (timers[i] <= 0) {
 				Hero h;
-				timers[i] = attack_intervals[i] - rand(120001);
+				timers[i] = attack_intervals[i] - rand(90001);
 				group_name = "GreenAttackers" + i;
 				SpawnGroupInHolder(group_name, "S_GreenTown");
 				h = Group(group_name + "Hero").GetObjList()[0].AsHero();

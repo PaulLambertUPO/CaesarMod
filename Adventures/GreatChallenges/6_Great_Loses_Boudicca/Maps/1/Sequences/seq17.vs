@@ -39,7 +39,6 @@ if (IsNoteActive("GreenTown"))
 if (k >= 3)
 	if (set.player == 3) {
 		ObjList ol;
-		Hero h;
 		int i, j;
 
 		StopAIHelper("Guard_Trinovantes");
@@ -47,7 +46,7 @@ if (k >= 3)
 			for (j = 0; j < 7; j += 1)
 				StopAIHelper("AI_GreenAttackers" + i + "Siege" + j);
 
-		if (!GreenHero.IsDead()) {
+		if (!GreenHero.IsDead) {
 			if (GreenHero.obj.AsUnit().InHolder) {
 				GreenHero.SetCommand("move", Point(6124, 1705));
 				Sleep(2500);
@@ -56,12 +55,8 @@ if (k >= 3)
 		}
 
 		ol = GetPlayerUnits(3, cHero);
-		ol.ClearDead();
-		for (i = 0; i < ol.count; i += 1) {
-			h = ol[i].AsHero();
-			if (h.IsValid)
-				h.SetAutocast(false);
-		}
+		for (i = ol.count - 1; i >= 0; i -= 1)
+			ol[i].AsHero().SetAutocast(false);
 
 		GreenObjects.SetPlayer(1);
 		if (BritVillage1.obj.player == 3)

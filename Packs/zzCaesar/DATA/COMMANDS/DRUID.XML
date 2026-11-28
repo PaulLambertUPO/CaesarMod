@@ -126,7 +126,7 @@
 		key="j"
 		groupverifier="data/subai/verify_isresearched.vs"
 		rollover="Wrath of Jupiter"
-		description="Channels the Wrath of Jupiter to strike the target with a non-lethal lightning, dealing up to 40 damage to heroes and up to 250 to all other units (at the cost of life)"
+		description="Channels the Wrath of Jupiter to strike the target with a lightning, dealing 40 damage to heroes and 250 to all other units (at the cost of life)"
 		cursor="do_something"
 		param="Wrath of Jupiter">
 		<cmdtext target="Unit" text="Click to hurt this unit" />

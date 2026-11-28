@@ -25,6 +25,14 @@ GetSettlement("S_FortificationPoint2").Research("ChooseImperialRome");
 
 NO_FortificationPoint1.obj.AsBuilding().Research("RGladiator Shows");
 
+NO_FortificationPoint5.SetCommand("tribute", NO_FortificationPoint1);
+NO_FortificationPoint8.SetCommand("tribute", NO_FortificationPoint2);
+NO_FortificationPoint7.SetCommand("tribute", NO_FortificationPoint3);
+NO_FortificationPoint6.SetCommand("tribute", NO_FortificationPoint4);
+
+NO_Arena.obj.CmdDisable("Hire Keltill");
+NO_Arena.obj.CmdDisable("Hire Larax");
+
 SetShortcutSel(1, 1, Q_Caesar.GetObjList());
 SetShortcutSel(1, 2, Q_Hero1.GetObjList());
 SetShortcutSel(1, 3, Q_Hero2.GetObjList());

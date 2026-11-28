@@ -1,3 +1,4 @@
+View(NO_Vercingetorix.obj.posRH, false);
 Sleep(100);
 
 BlockUserInput();
@@ -8,7 +9,9 @@ Sleep(3500);
 RunConv("Intro1");
 SpawnGroup("G_Intro");
 Sleep(500);
-Union(G_Vercingetorix, G_Intro).SetCommand("attack", AreaCenter("A_Intro"));
+G_Intro.SetCommand("attack", AreaCenter("A_Intro"));
+G_Vercingetorix.SetCommand("attack", NO_Doomed);
+NO_Doomed.SetCommand("attack", NO_Vercingetorix);
 
 WaitEmptyQuery(R_Intro, -1);
 G_Intro.SetCommand("attach", NO_Vercingetorix);
@@ -25,7 +28,7 @@ UnblockUserInput();
 
 NO_IntroChieftain.SetCommand("move", AreaCenter("A_IntroChieftain"));
 NO_IntroChieftain.obj.AsUnit().SetSpeedFactor(125);
-WaitUnitsInArea(NO_IntroChieftain, "A_IntroChieftain", -1);
+WaitUnitsInArea(NO_IntroChieftain, "A_IntroChieftain", 180000);
 NO_IntroChieftain.Erase();
 
 SpawnGroupInHolder("G_Luthal", "S_Gergovia").SetCommand("attack", AreaCenter("A_Luthal"));

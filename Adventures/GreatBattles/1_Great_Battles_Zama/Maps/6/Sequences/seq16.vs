@@ -5,17 +5,13 @@ while (NO_Utica.obj.player != 1) {
 				if (NO_Village4.obj.player == 1)
 					if (NO_Village5.obj.player == 1) {
 						ObjList ol;
-						Unit u;
 						int i;
 						GetSettlement("S_Utica").SetFood(0);
 						ol = Q_EnemyTownDefenders.GetObjList();
-						ol.ClearDead();
-						for (i = 0; i < ol.count; i += 1) {
-							u = ol[i].AsUnit();
-							if (u.IsValid)
-								u.SetFood(0);
-						}
+						for (i = ol.count - 1; i >= 0; i -= 1)
+							ol[i].AsUnit().SetFood(0);
 						ClassPlayerObjs(cWagon, 4).Damage(500);
+						Place(cWatchEyeSmall, NO_Utica.obj.pos, 1);
 						break;
 					}
 	Sleep(10000);

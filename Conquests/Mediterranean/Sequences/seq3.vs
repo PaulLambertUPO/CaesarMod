@@ -8,10 +8,10 @@ while (true) {
 		u = ol[i].AsUnit();
 		if (u.IsAlive) {
 			u.SetFeeding(false);
-			if (u.AsHero().IsValid)
-				u.AsHero().SetSkill(hsSurvival, -1);
-			if (u.IsMilitary)
-				if (u.GetHolderSett().IsStronghold()) {
+			if (u.IsMilitary) {
+				if (u.AsHero().IsValid)
+					u.AsHero().SetSkill(hsSurvival, -1);
+				if (u.GetHolderSett().IsStronghold) {
 					if (!u.HasItem("Charm of Ra"))
 						u.AddItem("Charm of Ra");
 					if (!u.HasItem("Charm of Seth"))
@@ -21,6 +21,7 @@ while (true) {
 					if (!u.HasItem("Charm of Isis"))
 						u.AddItem("Charm of Isis");
 				}
+			}
 		}
 	}
 	Sleep(1000);

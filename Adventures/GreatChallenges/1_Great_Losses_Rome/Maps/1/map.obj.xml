@@ -13729,9 +13729,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1175"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13743,9 +13743,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1176"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13757,9 +13757,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1177"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13771,9 +13771,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1178"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13785,9 +13785,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1179"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13799,9 +13799,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1180"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13813,9 +13813,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1181"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13827,9 +13827,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1182"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13841,9 +13841,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1183"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -13855,9 +13855,9 @@
 	dir.x="0"
 	dir.y="1"/>
 	<scriptobj
-		class="HHoplite"
+		class="HHopliteMercenary"
 		num="1184"
-	Level="5"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -32692,7 +32692,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2755"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -32706,7 +32706,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2756"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -32720,7 +32720,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2757"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -32734,7 +32734,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2758"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -32748,7 +32748,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2759"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35567,7 +35567,7 @@
 	hsTeamDefense="0"
 	hsQuickMarch="0"
 	hsEpicEndurance="10"
-	Level="9"
+	Level="0"
 	UnitFlags="262144"
 	player="4"
 	healthperc="100"
@@ -35791,7 +35791,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2979"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35805,7 +35805,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2980"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35819,7 +35819,7 @@
 	<scriptobj
 		class="CHero3"
 		num="2981"
-	hsTeamDefense="0"
+	hsTeamDefense="10"
 	hsBattleCry="0"
 	hsFrenzy="0"
 	hsWisdom="0"
@@ -35840,7 +35840,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2982"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35854,7 +35854,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2983"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35868,7 +35868,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="2984"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35882,7 +35882,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="2985"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35896,7 +35896,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="2986"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35910,7 +35910,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="2987"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35924,7 +35924,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="2988"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35938,7 +35938,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2989"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35952,7 +35952,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="2990"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -35966,7 +35966,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="2991"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36343,7 +36343,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3019"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36357,7 +36357,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3020"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36371,7 +36371,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3021"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36385,7 +36385,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3022"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36399,7 +36399,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3023"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36413,7 +36413,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3024"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36427,7 +36427,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3025"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36441,7 +36441,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3026"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36455,7 +36455,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3027"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36469,7 +36469,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3028"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36483,7 +36483,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3029"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36497,7 +36497,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3030"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36511,7 +36511,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3031"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36525,7 +36525,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3032"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36539,7 +36539,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3033"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36553,7 +36553,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3034"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36567,7 +36567,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3035"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36581,7 +36581,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3036"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36595,7 +36595,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3037"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36609,7 +36609,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3038"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36623,7 +36623,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3039"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36637,7 +36637,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3040"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36651,7 +36651,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3041"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36918,30 +36918,9 @@
 	dir.x="131"
 	dir.y="188"/>
 	<scriptobj
-		class="CHero2"
-		num="3060"
-	hsTeamAttack="0"
-	hsTeamDefense="0"
-	hsQuickMarch="0"
-	hsAssault="0"
-	hsConcealment="0"
-	display_name="Maharbal"
-	Level="9"
-	UnitFlags="393216"
-	Icon="gameres/icons/zpwchero02.bmp"
-	player="1"
-	healthperc="100"
-	stamina="10"
-	inventorysize="0"
-	x="15025"
-	y="14600"
-	flags="0xA1400001"
-	dir.x="-80"
-	dir.y="-69"/>
-	<scriptobj
 		class="CNoble"
-		num="3061"
-	Level="4"
+		num="3060"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36954,8 +36933,8 @@
 	dir.y="-820"/>
 	<scriptobj
 		class="CNoble"
-		num="3062"
-	Level="4"
+		num="3061"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36968,8 +36947,8 @@
 	dir.y="-877"/>
 	<scriptobj
 		class="CNoble"
-		num="3063"
-	Level="4"
+		num="3062"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36982,8 +36961,8 @@
 	dir.y="-938"/>
 	<scriptobj
 		class="CNoble"
-		num="3064"
-	Level="4"
+		num="3063"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -36996,8 +36975,8 @@
 	dir.y="-768"/>
 	<scriptobj
 		class="CNoble"
-		num="3065"
-	Level="4"
+		num="3064"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37010,8 +36989,8 @@
 	dir.y="-581"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3066"
-	Level="4"
+		num="3065"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37024,8 +37003,8 @@
 	dir.y="-977"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3067"
-	Level="4"
+		num="3066"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37038,8 +37017,8 @@
 	dir.y="-931"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3068"
-	Level="4"
+		num="3067"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37052,8 +37031,8 @@
 	dir.y="-798"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3069"
-	Level="4"
+		num="3068"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37066,8 +37045,8 @@
 	dir.y="-768"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3070"
-	Level="4"
+		num="3069"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37080,8 +37059,8 @@
 	dir.y="-655"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3071"
-	Level="4"
+		num="3070"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37094,8 +37073,8 @@
 	dir.y="-911"/>
 	<scriptobj
 		class="CLibyanFootman"
-		num="3072"
-	Level="4"
+		num="3071"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37108,8 +37087,8 @@
 	dir.y="-867"/>
 	<scriptobj
 		class="CMaceman"
-		num="3073"
-	Level="4"
+		num="3072"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37122,8 +37101,8 @@
 	dir.y="-894"/>
 	<scriptobj
 		class="CMaceman"
-		num="3074"
-	Level="4"
+		num="3073"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37136,8 +37115,8 @@
 	dir.y="-943"/>
 	<scriptobj
 		class="CMaceman"
-		num="3075"
-	Level="4"
+		num="3074"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37150,8 +37129,8 @@
 	dir.y="-890"/>
 	<scriptobj
 		class="CMaceman"
-		num="3076"
-	Level="4"
+		num="3075"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37164,8 +37143,8 @@
 	dir.y="-968"/>
 	<scriptobj
 		class="CMaceman"
-		num="3077"
-	Level="4"
+		num="3076"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37178,8 +37157,8 @@
 	dir.y="-1000"/>
 	<scriptobj
 		class="CMaceman"
-		num="3078"
-	Level="4"
+		num="3077"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37192,8 +37171,8 @@
 	dir.y="-1023"/>
 	<scriptobj
 		class="CJavelinThrower"
-		num="3079"
-	Level="4"
+		num="3078"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37206,8 +37185,8 @@
 	dir.y="-1064"/>
 	<scriptobj
 		class="CJavelinThrower"
-		num="3080"
-	Level="4"
+		num="3079"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37220,8 +37199,8 @@
 	dir.y="-843"/>
 	<scriptobj
 		class="CMaceman"
-		num="3081"
-	Level="4"
+		num="3080"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37234,8 +37213,8 @@
 	dir.y="-894"/>
 	<scriptobj
 		class="CJavelinThrower"
-		num="3082"
-	Level="4"
+		num="3081"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37248,8 +37227,8 @@
 	dir.y="-866"/>
 	<scriptobj
 		class="CJavelinThrower"
-		num="3083"
-	Level="4"
+		num="3082"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37262,8 +37241,8 @@
 	dir.y="-812"/>
 	<scriptobj
 		class="CJavelinThrower"
-		num="3084"
-	Level="4"
+		num="3083"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37276,7 +37255,7 @@
 	dir.y="-951"/>
 	<scriptobj
 		class="RGladiator"
-		num="3085"
+		num="3084"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37290,7 +37269,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGladiator"
-		num="3086"
+		num="3085"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37304,7 +37283,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGladiator"
-		num="3087"
+		num="3086"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37318,7 +37297,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RVelit"
-		num="3088"
+		num="3087"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37332,7 +37311,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RVelit"
-		num="3089"
+		num="3088"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37346,7 +37325,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGladiator"
-		num="3090"
+		num="3089"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37360,7 +37339,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGladiator"
-		num="3091"
+		num="3090"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37374,7 +37353,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RGladiator"
-		num="3092"
+		num="3091"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37388,7 +37367,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RVelit"
-		num="3093"
+		num="3092"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37402,7 +37381,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RVelit"
-		num="3094"
+		num="3093"
 	Level="9"
 	UnitFlags="262144"
 	player="4"
@@ -37416,7 +37395,7 @@
 	dir.y="1"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3095"
+		num="3094"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37430,7 +37409,7 @@
 	dir.y="1135"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3096"
+		num="3095"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37444,7 +37423,7 @@
 	dir.y="1036"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3097"
+		num="3096"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37458,7 +37437,7 @@
 	dir.y="920"/>
 	<scriptobj
 		class="RArcher"
-		num="3098"
+		num="3097"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37472,7 +37451,7 @@
 	dir.y="181"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3099"
+		num="3098"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37486,7 +37465,7 @@
 	dir.y="1132"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3100"
+		num="3099"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37500,7 +37479,7 @@
 	dir.y="1176"/>
 	<scriptobj
 		class="RVelit"
-		num="3101"
+		num="3100"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37514,7 +37493,7 @@
 	dir.y="227"/>
 	<scriptobj
 		class="RVelit"
-		num="3102"
+		num="3101"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37528,7 +37507,7 @@
 	dir.y="177"/>
 	<scriptobj
 		class="RArcher"
-		num="3103"
+		num="3102"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37542,7 +37521,7 @@
 	dir.y="337"/>
 	<scriptobj
 		class="RArcher"
-		num="3104"
+		num="3103"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37556,7 +37535,7 @@
 	dir.y="337"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3105"
+		num="3104"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37570,7 +37549,7 @@
 	dir.y="309"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3106"
+		num="3105"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37584,7 +37563,7 @@
 	dir.y="1112"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3107"
+		num="3106"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37598,7 +37577,7 @@
 	dir.y="1090"/>
 	<scriptobj
 		class="RPrinciple"
-		num="3108"
+		num="3107"
 	Level="0"
 	UnitFlags="262144"
 	player="4"
@@ -37612,8 +37591,8 @@
 	dir.y="1375"/>
 	<scriptobj
 		class="CNoble"
-		num="3109"
-	Level="4"
+		num="3108"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37625,9 +37604,30 @@
 	dir.x="-811"
 	dir.y="-745"/>
 	<scriptobj
+		class="CHero2"
+		num="3109"
+	hsTeamAttack="0"
+	hsTeamDefense="6"
+	hsQuickMarch="0"
+	hsAssault="6"
+	hsConcealment="0"
+	display_name="Maharbal"
+	Level="11"
+	UnitFlags="393216"
+	Icon="gameres/icons/zpwchero02.bmp"
+	player="1"
+	healthperc="100"
+	stamina="10"
+	inventorysize="0"
+	x="15025"
+	y="14600"
+	flags="0xA1400001"
+	dir.x="-80"
+	dir.y="-69"/>
+	<scriptobj
 		class="CLibyanFootman"
 		num="3110"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37641,7 +37641,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3111"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37655,7 +37655,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3112"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37669,7 +37669,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3113"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37683,7 +37683,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3114"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37697,7 +37697,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3115"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37711,7 +37711,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3116"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37725,7 +37725,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3117"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37739,7 +37739,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3118"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37753,7 +37753,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3119"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37767,7 +37767,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3120"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37781,7 +37781,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3121"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37795,7 +37795,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3122"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37809,7 +37809,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3123"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37823,7 +37823,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3124"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37837,7 +37837,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3125"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37851,7 +37851,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3126"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -37865,7 +37865,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3127"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38154,7 +38154,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3147"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38168,7 +38168,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3148"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38182,7 +38182,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3149"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38196,7 +38196,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3150"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38210,7 +38210,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3151"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38224,7 +38224,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3152"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38238,7 +38238,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3153"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38252,7 +38252,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3154"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38266,7 +38266,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3155"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38280,7 +38280,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3156"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38294,7 +38294,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3157"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38308,7 +38308,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3158"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38322,7 +38322,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3159"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38336,7 +38336,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3160"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38350,7 +38350,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3161"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38364,7 +38364,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3162"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38378,7 +38378,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3163"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38658,7 +38658,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3183"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38794,7 +38794,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3194"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38808,7 +38808,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3195"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38822,7 +38822,7 @@
 	<scriptobj
 		class="CHero1"
 		num="3196"
-	hsTeamDefense="0"
+	hsTeamDefense="10"
 	hsBattleCry="0"
 	hsFrenzy="0"
 	hsWisdom="0"
@@ -38843,7 +38843,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3197"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38857,7 +38857,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3198"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38871,7 +38871,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3199"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38885,7 +38885,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3200"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38899,7 +38899,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3201"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38913,7 +38913,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3202"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38927,7 +38927,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3203"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38941,7 +38941,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3204"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38955,7 +38955,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3205"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38969,7 +38969,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3206"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38983,7 +38983,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3207"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -38997,7 +38997,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3208"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39011,7 +39011,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3209"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39025,7 +39025,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3210"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39039,7 +39039,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3211"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39053,7 +39053,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3212"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39101,7 +39101,7 @@
 	<scriptobj
 		class="CNoble"
 		num="3215"
-	Level="4"
+	Level="9"
 	UnitFlags="262144"
 	player="1"
 	healthperc="100"
@@ -39165,7 +39165,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3219"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39179,7 +39179,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3220"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39193,7 +39193,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3221"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39207,7 +39207,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3222"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39221,7 +39221,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3223"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39235,7 +39235,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3224"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39249,7 +39249,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3225"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39263,7 +39263,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3226"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39277,7 +39277,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3227"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39291,7 +39291,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3228"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39305,7 +39305,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3229"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39319,7 +39319,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3230"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39333,7 +39333,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3231"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39347,7 +39347,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3232"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39361,7 +39361,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3233"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39375,7 +39375,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3234"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39389,7 +39389,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3235"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39403,7 +39403,7 @@
 	<scriptobj
 		class="CLibyanFootman"
 		num="3236"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39417,7 +39417,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3237"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39431,7 +39431,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3238"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39445,7 +39445,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3239"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39482,7 +39482,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3241"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39496,7 +39496,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3242"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39510,7 +39510,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3243"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39524,7 +39524,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3244"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39538,7 +39538,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3245"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39552,7 +39552,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3246"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39566,7 +39566,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3247"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39580,7 +39580,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3248"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39594,7 +39594,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3249"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39608,7 +39608,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3250"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39622,7 +39622,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3251"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -39636,7 +39636,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3252"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -40931,7 +40931,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3344"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -40945,7 +40945,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3345"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -40959,7 +40959,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3346"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -40973,7 +40973,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3347"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -40987,7 +40987,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3348"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41001,7 +41001,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3349"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41015,7 +41015,7 @@
 	<scriptobj
 		class="CJavelinThrower"
 		num="3350"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41029,7 +41029,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3351"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41043,7 +41043,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3352"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41057,7 +41057,7 @@
 	<scriptobj
 		class="CMaceman"
 		num="3353"
-	Level="4"
+	Level="9"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41071,7 +41071,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3354"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41085,7 +41085,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3355"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41099,7 +41099,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3356"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41113,7 +41113,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3357"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41127,7 +41127,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3358"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41141,7 +41141,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3359"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41155,7 +41155,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3360"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41169,7 +41169,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3361"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41183,7 +41183,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3362"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41197,7 +41197,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3363"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41211,7 +41211,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3364"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41225,7 +41225,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3365"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41239,7 +41239,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3366"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41253,7 +41253,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3367"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41267,7 +41267,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3368"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41281,7 +41281,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3369"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41295,7 +41295,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3370"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41309,7 +41309,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3371"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41323,7 +41323,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3372"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41337,7 +41337,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3373"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41351,7 +41351,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3374"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41365,7 +41365,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3375"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41379,7 +41379,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3376"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41393,7 +41393,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3377"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41407,7 +41407,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3378"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41421,7 +41421,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3379"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41435,7 +41435,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3380"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41449,7 +41449,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3381"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41463,7 +41463,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3382"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41477,7 +41477,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3383"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41491,7 +41491,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3384"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41505,7 +41505,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3385"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41519,7 +41519,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3386"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41533,7 +41533,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3387"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41547,7 +41547,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3388"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41561,7 +41561,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3389"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41575,7 +41575,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3390"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -41589,7 +41589,7 @@
 	<scriptobj
 		class="CBerberAssassin"
 		num="3391"
-	Level="9"
+	Level="11"
 	UnitFlags="393216"
 	player="1"
 	healthperc="100"
@@ -43294,7 +43294,7 @@
 			maxfood="100000"
 			population="50"
 			gold="2500"
-			food="200"
+			food="2000"
 			icon=""
 			name="S_Ostia">
 	<scriptobj
@@ -43800,9 +43800,9 @@
 			extrasentries="0"
 			maxgold="100000"
 			maxfood="100000"
-			population="40"
+			population="50"
 			gold="2500"
-			food="200"
+			food="2000"
 			icon=""
 			name="S_TraitorTown">
 	<scriptobj
@@ -45118,6 +45118,8 @@
 			<obj
 				num="3046"/>
 			<obj
+				num="3084"/>
+			<obj
 				num="3085"/>
 			<obj
 				num="3086"/>
@@ -45135,8 +45137,6 @@
 				num="3092"/>
 			<obj
 				num="3093"/>
-			<obj
-				num="3094"/>
 		</group>
 		<group
 			name="Q_Assassins"
@@ -46926,7 +46926,7 @@
 			<obj
 				num="3113"/>
 			<obj
-				num="3109"/>
+				num="3108"/>
 			<obj
 				num="3114"/>
 			<obj
@@ -46938,7 +46938,7 @@
 			<obj
 				num="3036"/>
 			<obj
-				num="3079"/>
+				num="3078"/>
 			<obj
 				num="3123"/>
 			<obj
@@ -46976,7 +46976,7 @@
 			<obj
 				num="3161"/>
 			<obj
-				num="3081"/>
+				num="3080"/>
 			<obj
 				num="3152"/>
 			<obj
@@ -47200,7 +47200,7 @@
 			<obj
 				num="3391"/>
 			<obj
-				num="3072"/>
+				num="3071"/>
 			<obj
 				num="3112"/>
 			<obj
@@ -47208,13 +47208,13 @@
 			<obj
 				num="3117"/>
 			<obj
-				num="3071"/>
+				num="3070"/>
 			<obj
 				num="3127"/>
 			<obj
-				num="3066"/>
+				num="3065"/>
 			<obj
-				num="3067"/>
+				num="3066"/>
 			<obj
 				num="3035"/>
 			<obj
@@ -47240,7 +47240,7 @@
 			<obj
 				num="3118"/>
 			<obj
-				num="3065"/>
+				num="3064"/>
 			<obj
 				num="2979"/>
 			<obj
@@ -47272,21 +47272,21 @@
 			<obj
 				num="2981"/>
 			<obj
-				num="3061"/>
-			<obj
-				num="3063"/>
+				num="3060"/>
 			<obj
 				num="3062"/>
 			<obj
-				num="3070"/>
-			<obj
-				num="3064"/>
-			<obj
-				num="3068"/>
+				num="3061"/>
 			<obj
 				num="3069"/>
 			<obj
-				num="3083"/>
+				num="3063"/>
+			<obj
+				num="3067"/>
+			<obj
+				num="3068"/>
+			<obj
+				num="3082"/>
 			<obj
 				num="2990"/>
 			<obj
@@ -47294,31 +47294,31 @@
 			<obj
 				num="3029"/>
 			<obj
-				num="3073"/>
+				num="3072"/>
 			<obj
 				num="3041"/>
 			<obj
-				num="3075"/>
-			<obj
 				num="3074"/>
 			<obj
-				num="3078"/>
-			<obj
-				num="3032"/>
-			<obj
-				num="3076"/>
+				num="3073"/>
 			<obj
 				num="3077"/>
 			<obj
-				num="3080"/>
+				num="3032"/>
+			<obj
+				num="3075"/>
+			<obj
+				num="3076"/>
+			<obj
+				num="3079"/>
 			<obj
 				num="2988"/>
 			<obj
 				num="3122"/>
 			<obj
-				num="3082"/>
+				num="3081"/>
 			<obj
-				num="3084"/>
+				num="3083"/>
 			<obj
 				num="3040"/>
 			<obj
@@ -47336,7 +47336,7 @@
 			<obj
 				num="0"/>
 			<obj
-				num="3060"/>
+				num="3109"/>
 			<obj
 				num="3240"/>
 			<obj
@@ -47402,21 +47402,21 @@
 			<obj
 				num="3038"/>
 			<obj
-				num="3076"/>
-			<obj
 				num="3075"/>
 			<obj
 				num="3074"/>
 			<obj
-				num="3078"/>
-			<obj
-				num="3032"/>
+				num="3073"/>
 			<obj
 				num="3077"/>
 			<obj
-				num="3080"/>
+				num="3032"/>
 			<obj
-				num="3073"/>
+				num="3076"/>
+			<obj
+				num="3079"/>
+			<obj
+				num="3072"/>
 			<obj
 				num="2979"/>
 			<obj
@@ -47432,19 +47432,19 @@
 			<obj
 				num="3036"/>
 			<obj
-				num="3081"/>
+				num="3080"/>
 			<obj
 				num="3040"/>
 			<obj
-				num="3082"/>
+				num="3081"/>
 			<obj
 				num="3041"/>
 			<obj
-				num="3084"/>
-			<obj
-				num="3079"/>
-			<obj
 				num="3083"/>
+			<obj
+				num="3078"/>
+			<obj
+				num="3082"/>
 			<obj
 				num="2990"/>
 		</group>
@@ -47452,19 +47452,19 @@
 			name="Q_HannibalForces2"
 			type="1">
 			<obj
-				num="3063"/>
-			<obj
 				num="3062"/>
 			<obj
-				num="3068"/>
+				num="3061"/>
 			<obj
-				num="3072"/>
+				num="3067"/>
+			<obj
+				num="3071"/>
 			<obj
 				num="3113"/>
 			<obj
 				num="3112"/>
 			<obj
-				num="3109"/>
+				num="3108"/>
 			<obj
 				num="3110"/>
 			<obj
@@ -47476,11 +47476,11 @@
 			<obj
 				num="3125"/>
 			<obj
-				num="3071"/>
+				num="3070"/>
 			<obj
 				num="3127"/>
 			<obj
-				num="3066"/>
+				num="3065"/>
 			<obj
 				num="3111"/>
 			<obj
@@ -47530,9 +47530,9 @@
 			<obj
 				num="3119"/>
 			<obj
-				num="3069"/>
+				num="3068"/>
 			<obj
-				num="3067"/>
+				num="3066"/>
 			<obj
 				num="3122"/>
 			<obj
@@ -47544,15 +47544,15 @@
 			<obj
 				num="3118"/>
 			<obj
-				num="3065"/>
-			<obj
-				num="3061"/>
-			<obj
 				num="3064"/>
 			<obj
-				num="3070"/>
-			<obj
 				num="3060"/>
+			<obj
+				num="3063"/>
+			<obj
+				num="3069"/>
+			<obj
+				num="3109"/>
 		</group>
 		<group
 			name="Q_HannibalForces3"
@@ -47670,7 +47670,7 @@
 			name="Q_Hero2"
 			type="1">
 			<obj
-				num="3060"/>
+				num="3109"/>
 		</group>
 		<group
 			name="Q_Hero3"
@@ -48416,9 +48416,9 @@
 			name="Q_IntroATTACH1"
 			type="1">
 			<obj
-				num="3076"/>
+				num="3075"/>
 			<obj
-				num="3083"/>
+				num="3082"/>
 			<obj
 				num="2990"/>
 			<obj
@@ -48426,13 +48426,13 @@
 			<obj
 				num="2988"/>
 			<obj
-				num="3082"/>
+				num="3081"/>
 			<obj
-				num="3084"/>
+				num="3083"/>
 			<obj
 				num="3040"/>
 			<obj
-				num="3079"/>
+				num="3078"/>
 			<obj
 				num="2759"/>
 			<obj
@@ -48488,19 +48488,19 @@
 			<obj
 				num="3034"/>
 			<obj
-				num="3073"/>
-			<obj
-				num="3075"/>
+				num="3072"/>
 			<obj
 				num="3074"/>
 			<obj
-				num="3078"/>
-			<obj
-				num="3032"/>
+				num="3073"/>
 			<obj
 				num="3077"/>
 			<obj
-				num="3080"/>
+				num="3032"/>
+			<obj
+				num="3076"/>
+			<obj
+				num="3079"/>
 			<obj
 				num="2979"/>
 			<obj
@@ -48514,7 +48514,7 @@
 			<obj
 				num="3036"/>
 			<obj
-				num="3081"/>
+				num="3080"/>
 		</group>
 		<group
 			name="Q_IntroATTACH2"
@@ -48526,31 +48526,31 @@
 			<obj
 				num="3118"/>
 			<obj
-				num="3065"/>
+				num="3064"/>
 			<obj
-				num="3061"/>
-			<obj
-				num="3063"/>
+				num="3060"/>
 			<obj
 				num="3062"/>
 			<obj
-				num="3070"/>
-			<obj
-				num="3064"/>
-			<obj
-				num="3068"/>
-			<obj
-				num="3072"/>
+				num="3061"/>
 			<obj
 				num="3069"/>
 			<obj
+				num="3063"/>
+			<obj
+				num="3067"/>
+			<obj
 				num="3071"/>
+			<obj
+				num="3068"/>
+			<obj
+				num="3070"/>
 			<obj
 				num="3127"/>
 			<obj
-				num="3066"/>
+				num="3065"/>
 			<obj
-				num="3067"/>
+				num="3066"/>
 			<obj
 				num="3114"/>
 			<obj
@@ -48592,7 +48592,7 @@
 			<obj
 				num="3113"/>
 			<obj
-				num="3109"/>
+				num="3108"/>
 			<obj
 				num="3150"/>
 			<obj
@@ -48784,19 +48784,19 @@
 			<obj
 				num="3032"/>
 			<obj
-				num="3078"/>
-			<obj
-				num="3076"/>
-			<obj
-				num="3074"/>
-			<obj
-				num="3073"/>
+				num="3077"/>
 			<obj
 				num="3075"/>
 			<obj
-				num="3080"/>
+				num="3073"/>
 			<obj
-				num="3077"/>
+				num="3072"/>
+			<obj
+				num="3074"/>
+			<obj
+				num="3079"/>
+			<obj
+				num="3076"/>
 			<obj
 				num="2981"/>
 			<obj
@@ -48814,19 +48814,19 @@
 			<obj
 				num="3036"/>
 			<obj
-				num="3081"/>
+				num="3080"/>
 			<obj
 				num="3040"/>
 			<obj
-				num="3082"/>
+				num="3081"/>
 			<obj
 				num="3041"/>
 			<obj
-				num="3084"/>
-			<obj
-				num="3079"/>
-			<obj
 				num="3083"/>
+			<obj
+				num="3078"/>
+			<obj
+				num="3082"/>
 			<obj
 				num="2990"/>
 		</group>
@@ -48834,19 +48834,19 @@
 			name="Q_IntroAttack2"
 			type="1">
 			<obj
-				num="3063"/>
-			<obj
 				num="3062"/>
 			<obj
-				num="3068"/>
+				num="3061"/>
 			<obj
-				num="3072"/>
+				num="3067"/>
+			<obj
+				num="3071"/>
 			<obj
 				num="3113"/>
 			<obj
 				num="3112"/>
 			<obj
-				num="3109"/>
+				num="3108"/>
 			<obj
 				num="3110"/>
 			<obj
@@ -48858,11 +48858,11 @@
 			<obj
 				num="3125"/>
 			<obj
-				num="3071"/>
+				num="3070"/>
 			<obj
 				num="3127"/>
 			<obj
-				num="3066"/>
+				num="3065"/>
 			<obj
 				num="3111"/>
 			<obj
@@ -48912,9 +48912,9 @@
 			<obj
 				num="3119"/>
 			<obj
-				num="3069"/>
+				num="3068"/>
 			<obj
-				num="3067"/>
+				num="3066"/>
 			<obj
 				num="3122"/>
 			<obj
@@ -48926,15 +48926,15 @@
 			<obj
 				num="3118"/>
 			<obj
-				num="3065"/>
-			<obj
-				num="3061"/>
-			<obj
 				num="3064"/>
 			<obj
 				num="3060"/>
 			<obj
-				num="3070"/>
+				num="3063"/>
+			<obj
+				num="3109"/>
+			<obj
+				num="3069"/>
 		</group>
 		<group
 			name="Q_IntroAttack3"
@@ -52118,33 +52118,33 @@
 			<obj
 				num="3057"/>
 			<obj
-				num="3108"/>
+				num="3107"/>
 		</group>
 		<group
 			name="Q_Retreat3"
 			type="1">
 			<obj
+				num="3097"/>
+			<obj
+				num="3099"/>
+			<obj
 				num="3098"/>
 			<obj
 				num="3100"/>
 			<obj
-				num="3099"/>
+				num="3102"/>
 			<obj
 				num="3101"/>
 			<obj
 				num="3103"/>
 			<obj
-				num="3102"/>
-			<obj
-				num="3104"/>
-			<obj
 				num="3146"/>
-			<obj
-				num="3107"/>
 			<obj
 				num="3106"/>
 			<obj
 				num="3105"/>
+			<obj
+				num="3104"/>
 			<obj
 				num="3132"/>
 			<obj
@@ -52152,7 +52152,7 @@
 			<obj
 				num="3131"/>
 			<obj
-				num="3096"/>
+				num="3095"/>
 			<obj
 				num="3133"/>
 			<obj
@@ -52164,9 +52164,9 @@
 			<obj
 				num="3137"/>
 			<obj
-				num="3097"/>
+				num="3096"/>
 			<obj
-				num="3095"/>
+				num="3094"/>
 			<obj
 				num="3138"/>
 			<obj
@@ -52402,25 +52402,25 @@
 			<obj
 				num="3057"/>
 			<obj
-				num="3098"/>
+				num="3097"/>
+			<obj
+				num="3100"/>
+			<obj
+				num="3102"/>
 			<obj
 				num="3101"/>
 			<obj
 				num="3103"/>
 			<obj
-				num="3102"/>
-			<obj
-				num="3104"/>
-			<obj
 				num="3146"/>
-			<obj
-				num="3107"/>
 			<obj
 				num="3106"/>
 			<obj
 				num="3105"/>
 			<obj
-				num="3108"/>
+				num="3104"/>
+			<obj
+				num="3107"/>
 			<obj
 				num="3132"/>
 			<obj
@@ -53523,6 +53523,12 @@
 				num="3215"/>
 		</group>
 		<group
+			name="NO_Crier"
+			type="0">
+			<obj
+				num="1"/>
+		</group>
+		<group
 			name="NO_Hannibal"
 			type="0">
 			<obj
@@ -53532,7 +53538,7 @@
 			name="NO_Hero2"
 			type="0">
 			<obj
-				num="3060"/>
+				num="3109"/>
 		</group>
 		<group
 			name="NO_Hero3"
@@ -53713,12 +53719,6 @@
 			type="0">
 			<obj
 				num="3625"/>
-		</group>
-		<group
-			name="NO_Crier"
-			type="0">
-			<obj
-				num="1"/>
 		</group>
 		<group
 			name="NO_retreater"

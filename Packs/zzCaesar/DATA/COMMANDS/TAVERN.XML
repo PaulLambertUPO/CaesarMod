@@ -539,7 +539,7 @@
 		execdelay="30000"
 		queueicon="gameres/icons/upgrades/gamblers test.bmp"
 		rollover="Gambler's Test"
-		description="Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 10% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it)"
+		description="Gives every warrior a 1% chance to instantly kill a less experienced enemy (it does not affect heroes) and a 15% chance to permanently gain 1 bonus damage at every kill (heroes cannot gain it)"
 		researchcommand="yes"
 		param="ReqSet, Gambling, default, NamePlr, Gambler's Test, default, SetsPlr, GamblersTestChance, 1">
 		<src obj="BTavern" />
