@@ -34,15 +34,17 @@ GRAPHICS
 Paolo Lamberto
 
 
-TESTING
+CONTRIBUTIONS
 
-Paolo Lamberto
-Matteo Lamberto
-
-
-GRAPHICS HELP
-
-Nicoghiro31
+Matteo Lamberto (testing)
+Nicoghiro31 (graphics support)
+Edvard (Discord server)
+Ferónidas (Discord server)
+sparste96 (testing)
+Eaglescream42 (suggestions)
+Luan (suggestions)
+Luis (AI support)
+thaitoan (townhall commands)
 
 
 Copyright (c) 2025 Paolo Lamberto

@@ -35,15 +35,17 @@ GRAFICA
 Paolo Lamberto
 
 
-TEST
+CONTRIBUTI
 
-Paolo Lamberto
-Matteo Lamberto
-
-
-AIUTO GRAFICA
-
-Nicoghiro31
+Matteo Lamberto (test)
+Nicoghiro31 (supporto grafica)
+Edvard (server Discord)
+Ferónidas (server Discord)
+sparste96 (test)
+Eaglescream42 (suggerimenti)
+Luan (suggerimenti)
+Luis (supporto IA)
+thaitoan (comandi del foro)
 
 
 Copyright (c) 2025 Paolo Lamberto

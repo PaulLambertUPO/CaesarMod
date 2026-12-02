@@ -10,12 +10,11 @@ Imperivm: Las Grandes Batallas de Roma
 CAESAR MOD
 
 Este mod fue hecho en honor a Julio César y como
-muestra de agradecimiento hacia los modders del
-Greek Mod original para apoyar su trabajo, con la
-esperanza de que el juego vuelva a ser popular en
-todo el mundo y a recibir el trato que se merece
-siendo el mejor juego de estrategia de todos los
-tiempos: ¡Ave César!
+agradecimiento hacia los modders del Greek Mod
+original para apoyar su trabajo, con la esperanza
+de que el juego vuelva a ser popular en todo el mundo
+y reciba el trato que se merece siendo el mejor juego
+de estrategia de todos los tiempos: ¡Ave César!
 
 Sois libre de usar mi mod como punto de partida
 para vuestros proyectos, sólo os pido la cortesía
@@ -36,14 +35,17 @@ ARTE
 Paolo Lamberto
 
 
-TESTING
+CONTRIBUCIONES
 
-Paolo Lamberto
-Matteo Lamberto
-
-
-AYUDA ARTE
-Nicoghiro31
+Matteo Lamberto (pruebas)
+Nicoghiro31 (soporte de arte)
+Edvard (servidor Discord)
+Ferónidas (servidorDiscord)
+sparste96 (pruebas)
+Eaglescream42 (sugerencias)
+Luan (sugerencias)
+Luis (soporte de IA)
+thaitoan (órdenes del foro)
 
 
 Copyright (c) 2025 Paolo Lamberto
