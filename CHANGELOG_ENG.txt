@@ -16,6 +16,286 @@ My passion for Imperivm is so great that it's almost impossible to express in wo
 If another person decides to use the Caesar Mod as a starting point for a new project, they are more than welcome to do so: the only courtesy I ask is that they do as I did and keep all the original names, specifying that they started from my mod and releasing the new project under the same CC BY-SA license, whose details can be found in the LICENSE.txt file included in the package.
 ______________________________________
 
+[1.2.0] - 6 December 2026
+
+This new version of the Caesar Mod brings 2026 to a close with a huge amount of changes affecting virtually every aspect of the game: balance adjustments, new upgrades and commands, artistic improvements, editor additions, changes to the great battles and bug fixes.
+The most significant change is undoubtedly about the balance of units across all peoples, especially ranged ones, whose excessive effectiveness has been significantly toned down (with higher costs, reduced effectiveness against heroes and lower attack speed, which was also necessary to fix an attack optimization issue); the other major balance change concerns the level difference, which still matters but is now slightly less decisive than before, especially when the gap is relatively small.
+Every people has received various changes, for example Rome and Iberia see the return of "expertise", in a much more limited form than the original due to stricter requirements and a high stamina cost; the "transition to empire" (now "Roman Triumph") and "legendary heroes" upgrades are no longer mere prerequisites but instead provide unique effects, while the hero skill "frenzy" remains situational but less than before, since the amount of health sacrificed decreases as the skill is leveled up (which makes it extremely useful for Carthage and an integral part of Germany gameplay, now that "barbaric tales" grants permanent bonus attack whenever enemies are killed while the skill is active); Britain units have generally been toned down but the people now benefits from several new effects associated with the tavern, Morrigan's monument and the temple of Thor, while Egypt has received a series of cost reductions, further reinforcing its identity as a people that excels at rapid movement and expansion.
+There are also some new very useful general commands for the townhall (thanks to thaitoan for the contribution) as well as new stonehenge powers that open up additional strategic possibilities: the latter now also spawns dangerous animals whenever a ritual is activated, so it is important to protect sages, who could previously operate with impunity and dominate the game without much trouble if the Altar was located in a favorable position.
+On the graphical and artistic front, a great amount of improvements has been introduced with the addition of existing but previously unused animations, sound effects for various units, abilities and buildings; the interface has also been further refined with new indicators, improved tooltips and a reorganization of some menus.
+As for the editor, new sections and numerous placeable objects have been added, including no fewer than 24 natural debris elements and new seasonal variants of structures and terrain, but also the ability to create predefined fortresses and villages for each people, a particularly useful feature for those who create custom maps; besides, random maps now include new decorative areas, further enriching the variety of generated environments.
+The changes related to balance and a hidden level advantage/disadvantage modifier specific to adventures have required several adjustments to the great battles and challenges to keep the gameplay fair for the player, but this has provided a good opportunity to also introduce new mechanics, such as the allied Greek-Roman reinforcements in Augustus on the Nile.
+Finally, many issues have also been fixed, including some rather troublesome AI and unit behaviour problems, along with many other less noticeable anomalies that were nonetheless important to the proper functioning of the game.
+
+
+GENERAL - MISCELLANEOUS
+
+- fixed the issue where only dead bushes were generated instead of desert ones for Carthage and Egypt
+- fixed the issue where obelisks and the fountain 2 could be passed through by units
+- fixed the issue where the AI of Carthage and Germany queued too many commands if it kept having excess gold in the stronghold
+- fixed the issue where the AI could not capture guard posts due to sentries
+- fixed the issue where the AI did not use heroes to capture neutral strongholds
+- fixed the issue where the AI let heroes chase enemies for huge distances
+- fixed the issue where the AI ​​could trap the hero in a command loop when collecting items in the ruins during the initial tactic
+- reduced the risk for the AI of stopping to attack sentries while advancing if there was at least one ranged unit in the army of a hero (or if he was British)
+- invigorating dark harp: health increased to 400, armor reduced to 2
+- travel boots: removed level bonus, armor increased to 6
+- stone pile: poison mushrooms spawn frequency time increased to 7 minutes
+- tombstone: healing water spawn frequency time increased to 5 minutes
+- tree trunk: healing herbs spawn frequency time increased to 4 minutes
+- face pillar: ash of druid heart spawn frequency time increased to 20 minutes
+- large well: bag of healing water spawn frequency time increased to 12 minutes, reduced item pickup distance
+- cloud of plague: damage reduced to 40, added effect end animation, added sound effect
+- cover of mercy: added effect end animation, added sound effect
+- random map: added 6 new decorative areas with item holders (1 sandy with dead tree, 2 grassy with obelisk, 3 sandy with well)
+
+
+UNITS
+
+- fixed the issue where a hero's queued commands were canceled upon exiting ruins
+- fixed the issue where units exiting a cave fought nearby enemies and delayed queued commands (such as attaching to a hero)
+- fixed the issue where units could attack "decorative" peasants
+- fixed the issue where old men did not perform the defense animation when they were attacked
+- level difference: damage dealt/taken bonus reduced to 15% at 5 levels, 30% at 10, 50% at 20 and 65% at 35 (from 20-40-60-80%)
+- power strike: cost increased to 5
+- expertise: cost reduced to 8
+- quick march: speed per level reduced to 4%
+- wisdom: chance per level reduced to 4%
+- frenzy: sacrificed health reduced by 2% per skill point (48%-30%)
+- scout: sight per level reduced to 30 (to prevent strange behaviours and item-related exploits)
+- ranged wings formation: new formation that provides 2 damage, 2 armor and 2 levels
+- line and cavalry core formations: range bonus reduced to 25%
+- heroes: chance to dodge ranged attacks increased to 45%
+- tent Teutons: do not count towards Germany unit limits, activate the effects of Carthage as mercenaries
+- sentries: stats standardized to those of the corresponding archers with an additional 20 health, 2 damage and 6 armor, spawn frequency time increased to 1 minute (guard post included)
+- shaman and German enchantress: removed ability to curse ships (to prevent crashes caused by destroyed cursed ships whose arrows are in flight)
+- wolf: removed "ferocity", removed "keen sight" (summoned version), added idle animation
+- ram: reactivates if an enemy building is repaired while idle
+- ghoul: added sound effects upon receiving orders
+- sages: range increased to 300, cost reduced to 180 gold, changed the sacrifice animation before a summoning, added sound effects upon death
+- ranged units: improved attack coordination to reduce the risk of shooting already dead enemies
+- newly recruited units: attack enemies on their way to the townhall only if there are any nearby
+- caravans: added voices upon receiving orders, added sound effects upon death
+- "non-decorative" peasants and old men: added sound effects upon death
+- "decorative" peasants: added new greeting animations
+
+
+BUILDINGS
+
+- fixed the issue where outposts and tents remained neutral if at least 1 guard unit died while inside (e.g. with earthquake)
+- fixed the issue where outposts of Britain, Egypt and Greece fired from 3 points instead of 4 like the other outposts
+- fixed the issue where upgrades able to spawn units (e.g. "call to arms") did not work if the settlement was a village
+- fixed the issue where Greek settlements did not have "decorative" peasants (thanks to Eaglescream42 for the suggestion)
+- catapult: damage increased to 150
+- house: health increased to 2500, readded the increase of 10 settlement maximum population by editor (to avoid problems with neutral villages and population reduced by damage)
+- Greek buildings: expanded the "passable" areas to reduce the risk of newly recruited units getting stuck
+- British, Egyptian and Greek buildings: added and improved fire and smoke effect when they are damaged
+- Gaul tavern, Roman blacksmith and Gaul blacksmith: added decorative smoke
+- townhall: added new command to instantly send up to 1000 gold and 1000 food to each allied stronghold with a 4-minute cooldown (thanks to thaitoan for the suggestion)
+- townhall: added new command to automatically attach free warriors to heroes (thanks to thaitoan for the suggestion)
+- village hall: added new command to automatically send peasants if the population is at maximum and the supply route is set
+- village: food supply radius for nearby units increased to the sight of every building in the settlement (not just of the hall)
+- village: slightly increased the distance traveled when generating peasants and caravans
+- outposts: resources capacity increased to 15000, added damage and range indicator (with an arrow multiplier based on the units stationed)
+- shipyards: resources capacity increased to 15000, initial food increased to 150, added sound effect upon selection
+- tents: added sound effect upon selection
+
+
+STONEHENGES
+
+- fixed the issue where all active "bloodlust" effects cast by multiple stonehenges were cancelled when the first one ended
+- foraging: effect changed to single occurrence with 45 seconds cooldown
+- exhausting rain: new power, cost 30 energy, all units lose stamina for 30 seconds every 5 seconds (5 stamina for caster's units, 10 for the others)
+- soothing rain: cost increased to 35 energy
+- starvation: food removed increased to 3% and 30 (2% and 20 for the caster)
+- earthquake: added outposts and shipyards to damaged settlements
+- uprising: new power for the stonehenge, cost 95 energy, all outposts become neutral and all villages lose 20 population (10 for the caster)
+- Teuton horde: also adds 2000 food to all Teuton tents (4000 for the caster), added sound effect upon completion
+- added spawn of dangerous animals to the use of every power (cost / 6)
+- added sound effect upon selection
+- improved outline visible from the minimap
+
+
+ROME
+
+- hastatus: damage increased to 18
+- archer: health increased to 180, attack speed reduced by about 11%, cost increased to 90 gold
+- veteran gladiator: new unit for Republican Rome barracks, like standard gladiator but with "expertise" instead of "offensive tactics", requires "gladiator shows" and "veteran offence"
+- velit: attack speed reduced by about 21%
+- scout: removed "keen sight"
+- tribune: attack preparation time reduced by about 33%
+- praetorian: attack speed increased by about 9%
+- chariot: attack speed reduced by about 29%
+- liberatus: damage increased to 48, replaced "bleeding attack" with "cripple", added ability to swap "cripple" with "penetration"
+- priest: healing speed increased by about 30%
+- hastatus, gladiator, principle, scout and priest: separated voices with distinct dubbing for the Punic version
+- pikes: cost reduced to 1400 gold
+- advanced training: cost reduced to 750 gold
+- special training: cost reduced to 1000 gold
+- transition to empire: renamed to "Roman Triumph", cost increased to 2000 gold, research time reduced to 30 seconds, increases maximum stamina of heroes and chariots by 1 at every kill (up to 20)
+- standardization 2: cost reduced to 1500 gold
+- flexibility: cost reduced to 2500 gold
+- investment: gain increased to 6500 gold (2500 effective), added notification upon completion
+- scout area: cost increased to 400 gold
+- wrath of Jupiter: cost reduced to 1500 gold, made lethal if used manually, added sound effect
+
+
+GAUL
+
+- archer: attack speed reduced by about 18%, cost increased to 60 gold
+- spearman: damage increased to 20
+- woman warrior: health increased to 250, removed "toughness", cost reduced to 230 gold
+- trident warrior: attack speed increased by about 23%
+- druid: healing speed increased by about 13%
+- advanced training: cost reduced to 750 gold
+- special training: cost reduced to 1000 gold
+- legendary heroes: cost increased to 2000 gold, research time reduced to 30 seconds, increases maximum health of heroes and trident warriors by 2 and 25 respectively at every kill
+- Nordic trade routes: cost increased to 2000 gold, gives 2000 food to each owned trade outpost, no longer gives bear teeth
+- bear teeth: new upgrade equivalent to the previous version of "Nordic trade routes"
+- eagle summoning: cost increased to 1000 gold
+- refreshment: added sound effect
+
+
+CARTHAGE
+
+- javelin thrower: health increased to 180, attack speed reduced by about 9%
+- Berber assassin: cost reduced to 130-260 gold, recruitment time reduced to 12 seconds
+- Carthaginian maceman: cost reduced to 140-280 gold
+- Numidian horseman: attack speed reduced by about 13%
+- war elephant: health increased to 2800, range increased to 40
+- Carthaginian hero: cost reduced to 800
+- forge swords: cost reduced to 1200 gold
+- forge maces: cost reduced to 1400 gold
+- forge pikes: cost reduced to 1600 gold
+- forge shields: cost reduced to 1800 gold
+- mahout mastery: level increased to 20
+
+
+IBERIA
+
+- desperate militiaman: new unit spawnable via "call to arms", like standard militiaman but with 22 damage and 4 armor
+- archer: cost increased to 70 gold
+- veteran slinger: new unit for the barracks, like standard slinger but with "expertise" instead of "attack skill" and "defensive tactics", requires "slings" and "veterans guild"
+- elite guard: cost increased to 320 gold
+- survival techniques: new upgrade researchable in the arena, cost 1500 gold, research time 20 seconds, hidden mountaineers regenerate 3 health every 2 seconds
+- veteran medal: also increases health by 20, removed 10% damage
+- call to arms: level fixed to 8
+- healing: cost reduced to 800 gold
+
+
+BRITAIN
+
+- swordsman: health increased to 200
+- archer: attack speed reduced by about 18%, cost increased to 80 gold
+- spearman: health reduced to 220, armor reduced to 12
+- shield bearer: armor increased to 16, replaced "determination" with "active"
+- javelineer: damage reduced to 22, armor reduced to 2, removed "active", attack speed reduced by about 8%, cost increased to 160 gold
+- highlander: damage increased to 52
+- hero: health increased to 1200, range reduced to 500
+- javelins: cost increased to 1600 gold
+- divine reward: new upgrade researchable in Morrigan's monument, cost 2500 gold, research time 30 seconds, grants a random skill to heroes who reach level 30
+- gambler's test: damage bonus chance while invisible replaced with 15% chance to permanently gain 1 bonus damage at every kill (not for heroes)
+- crow summoning: cost increased to 1000 gold
+- wrath of Thor: new upgrade researchable in the temple of Thor, cost 1500 gold, research time 20 seconds, druids can sacrifice themselves to create lightnings for 60 damage in random points for 10 seconds (radius 250)
+- refreshment: added sound effect
+
+
+EGYPT
+
+- swordsman: armor increased to 8
+- archer: attack speed reduced by about 24%, cost increased to 70 gold
+- axe thrower: removed "active"
+- guardian: cost reduced to 220 gold
+- chariot of Osiris: sight reduced to 500, range reduced to 400, speed increased to 160
+- charm of Seth: damage increased to 6, can be enqueued with the other charms
+- charm of Thoth: armor increased to 6, can be enqueued with the other charms
+- charm of Ra: health increased to 60, can be enqueued with the other charms
+- charm of Isis: level increased to 6, can be enqueued with the other charms
+- light of Horus 1-2-3: cost reduced to 250-500-750 gold, effect extended to heroes
+- divine synergy: new upgrade researchable in the temple of Horus and Anubis, cost 2000 gold, research time 25 seconds, reduces new divine warriors cost to 240 gold
+- cult of Osiris: cost reduced to 2500 gold
+- mummification: cost reduced to 2500 gold, level reduced to 1/2
+- venomous revenge: new upgrade researchable in the temple of Osiris, cost 1000 gold, research time 20 seconds, chariots of Osiris poison who kills them
+- healing: cost reduced to 800 gold
+
+
+GERMANY
+
+- swordsman: health increased to 220
+- archer: removed "active", speed increased to 80, attack speed reduced by about 18%
+- axeman: removed "active", speed increased to 80, attack speed increased by about 20%, cost reduced to 260 food
+- Teuton rider: cost reduced to 320 food
+- Teuton raider: added "revenge"
+- maceman: health increased to 560, removed "active"
+- hero: armor increased to 12, replaced "concealment" with "euphoria"
+- Teuton master: cost increased to 1000 gold, also doubles the Teutons generated with the tents
+- barbaric tales: cost increased to 2000 gold, effect changed to gain of 2 bonus experience and 1 permanent bonus damage upon killing enemy warriors during "frenzy" (2 for valkyries)
+- increase population: cost increased to 600 food
+- wolf summoning: cost increased to 1000 gold, also triggers upon normal death of the enchantress
+- deer summoning: cost increased to 1000 gold
+
+
+GREECE
+
+- toxotes: armor increased to 4, speed reduced to 70, attack speed reduced by about 14%
+- chariot: range increased to 40
+- priest: learning speed reduced by about 30%
+- military preparation: also affects chariots
+- store food: cost increased to 1000 gold, added 50% gain
+- lion summoning: new upgrade researchable in the acropolis, cost 1000 gold, research time 30 seconds, priests can sacrifice themselves to transform into lions (also upon normal death)
+- hire sentries: cost reduced to 800 gold, added sound effect
+
+
+INTERFACE
+
+- fixed the issue where it was possible to see the resources of enemy shipyards
+- fixed the issue where the icons of some units and spoils of war displayed strange colors during the pause
+- fixed the issue where the icons of some hero skills were not displayed well in the help guide
+- fixed the issue where the top left selection box cut off part of the icon when playing as Iberia
+- increased the spacing between the stat icons for what is selected (to avoid overlap with large numbers)
+- added actual level indicator to unit selection interface
+- added thin border to all tooltips
+- improved the tooltip of quick selection icons
+- party selection button: replaced the Viking lord with Thoric
+- rearranged single player and multiplayer menus
+- game version kept visible in every section of the main menu
+
+
+EDITOR
+
+- fixed the issue where elements were not visible in the note icon selection dropdown
+- added new section to create default strongholds and villages for each people
+- added new section "Structures -> Others -> Natural debris" containing 24 items for decorating the terrain
+- added winter version of shipyards, fields, swamps and tents
+- added autumn version of fields, swamps and old ruins
+- added some terrains, a broad-leaved tree, a crack and the uncultivated field
+- added mercenary horsemen, hoplites and slingers
+- added the name to decorations so that it appears when hovering the mouse over them
+
+
+GREAT BATTLES/CHALLENGES, CONQUESTS AND CUSTOM MAPS
+
+- Landing in Africa: added 3 shamans to each village, added vision of Utica once the food is removed (to help determine the best time to attack)
+- The siege of Numantia: added golden ankh to trident warriors spawnable with trade outposts, added charm of Athena to war elephants spawnable with trade outposts
+- The siege of Alesia: removed trident warriors from external reinforcements, external reinforcements level reduced to 5, increased initial resources of the player
+- Augustus on the Nile: Egyptian fleet level reduced to 4, Sudanese level reduced to 4, added Roman and Greek reinforcements every 6, 7 or 8 minutes based on difficulty if Pelusio shipyard and town are owned
+- The conquest of Britain: Agricola's level increased to 15, Londinium population increased to 35
+- Marcus Aurelius in Germany: added automatic research of "spiked armor I", improved enemy behaviour, given "learning" to enemies
+- Hannibal at the gates of Rome: initial troops level increased to 10, added automatic research of "mercenary pact", Allifae hoplites spawn changed from unique to periodic every 10 minutes
+- Viriato dominates Hispania: Viriato's level increased to 14, added more horses near the ruins
+- Egypt to arms: fixed the issue where it was possible to attack the allied warriors, added note that clarifies what to do in the first phase of the game
+- The battle of Gergovia: Vercingetorix's and Luthal's level increased to 20 and 15, added automatic research of some upgrades, enemies gain the veteran medal in the final attack
+- Arminius, rebel general: fixed the issue/exploit where it was possible to recruit valkyries and advanced units during ambushes (exceeding the limit)
+- Boudicca's rebellion: Boudicca's level increased to 15, added automatic research of some upgrades, increased initial resources of the player
+- great battles/challenges and adventures: hidden level modifier changed to 5, 0, or -5 based on difficulty
+- conquest: fixed the issue where some Teuton tents did not have 2000 food and could not receive more
+- Mare Nostrum: fixed the issue where it was impossible to make supply units enter the eastern shipyard in the Iberia map
+- Carthage conquest bonus: initial maximum elephant limit increased to 4
+- Gaul conquest bonus: number of trident warriors increased to 6
+- Battle for Stonehenge: further empowered the Roman enemy, added "wind of wisdom", "plague", "uprising" and "Teuton horde" to the powers cast
+- Europe Full - 8 Civilizations: fixed the issue where many item holders belonged to non-neutral players
+______________________________________
+
 [1.1.0] - 2 June 2026
 
 This new version of the Caesar Mod includes a huge amount of changes and carries important symbolic value because it marks the completion of the revision process of all game scripts exactly one year after the official release of the 1.0.0 version: the main changes consist of the resolution of many (and serious) issues/exploits, a significant improvement to unit command behaviours and the addition of several very convenient features.
@@ -34,7 +314,7 @@ UNITS
 - fixed the issue where units stationed in a townhall did not exit if nearby enemies were present and they were attached to a hero outside of it
 - fixed the issue where units automatically exiting a townhall due to nearby enemies ignored new threats while going back in
 - fixed the issue where it was possible to give items to "decorative" peasants, uncontrollable hens and fish
-- fixed the issue where supply units could follow enemy units
+- fixed the issue where caravans could follow enemy units
 - fixed the issue where units kept following a hero obstructing their movement even when the army was already full
 - fixed the issue where units did not attach to the hero after unboarding from a ship
 - fixed the issue where fishermen and land animals could not enter caves or use inns
@@ -45,7 +325,7 @@ UNITS
 - stand ground command: added a 2-second cooldown (to reduce the risk of freezing the game by holding down the key with many units selected)
 - exploration command: extended to all units (except sentries, rams and flying units)
 - idle units: are no longer automatically "attracted" to the hero they are attached to if the latter is inside a building
-- supply units: follow units aboard a ship if it is within a 1200 radius
+- caravans: follow units aboard a ship if it is within a 1200 radius
 - land animals: added ability to enter buildings, board ships and get items
 - summoned and flying animals: inventory reduced to 0
 - dangerous animals: further reduced flee chance if injured
@@ -146,7 +426,7 @@ BUILDINGS
 - fixed the issue/exploit where the upgrade level of special units (e.g. "tribute to Heracles") was provided to other players if they recruited them after capturing the settlement
 - fixed the issue/exploit where units generated after capturing a tent did not consume food
 - fixed the issue where only one timer was shown if the same ritual was cast from multiple stonehenges
-- fixed the issue where "launch sortie" and right-clicking to make units exit a townhall caused supply units to stop following the designated unit
+- fixed the issue where "launch sortie" and right-clicking to make units exit a townhall caused caravans to stop following the designated unit
 - fixed the issue where the Roman winter gold outpost did not generate gold despite having 2000
 - fixed the issue where "store food" increased reserves faster if multiple agoras were in the settlement
 - fixed the issue where certain upgrades (e.g. "religious feat") did not work if the settlement was a village
@@ -169,9 +449,9 @@ GENERAL - MISCELLANEOUS
 - fixed the issue where "trample" activated the effect of the "ferocity" upgrade from already dead units
 - Boudicca's rebellion: fixed the issue where ghouls did not spawn in the cursed stronghold
 - Hannibal at the gates of Rome: Hannibal level increased to 15, elephants level increased to 10, Ostia reinforcements power chance changed to weak 40%, normal 35% and strong 25%
-- landing in Africa: improved the dynamics of the opening scene, improved the deployment of the Numidian allies before the final battle
+- Landing in Africa: improved the dynamics of the opening scene, improved the deployment of the Numidian allies before the final battle
 - Augustus on the Nile: removed all items from superpowered ships, Augustus's fleet level increased to 10
-- the conquest of Britain: removed Agricola's pre-assigned skill points
+- The conquest of Britain: removed Agricola's pre-assigned skill points
 - Rhombus: experience bonus of the "???" item reduced to 100, removed secondary items from the neutral hero
 ______________________________________
 
@@ -182,7 +462,7 @@ One of the most important changes is the new system for assigning neutral outpos
 Another source of frustration in team games has also been resolved, where the interaction with allied buildings via shared control could alter the ally's selection interface, potentially compromising the outcome of a battle.
 The "Mare Nostrum" conquest can now be played without freezes caused by guard post unit limits and sentries correctly attack enemies without interruptions.
 Outposts feature a new command for sending units outside; it was not bound to a simple right-click in order to avoid accidental mistakes with the already existing attack command with the towers.
-A major revision has been carried out on the animations of all heroes to standardize attack speed among those of the same nation (with Carthage being a particularly noticeable case).
+A major revision has been carried out on the animations of all heroes to standardize attack speed among those of the same people (with Carthage being a particularly noticeable case).
 The Protection of Apollo has been completely revised: it can now be used only once per game (just like the tribute), but it makes all owned strongholds inviolable (even repairing damaged buildings) and it requires a short activation time, allowing it to be canceled in case of accidental use (previously impossible and a further source of frustration) and giving the enemy enough time to exit the stronghold before being sealed inside.
 Player colours have also been improved for better visual distinction and efforts have been made to reduce duplicated sounds and voice lines: due to technical limitations related to the source code and the deprecation of DirectSound and DirectMusic, the issue cannot be fully eliminated but it can be mitigated by modifying the "Config.ini" file.
 Finally, special thanks go to Nicoghiro31, author and maintainer of the Legacy Mod, for his help with the Egyptian sentries and for his spontaneous contribution to fixing the water textures in the minimap view.
@@ -203,7 +483,7 @@ CHANGES
 - fixed the issue where Egyptian sentries on north-facing walls became transparent in combat (thanks to Nicoghiro31)
 - fixed the issue where "democracy/oligarchy" could be researched by multiple buildings at the same time leading to a waste of resources
 - the conquest of Britain: fixed the issue where village guards chased enemies instead of going back if they moved away, corrected the Iberian hero's skills
-- guard post: stationable units increased to 10000 (to avoid game freezes), respawn time of each sentinel fixed to 12 seconds, repair aligned with the other outposts
+- guard post: stationable units increased to 10000 (to avoid game freezes), respawn time of each sentry fixed to 12 seconds, repair aligned with the other outposts
 - neutral outposts and tents: assignment changed from fully random among players of nearby units to random among those with the highest number of nearby units (100% if the maximum is unique)
 - outposts: added "launch sortie" command to send units inside towards the selected point attacking all enemies in sight
 - tents: added ability to right-click to give orders to the units inside (just like with the townhall)
@@ -242,8 +522,8 @@ Finally, a purely decorative well (without healing effects) has been added to th
 
 ARTIFICIAL INTELLIGENCE
 
-- fixed the issue where it left supply units inside buildings instead of making them unload resources
-- fixed the issue where it generated multiple supply units upon capturing neutral outposts that granted food as a reward
+- fixed the issue where it left caravans inside buildings instead of making them unload resources
+- fixed the issue where it generated multiple caravans upon capturing neutral outposts that granted food as a reward
 - fixed the issue where it sent heroes with full inventory to collect items from ruins
 - fixed the issue where it could permanently block unit recruitment in a stronghold if it aimed at a research and that was completed in another
 - fixed the issue where it attempted to execute certain commands even if the buildings able to perform them were damaged
@@ -254,7 +534,7 @@ ARTIFICIAL INTELLIGENCE
 - initial tactic: added capture of neutral villages with the hero, it is interrupted if enemy units are near the townhall
 - increased priority for capturing neutral settlements
 - number of gold outposts used increased to 1, 4 or 8 based on difficulty
-- changed creation of supply units to 250 ones when a gold outpost loses loyalty, it is also done during the gold accumulation phase
+- changed creation of caravans to 250 ones when a gold outpost loses loyalty, it is also done during the gold accumulation phase
 - added use of the "repopulate" command for damaged/uninhabited villages if no enemy units are within a 1500 radius
 - added research of blacksmith upgrades to unlock advanced units after completing all others and not only when resources are in excess
 - increased priority for recruiting legendary heroes without waiting to reach the maximum limit of special units
@@ -296,7 +576,7 @@ GENERAL - MISCELLANEOUS
 - peaceful animals: added tooltip for the approach command towards units/buildings
 - crow: can now perch on buildings
 - uncontrollable peasants/hens: stamina reduced to 0
-- greatly increased aggressiveness of guard units in adventures (they also attack peasants and supply units)
+- greatly increased aggressiveness of guard units in adventures (they also attack peasants and caravans)
 ______________________________________
 
 [1.0.3] - 20 September 2025
@@ -322,7 +602,7 @@ CHANGES
 - forge your empire: expanded the western side of Greece's territory to make its selection easier
 - conquest: moved the box with the people and bonus description further to the right
 - single player: added 50% chance to generate townhall, arena and temple with alternative appearance when playing as Rome
-- Greek recruitment outpost: now generates a mule-drawn cart instead of a camel as supply unit
+- Greek recruitment outpost: now generates a mule-drawn cart instead of a camel as caravan
 - outposts: added ability to right-click enemies to attack them with towers, added garrison respawn if they return neutral (e.g. custom maps), updated attack command icon
 - Roman tower and outpost towers: attack frequency time increased by about 0.5 seconds, improved attack coordination to reduce the risk of shooting already dead enemies
 - sentries: removed attack command button from interface (it did not work)
@@ -351,7 +631,7 @@ ______________________________________
 [1.0.2] - 10 August 2025
 
 This new version of the Caesar Mod greatly improves two aspects of the game: shipyards and animals.
-A new command is now available at the shipyard to allow the player to send fishermen away so that they can be moved elsewhere, the exit path of all vessels has been improved (in the case of ships, if the water area around the shipyard was very small, they could end up on land and then move like regular units without being able to return to the water) as well as that of supply units in general; since it was possible to accumulate huge amounts of food with fishermen, a maximum limit of 50 has been added to every shipyard and the indicator now updates correctly.
+A new command is now available at the shipyard to allow the player to send fishermen away so that they can be moved elsewhere, the exit path of all vessels has been improved (in the case of ships, if the water area around the shipyard was very small, they could end up on land and then move like regular units without being able to return to the water) as well as that of caravans; since it was possible to accumulate huge amounts of food with fishermen, a maximum limit of 50 has been added to every shipyard and the indicator now updates correctly.
 The changes to animals significantly improve their behaviour, especially on random maps: they flee when injured (for example, the horse now gallops away instead of walking as if nothing happened), while the dangerous ones are generally more aggressive than before and, in the case of wolves and lions, they now gather in larger packs, becoming a serious threat to vulnerable units such as peasants or sages; since it is harder to chase them when they flee, "gambler's day" now has a 100% chance to grant the level bonus in the case of non-summoned animals, making the gameplay experience as Britain more deterministic and less frustrating.
 Besides, in the editor, the distinction between wild and controllable animals has been added, which can be very useful for creating new adventures; finally, the "bloodlust" power has been rebalanced as it was too strong with ranged units (especially with Egypt) and several bugs and exploits have been fixed.
 
@@ -360,7 +640,7 @@ SHIPYARDS
 
 - fixed the issue where they sent resources only if they had at least 101 instead of 100
 - fixed the issue where they lost the supply route if damaged
-- fixed the issue where they didn't send supply units if they had a queued command even if the route was set
+- fixed the issue where they did not send caravans if they had a queued command even if the route was set
 - fixed the issue where the number of fishermen in the interface wasn't updated
 - fixed the issue where Rome and Egypt ships had no construction animation
 - food/fish spawn frequency time reduced to 3 seconds, added maximum limit of 50 fishermen, improved ship exit to reduce the risk of the bug where they move on land only
@@ -385,10 +665,10 @@ GENERAL - MISCELLANEOUS
 - fixed the issue where Gaul and Roman townhalls were generated with the regular appearance instead of the winter one via random generation with the editor, even when the selected season was "winter"
 - further improved scripted sieges and guard behaviours in adventures
 - bloodlust: duration reduced to 30 seconds, bonus damage increased to 6 but only in melee
-- landing in Africa: fixed the issue where newly allied Syphax's troops instantly captured Utica if a capture command was in progress
+- Landing in Africa: fixed the issue where newly allied Syphax's troops instantly captured Utica if a capture command was in progress
 - Boudicca's rebellion: fixed the issue where the newly allied Trinovantes instantly captured the Iceni stronghold if a capture command was in progress (causing the player defeat)
 - Augustus on the Nile: fixed the issue where Mark Antony had no items, fixed the exploit where it was possible to lure him and Cleopatra away from Alexandria without their armies following them
-- supply units on land: exit point from shipyards moved to the opposite side of vessels, added random angle to reduce the risk of getting stuck in buildings
+- caravans: exit point from shipyards moved to the opposite side of vessels, added random angle to reduce the risk of getting stuck in buildings
 - villages: nearby units food donation frequency time increased to 3 seconds
 - peasants: they can join a settlement's population without first exiting (useful for dismissed militiamen)
 - gambler's day: chance increased to 100% in the case of non-summoned animals
@@ -414,7 +694,7 @@ CHANGES
 - fixed the issue where double-clicking on the portrait of an activable skill in the top menu consumed stamina even if the skill was already in use
 - fixed the issue where the patrol command made the game crash if there was an eagle among the selected units
 - fixed the issue where the patrol command for regular units (not heroes) didn't make them go back if they were inside a building
-- fixed the issue where units attempted to capture a supply unit that had entered a building via the command of following an ally
+- fixed the issue where units attempted to capture a caravan that had entered a building via the command of following an ally
 - fixed the issue where the loyalty of a settlement that was just captured sometimes decreased even if no unit was actually capturing it
 - fixed the issue where units in the process of capturing were counted as fighting units and triggered skills of heroes with auto-cast enabled
 - fixed the issue where the amulet of courage increased the attack of non-military units, showing a numeric value instead of "none" next to the attack icon in the interface
@@ -460,15 +740,15 @@ The updated help guide allows for a comprehensive consultation of almost all asp
 - battle cry: duration increased to 7 seconds
 - regeneration: health increased to 50
 - ceasefire: duration per level reduced to 0.7 seconds
-- mist: damage increased to 45
+- cloud of plague: damage increased to 45
 - poison: damage reduced to 30, minimum health percentage reduced to 40
 - training outpost: experience gain time reduced to 10 seconds
 - trade outpost: food gain from selling gold increased to 20
 - gold outpost: gold gain increased to 10
 - recruitment outpost: conversion time reduced to 30 seconds for macemen and to 40 for hoplites, also generated hoplites move if a supply route is set
-- Teuton tent: unit spawn time reduced to 15 seconds, Teuton wolf cost reduced to 400 food, now generates a horse-drawn cart instead of a mule as supply unit
-- Numidian tent: unit spawn time reduced to 15 seconds, Numidian soldier cost reduced to 200 food, now generates a camel instead of a mule as supply unit
-- guard post: stationable units increased to 85, can use supply routes, added variable timer (3-6-9-12 seconds) to the death of each sentinel, added description to the interface
+- Teuton tent: unit spawn time reduced to 15 seconds, Teuton wolf cost reduced to 400 food, now generates a horse-drawn cart instead of a mule as caravan
+- Numidian tent: unit spawn time reduced to 15 seconds, Numidian soldier cost reduced to 200 food, now generates a camel instead of a mule as caravan
+- guard post: stationable units increased to 85, can use supply routes, added variable timer (3-6-9-12 seconds) to the death of each sentry, added description to the interface
 - training: probability of gaining experience increased to 95%
 - water sources: healing reduced to 100, waiting time reduced to 1 second, radius increased to 400, excludes all animals for healing, added description to the interface
 - hero grave: level threshold changed to 4/5, all nearby heroes gain levels (same player only), level waiting time increased to 4 seconds, level threshold for charms removed, added remaining time
@@ -485,7 +765,7 @@ The updated help guide allows for a comprehensive consultation of almost all asp
 - fixed the issue where heroes and units with a maximum limit did not attack nearby enemies on their way to the townhall after recruitment
 - fixed the issue where commands for certain sages lacked descriptions or tooltips during click phase (e.g. "curse" or "cripple")
 - fixed the issue where the guard post kept making a camel appear and disappear in the garrison as well as in any siege machine building on the map
-- fixed the issue where villages lost food to give it to "decorative" peasants and did not properly supply units with more than 20 maximum food (like elephants)
+- fixed the issue where villages lost food to give it to "decorative" peasants and did not properly caravans with more than 20 maximum food (like elephants)
 - fixed the issue where non-military units could capture caravans and tame horses
 - unified upgrades related to unlocking similar troops in the blacksmith (e.g. if a stronghold has both Iberian and Gaul blacksmiths, researching "horseshoes" unlocks horsemen of both peoples)
 - shipyard: updated ship creation icon based on the people (Egypt, Rome, generic), added ship statistics to the command tooltip
@@ -497,7 +777,7 @@ The updated help guide allows for a comprehensive consultation of almost all asp
 - caravan: fixed the issue where they could enter buildings without resources (e.g. ruins/inns), added all main information to the interface, improved tooltips based on the mouse pointer
 - line formation: range bonus increased to 30%
 - block formation: armor bonus increased to 8, added 20% range bonus
-- core cavalry formation: range bonus increased to 30%
+- cavalry core formation: range bonus increased to 30%
 - skirmish formation: range bonus reduced to 50%, replaced level bonus with 2 damage bonus
 - column formation: army width slightly increased, armor bonus increased to 0, range bonus reduced to 50%, added level bonus 2
 - ghoul: the one in the editor is no longer the summoned one and thus it will not die automatically if the stamina reaches 0
@@ -522,7 +802,7 @@ STONEHENGES
 The original stonehenge powers were almost unusable and so situational that they usually ended up helping the opponents rather than rewarding the caster.
 The goal of these changes is to make stonehenges an important strategic location for which players must fight, encouraging them to focus on map control, which is one of the key aspects of Imperivm. For this reason, stonehenges now have a border like other buildings on the minimap, making them easily identifiable and usable without exiting the minimap view and the powers are more effective for the caster. The "starvation" power has received a huge increase in its cost to reduce the risk of almost completely blocking a Germany player.
 
-- added the border visible from minimap
+- added outline visible from the minimap
 - removed stamina regeneration of a random nearby unit every second
 - foraging: new power, cost 10 energy, all units restore food for 45 seconds every 15 seconds (3 food for caster's units, 2 for the others)
 - wind of wisdom: cost increased to 20 energy, duration reduced to 20 seconds, maximum level limit increased to 30, bonus 5 experience for the caster
@@ -672,7 +952,7 @@ Recruiting new heroes has also been simplified thanks to the "wisdom" skill and 
 - gambler's day: cost reduced to 1500 gold, chance reduced to 45%
 - gambler's test: cost reduced to 1500 gold, chance reduced to 1%, added 75% chance to gain 12 bonus damage when becoming invisible
 - gambler's luck: cost reduced to 1500 gold, chance reduced to 15%
-- gambler's all-in: new upgrade researchable in the tavern, cost 4000 gold, research time 5 seconds, adds 40 population, 35% chance to gain 10000 gold (repeatable with a 3 minutes cooldown)
+- gambler's all-in: new upgrade researchable in the tavern, cost 4000 gold, research time 5 seconds, adds 40 population, 35% chance to gain 10000 gold (repeatable with a 3-minute cooldown)
 - ghoul summoning: cost reduced to 1500 gold
 - wolf summoning: replaced with "crow summoning"
 - crow summoning: new upgrade researchable in the temple of Thor, cost 800 gold, druids can sacrifice themselves to transform into crows
@@ -954,7 +1234,7 @@ Finally, the Carthaginian blacksmith has been revamped to make it more tactical 
 - hero: armor reduced to 12, replaced "vigor" and "concealment" with "recovery" and "epic armor", cost increased to 1000 gold
 - forge spears: cost increased to 800 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
 - forge javelins: cost increased to 1000 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
-- forge sowrds: cost increased to 1400 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
+- forge swords: cost increased to 1400 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
 - forge maces: cost increased to 1600 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
 - forge pikes: cost increased to 1800 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
 - forge shields: cost increased to 2000 gold, from the second time onward the cost is fully refunded at completion and the research time is reduced by 75%
@@ -1107,7 +1387,7 @@ Duration rating with tests at hard after the changes: short
 - gladiators: after the elimination of Iberian reinforcements, spawn 30, 20 or 10 based on difficulty regardless of the conditions of Scipio's army
 - support caravans: food increased to 2000 each
 - Iberian reinforcements: waiting time between moves reduced to 30, 20 or 10 seconds based on difficulty
-- Syphax's army: added a hero with 50 Numidian horsemen with the objective of killing Masinissa, heroes with Numidian footmen and Berber assassins prioritize recapturing Utica
+- Syphax's army: added a hero with 50 Numidian horsemen with the goal of killing Masinissa, heroes with Numidian footmen and Berber assassins prioritize recapturing Utica
 - Syphax's heroes: added 10 points to "epic armor", "administration" and "quick march"
 - Hannibal's army: level increased to 10
 - Utica villages: added 15 hidden javelin throwers to the central-west village, added 10 Numidian horsemen and 10 hidden Numidian footmen to the northwest village near the city
@@ -1129,7 +1409,7 @@ The siege of Numantia has been completely revamped to provide the player with a 
 There are continuous clashes with groups of enemy reinforcements that never stop being generated and these groups no longer spawn in the nearest enemy outposts but in specific fixed areas to give the player time to capture some buildings before they get close and the fight begins. This has been done to create the feeling of an exhausting siege that the Iberians continuously attempt to thwart, which historically happened.
 Now the player is no longer defeated if all buildings are lost (which was previously not even specified) but only if Scipio dies, so there is a chance to reclaim at least one of the gold outposts to obtain valuable reinforcements: the enemies, in fact, first aim to reclaim everything, then they will head en masse towards the Roman commander.
 It will not be easy to maintain control of all buildings, so it will be important to know when to attack Numantia and always keep some defensive units in the rear to avoid the siege being hindered by attacks from behind.
-Overall, the difficulty has definitely increased and, to address this, reinforcement units (especially those from training outposts) have been improved and it will also be possible to use witch huts, ruins, chests, and "gold rain" (while being careful to protect the mages) to acquire additional resources.
+Overall, the difficulty has definitely increased and, to address this, reinforcement units (especially those from training outposts) have been improved and it will also be possible to use witch huts, ruins, chests, and "gold rain" (while being careful to protect the sages) to acquire additional resources.
 
 Difficulty rating with tests at hard after the changes: medium
 Duration rating with tests at hard after the changes: medium
@@ -1690,8 +1970,9 @@ TO BE INVESTIGATED FURTHER
 
 NOT FIXABLE
 - the "Erase" function triggers the effects related to the death of units (such as "warrior tales") and increases the lost units counter (sentries returning to towers are the main cause)
+- the "Mutate" function of military units (e.g. with "Teuton master") leads to completely incorrect values ​​for the counter of the maximum number of units
 - the "Disease" function generates memory leaks if the poisoned unit enters a building and is still alive and poisoned when the game is closed
-- the German townhall produces gold in the same amount of food if the owner's nation at the start of the game is not Germany
+- the German townhall produces gold in the same amount of food if the owner's people at the start of the game is not Germany
 - the speed factor change for a hero only works in fight phase and not in movement phase (problem of the "FormSetupAndMoveTo" and "FormKeepMoving" functions)
 - units with modified speed factor slow down the entire army when they are attached to a hero
 - dead units with "gambler's luck" that are hit by "trample" can generate the same "resurrection" bug that occurred with "wrath of Jupiter"

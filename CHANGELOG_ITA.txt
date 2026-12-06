@@ -16,6 +16,286 @@ La mia passione per Imperivm è così grande che è pressoché impossibile da es
 Se un'altra persona decide di usare la Caesar Mod come punto di partenza per un nuovo progetto, per me è ben più che libera di farlo: l'unica cortesia che chiedo è quella di fare come ho fatto io e di tenere tutti i nomi originali, specificando di aver cominciato dalla mia mod e rilasciando il nuovo progetto sotto la stessa licenza CC BY-SA, i cui dettagli sono indicati nel file LICENSE.txt incluso nel pacchetto.
 ______________________________________
 
+[1.2.0] - 6 dicembre 2026
+
+Questa nuova versione della Caesar Mod conclude il 2026 con un'enorme quantità di modifiche che coinvolgono praticamente ogni aspetto del gioco: bilanciamento, nuovi potenziamenti e comandi, miglioramenti artistici, ampliamento dell'editor, ritocchi alle grandi battaglie e risoluzione di problemi.
+Il cambiamento più importante riguarda senza dubbio il bilanciamento delle unità di tutti i popoli, soprattutto quelle a distanza, la cui eccessiva efficacia è stata ridimensionata in modo significativo (con costi maggiori, minore efficacia contro gli eroi e ridotta velocità d'attacco, necessaria anche per risolvere un problema di ottimizzazione degli attacchi); l'altro fondamentale cambio di bilanciamento riguarda la differenza di livello, che adesso rimane importante ma leggermente meno determinante di prima, soprattutto quando il distacco non è troppo elevato.
+Ogni popolo ha ricevuto modifiche di vario genere, ad esempio Roma e Iberia vedono il ritorno di "colpo esperto", in una forma molto più contenuta di quella originale per via di requisiti maggiori e un elevato costo in energia; i potenziamenti "transizione verso l'impero" (ora "trionfo romano") e "eroi leggendari" non sono più semplici requisiti bensì potenziamenti con effetti unici, mentre l'abilità "audacia" degli eroi rimane situazionale ma meno di prima grazie al fatto che la salute persa si riduce man mano che la si livella (diventando estremamente utile per Cartagine e parte integrante del gameplay di Germania, adesso che "poemi barbarici" fornisce attacco bonus permanente all'eliminazione dei nemici durante l'effetto dell'abilità); le unità della Britannia hanno ricevuto un freno generale ma il popolo adesso gode di alcuni nuovi effetti da taverna, tempio di Morrigan e tempio di Thor, mentre l'Egitto ha ricevuto una serie di cambi per ridurre diversi costi, contribuendo alla sua identità di popolo estremamente veloce a muoversi e ad espandersi.
+Ci sono anche alcuni nuovi comandi generali molto comodi per il foro (si ringrazia thaitoan per il contributo) e nuovi poteri dell'altare dei sacrifici per aprire nuove possibilità strategiche: quest'ultimo, adesso, genera anche alcuni animali pericolosi all'avvio di ogni rituale ed è quindi importante proteggere le unità spirituali, che invece prima potevano agire impunemente e dominare la partita in tutta tranquillità se l'altare era situato in una posizione favorevole.
+Sul piano grafico e artistico, è stata introdotta una quantità considerevole di miglioramenti con l'aggiunta di animazioni già presenti ma inutilizzate, effetti sonori per diverse unità, abilità e strutture; anche l'interfaccia è stata ulteriormente perfezionata con nuovi indicatori, tooltip migliorati e una riorganizzazione di certi menù.
+Per quanto riguarda l'editor, sono state aggiunte nuove sezioni e numerosi elementi posizionabili, tra cui ben 24 detriti naturali e nuove varianti stagionali di strutture e terreni, ma anche la possibilità di creare fortezze e villaggi predefiniti per ciascun popolo, una funzionalità particolarmente utile per chi realizza mappe personalizzate; inoltre, le mappe casuali comprendono nuove aree decorative, contribuendo ad arricchire ulteriormente la varietà degli ambienti generati.
+Le modifiche legate al bilanciamento e a un fattore nascosto di vantaggio/svantaggio di livello specifico per le avventure hanno richiesto alcuni interventi sulle grandi battaglie e sfide per tenere la situazione onesta per il giocatore, ma è stata una buona occasione per aggiungere anche nuove meccaniche, come i rinforzi alleati greco-romani in Augusto sul Nilo.
+Infine, sono stati risolti anche numerosi problemi, alcuni dei quali riguardavano comportamenti piuttosto fastidiosi dell'IA e delle unità, oltre a numerose altre anomalie meno evidenti ma comunque importanti per il corretto funzionamento del gioco.
+
+
+GENERALE - VARIE
+
+- risolto il problema per cui venivano generati solo arbusti secchi anziché quelli del deserto per Cartagine ed Egitto
+- risolto il problema per cui gli obelischi e la fonte 2 erano attraversabili dalle unità
+- risolto il problema per cui l'IA di Cartagine e Germania metteva troppi comandi in coda se continuava ad avere oro in eccesso nella fortezza
+- risolto il problema per cui l'IA non riusciva a conquistare i posti di guardia a causa delle sentinelle
+- risolto il problema per cui l'IA non usava eroi per conquistare le fortezze neutrali
+- risolto il problema per cui l'IA lasciava che gli eroi inseguissero i nemici per distanze enormi
+- risolto il problema per cui l'IA poteva far entrare l'eroe in un loop di comandi se doveva raccogliere oggetti nelle rovine durante la tattica iniziale
+- ridotto il rischio per l'IA di fermarsi ad attaccare le sentinelle durante l'avanzata se c'era almeno un'unità a distanza nell'esercito di un eroe (o se era britannico)
+- arpa oscura rinvigorente: vita aumentata a 400, difesa ridotta a 2
+- stivali da viaggio: rimosso bonus livello, difesa aumentata a 6
+- tumulo: tempo di frequenza generazione funghi velenosi aumentato a 7 minuti
+- lapide: tempo di frequenza generazione acqua curativa aumentato a 5 minuti
+- tronco d'albero: tempo di frequenza generazione erbe medicinali aumentato a 4 minuti
+- colonna: tempo di frequenza generazione ceneri di druido aumentato a 20 minuti
+- pozzo grande: tempo di frequenza generazione borsa di acqua curativa aumentato a 12 minuti, ridotta la distanza di raccolta oggetti
+- flagello: danno ridotto a 40, aggiunta animazione di fine effetto, aggiunto effetto sonoro
+- manto della misericordia: aggiunta animazione di fine effetto, aggiunto effetto sonoro
+- mappa casuale: aggiunte 6 nuove aree decorative con contenitori di oggetti (1 sabbiosa con albero secco, 2 erbose con obelisco, 3 sabbiose con pozzo)
+
+
+UNITÀ
+
+- risolto il problema per cui i comandi in coda di un eroe venivano annullati all'uscita dalle rovine
+- risolto il problema per cui le unità uscite da una grotta combattevano i nemici vicini ritardando i comandi in coda (come il vincolamento a un eroe)
+- risolto il problema per cui le unità potevano attaccare i contadini "decorativi"
+- risolto il problema per cui gli anziani non usavano l'animazione di difesa quando venivano attaccati
+- differenza di livello: bonus danni inflitti/subìti ridotto a 15% con 5 livelli, 30% con 10, 50% con 20 e a 65% con 35 (da 20-40-60-80%)
+- attacco letale: costo aumentato a 5
+- colpo esperto: costo ridotto a 8
+- marcia forzata: velocità per livello ridotta a 4%
+- saggezza: probabilità per livello ridotta a 4%
+- audacia: vita sacrificata ridotta del 2% per punto abilità (48%-30%)
+- esplorazione: vista per livello ridotta a 30 (per evitare comportamenti strani ed exploit legati agli oggetti)
+- formazione con unità a distanza ai fianchi: nuova formazione che fornisce 2 attacco, 2 difesa e 2 livelli
+- formazione in linea e con cavalleria al centro: bonus gittata ridotto a 25%
+- eroi: probabilità di schivare attacchi a distanza aumentata a 45%
+- teutoni degli accampamenti: non contano ai fini dei limiti di unità per Germania, attivano gli effetti di Cartagine in quanto mercenari
+- sentinelle: statistiche uniformate a quelle degli arcieri corrispondenti con 20 vita, 2 attacco e 6 difesa in più, tempo di frequenza generazione aumentato a 1 minuto (posto di guardia incluso)
+- sciamano e maga: rimossa la possibilità di maledire le navi (per evitare crash dovuti a navi distrutte maledette le cui frecce sono in volo)
+- lupo: rimossa "ferocia", rimossa "vista di lince" (versione evocata), aggiunta animazione di inattività
+- ariete: si riattiva se una struttura nemica viene riparata quando è fermo
+- spirito: aggiunti effetti sonori al ricevere ordini
+- unità spirituali: gittata aumentata a 300, costo ridotto a 180 oro, cambiata l'animazione di sacrificio prima di un'invocazione, aggiunti effetti sonori alla morte
+- unità a distanza: migliorata coordinazione attacchi per ridurre il rischio di sparare inutilmente a nemici già morti
+- unità appena reclutate: attaccano i nemici nel tragitto verso il foro solo se ce ne sono vicino
+- unità di rifornimento: aggiunte voci al ricevere ordini, aggiunti effetti sonori alla morte
+- contadini non "decorativi" e anziani: aggiunti effetti sonori alla morte
+- contadini "decorativi": aggiunte nuove animazioni di saluto
+
+
+STRUTTURE
+
+- risolto il problema per cui i forti e gli accampamenti rimanevano neutrali se almeno 1 unità di guardia moriva mentre era all'interno (es. col terremoto)
+- risolto il problema per cui i forti di Britannia, Egitto e Grecia sparavano da 3 punti anziché 4 come gli altri forti
+- risolto il problema per cui i potenziamenti in grado di generare unità (es. "chiamata alle armi") non funzionavano se l'insediamento era un villaggio
+- risolto il problema per gli insediamenti greci non avevano contadini "decorativi" (grazie a Eaglescream42 per il suggerimento)
+- catapulta: attacco aumentato a 150
+- casa: vita aumentata a 2500, riaggiunto aumento di 10 popolazione massima dell'insediamento con l'editor (per evitare problemi coi villaggi neutrali e con la popolazione ridotta dai danni)
+- strutture greche: ingrandite le zone transitabili per ridurre il rischio che le unità appena reclutate rimangano incastrate
+- strutture britanniche, egizie e greche: aggiunto e migliorato l'effetto di fuoco e fumo quando vengono danneggiate
+- taverna gallica, fucina romana e fucina gallica: aggiunto fumo decorativo
+- foro: aggiunto nuovo comando per inviare istantaneamente fino a 1000 oro e 1000 viveri a ogni fortezza alleata con 4 minuti di ricarica (grazie a thaitoan per il suggerimento)
+- foro: aggiunto nuovo comando per vincolare automaticamente i guerrieri liberi agli eroi (grazie a thaitoan per il suggerimento)
+- centro del villaggio: aggiunto nuovo comando per inviare automaticamente contadini se la popolazione è al massimo e la rotta di rifornimento è impostata
+- villaggio: raggio di fornitura viveri per unità vicine aumentato alla vista di ogni struttura dell'insediamento (non solo del centro)
+- villaggio: aumentata leggermente la distanza percorsa alla generazione di contadini e unità di rifornimento
+- forti: capacità risorse aumentata a 15000, aggiunto indicatore di attacco e gittata (con moltiplicatore frecce in base alle unità stanziate)
+- porti: capacità risorse aumentata a 15000, viveri iniziali aumentati a 150, aggiunto effetto sonoro alla selezione
+- accampamenti: aggiunto effetto sonoro alla selezione
+
+
+ALTARI DEI SACRIFICI
+
+- risolto il problema per cui tutti gli effetti attivi di "sete di sangue" lanciati da più altari venivano annullati quando il primo finiva
+- nutrizione: effetto cambiato a singola occorrenza con ricarica di 45 secondi
+- rituale dello sfinimento: nuovo potere, costo 30 energia, tutte le unità perdono energia per 30 secondi ogni 5 secondi (5 energia per le unità del lanciatore, 10 per le altre)
+- rituale della vitalità: costo aumentato a 35 energia
+- carestia: viveri tolti aumentati a 3% e 30 (2% e 20 per il lanciatore)
+- terremoto: aggiunti forti e porti agli insediamenti danneggiati
+- rivolta: nuovo potere, costo 95 energia, tutti i forti diventano neutrali e tutti i villaggi perdono 20 popolazione (10 per il lanciatore)
+- orda teutonica: aggiunge anche 2000 viveri a tutti gli accampamenti teutonici (4000 per il lanciatore), aggiunto effetto sonoro al completamento
+- aggiunta generazione di animali pericolosi all'uso di ogni potere (costo / 6)
+- aggiunto effetto sonoro alla selezione
+- migliorato il bordo visibile dalla mappa strategica
+
+
+ROMA
+
+- legionario: attacco aumentato a 18
+- arciere: vita aumentata a 180, velocità d'attacco ridotta di circa 11%, costo aumentato a 90 oro
+- gladiatore veterano: nuova unità per la caserma di Roma Repubblicana, come gladiatore normale ma con "colpo esperto" anziché "attacco esperto", richiede "giochi circensi" e "insegna del combattimento"
+- velite: velocità d'attacco ridotta di circa 21%
+- equite: rimossa "vista di lince"
+- tribuno: tempo di preparazione attacco ridotto di circa 33%
+- pretoriano: velocità d'attacco aumentata di circa 9%
+- carro da guerra: velocità d'attacco ridotta di circa 29%
+- liberatus: attacco aumentato a 48, sostituita "ostinazione" con "esaurimento vitale", aggiunta possibilità di scambiare "esaurimento vitale" con "perforazione"
+- sacerdote: velocità di guarigione aumentata di circa 30%
+- legionario, gladiatore, princep, equite e sacerdote: separate le voci con doppiaggio diverso per la versione punica
+- produci picche: costo ridotto a 1400 oro
+- addestramento avanzato: costo ridotto a 750 oro
+- addestramento speciale: costo ridotto a 1000 oro
+- transizione verso l'impero: rinominato in "trionfo romano", costo aumentato a 2000 oro, tempo di ricerca ridotto a 30 secondi, aumenta di 1 l'energia massima di eroi e carri da guerra a ogni uccisione (fino a 20)
+- reclutamento avanzato: costo ridotto a 1500 oro
+- guerrieri d'élite: costo ridotto a 2500 oro
+- investimento: guadagno aumentato a 6500 oro (2500 effettivo), aggiunta notifica al completamento
+- esplora area: costo aumentato a 400 oro
+- ira di Giove: costo ridotto a 1500 oro, reso letale se usato manualmente, aggiunto effetto sonoro
+
+
+GALLIA
+
+- arciere: velocità d'attacco ridotta di circa 18%, costo aumentato a 60 oro
+- lanciere: attacco aumentato a 20
+- guerriera gallica: vita aumentata a 250, rimossa "resistenza", costo ridotto a 230 oro
+- guerriero di Fand: velocità d'attacco aumentata di circa 23%
+- druido: velocità di guarigione aumentata di circa 13%
+- addestramento avanzato: costo ridotto a 750 oro
+- addestramento speciale: costo ridotto a 1000 oro
+- eroi leggendari: costo aumentato a 2000 oro, tempo di ricerca ridotto a 30 secondi, aumenta la vita massima di eroi e guerrieri di Fand di 2 e 25 rispettivamente a ogni uccisione
+- rotte commerciali nordiche: costo aumentato a 2000 oro, fornisce 2000 viveri a ogni forte commerciale posseduto, non dà più i denti d'orso
+- denti d'orso: nuovo potenziamento equivalente alla precedente versione di "rotte commerciali nordiche"
+- invoca aquila: costo aumentato a 1000 oro
+- ristoro: aggiunto effetto sonoro
+
+
+CARTAGINE
+
+- lanciere libico: vita aumentata a 180, velocità d'attacco ridotta di circa 9%
+- lottatore mauritano: costo ridotto a 130-260 oro, tempo di reclutamento ridotto a 12 secondi
+- guerriero con mazza: costo ridotto a 140-280 oro
+- cavaliere numida: velocità d'attacco ridotta di circa 13%
+- elefante da guerra: vita aumentata a 2800, gittata aumentata a 40
+- eroe: costo ridotto a 800 oro
+- forgia spade: costo ridotto a 1200 oro
+- forgia mazze: costo ridotto a 1400 oro
+- forgia picche: costo ridotto a 1600 oro
+- forgia scudi: costo ridotto a 1800 oro
+- maestria dei mahout: livello aumentato a 20
+
+
+IBERIA
+
+- miliziano disperato: nuova unità generabile con "chiamata alle armi", come miliziano normale ma con 22 attacco e 4 difesa
+- arciere: costo aumentato a 70 oro
+- fromboliere veterano: nuova unità per la caserma, come fromboliere normale ma con "colpo esperto" anziché "attacco speciale" e "tattiche difensive", richiede "produci fionde" e "corporazione dei veterani"
+- guardia d'élite: costo aumentato a 320 oro
+- tecniche di sopravvivenza: nuovo potenziamento ricercabile nel colosseo, costo 1500 oro, tempo di ricerca 20 secondi, i guerriglieri nascosti rigenerano 3 vita ogni 2 secondi
+- insegna del veterano: aumenta anche la vita di 20, rimosso 10% attacco
+- chiamata alle armi: livello fissato a 8
+- guarigione: costo ridotto a 800 oro
+
+
+BRITANNIA
+
+- guerriero: vita aumentata a 200
+- arciere: velocità d'attacco ridotta di circa 18%, costo aumentato a 80 oro
+- lanciere: vita ridotta a 220, difesa ridotta a 12
+- lottatore caledone: difesa aumentata a 16, sostituita "determinazione" con "vitalità"
+- guerriero con giavellotto: attacco ridotto a 22, difesa ridotta a 2, rimossa "vitalità", velocità d'attacco ridotta di circa 8%, costo aumentato a 160 oro
+- highlander: attacco aumentato a 52
+- eroe: vita aumentata a 1200, gittata ridotta a 500
+- forgia giavellotti: costo aumentato a 1600 oro
+- ricompensa divina: nuovo potenziamento ricercabile nel tempio di Morrigan, costo 2500 oro, tempo di ricerca 30 secondi, fornisce un'abilità casuale agli eroi che raggiungono il livello 30
+- destrezza divina: probabilità bonus attacco da invisibile sostituita con probabilità 15% di ottenere 1 attacco bonus permanente a ogni uccisione (non per eroi)
+- invoca corvo: costo aumentato a 1000 oro
+- ira di Thor: nuovo potenziamento ricercabile nel tempio di Thor, costo 1500 oro, tempo di ricerca 20 secondi, i druidi possono sacrificarsi per creare fulmini da 60 danni in punti casuali per 10 secondi (raggio 250)
+- ristoro: aggiunto effetto sonoro
+
+
+EGITTO
+
+- guerriero: difesa aumentata a 8
+- arciere: velocità d'attacco ridotta di circa 24%, costo aumentato a 70 oro
+- lanciatore d'asce: rimossa "vitalità"
+- guardiano del Nilo: costo ridotto a 220 oro
+- carro di Osiris: vista ridotta a 500, gittata ridotta a 400, velocità aumentata a 160
+- talismano di Seth: attacco aumentato a 6, può essere messo in coda con gli altri talismani
+- talismano di Thoth: difesa aumentata a 6, può essere messo in coda con gli altri talismani
+- talismano di Ra: vita aumentata a 60, può essere messo in coda con gli altri talismani
+- talismano di Isis: livello aumentato a 6, può essere messo in coda con gli altri talismani
+- luce di Horus 1-2-3: costo ridotto a 250-500-750 oro, effetto esteso a eroi
+- sinergia divina: nuovo potenziamento ricercabile nel tempo di Horus e Anubis, costo 2000 oro, tempo di ricerca 25 secondi, riduce a 240 oro il costo dei nuovi guerrieri divini
+- offerta a Osiris: costo ridotto a 2500 oro
+- culto dei defunti: costo ridotto a 2500 oro, livello ridotto a 1/2
+- vendetta velenosa: nuovo potenziamento ricercabile nel tempio di Osiris, costo 1000 oro, tempo di ricerca 20 secondi, i carri di Osiris avvelenano chi li uccide
+- guarigione: costo ridotto a 800 oro
+
+
+GERMANIA
+
+- guerriero: vita aumentata a 220
+- arciera: rimossa "vitalità", velocità aumentata a 80, velocità d'attacco ridotta di circa 18%
+- guerriero con ascia: rimossa "vitalità", velocità aumentata a 80, velocità d'attacco aumentata di circa 20%, costo ridotto a 260 viveri
+- cavaliere teutonico: costo ridotto a 320 viveri
+- incursore teutonico: aggiunta "vendetta"
+- guerriero con mazza: vita aumentata a 560, rimossa "vitalità"
+- eroe: difesa aumentata a 12, sostituita "movimento sfuggente" con "euforia"
+- maestro teutonico: costo aumentato a 1000 oro, raddoppia anche i teutoni generati con gli accampamenti
+- poemi barbarici: costo aumentato a 2000 oro, effetto cambiato con guadagno di 2 esperienza bonus e 1 attacco bonus permanente all'uccisione di guerrieri nemici durante "audacia" (2 per le valchirie)
+- aumenta popolazione: costo aumentato a 600 viveri
+- invoca lupo: costo aumentato a 1000 oro, si attiva anche alla morte normale della maga
+- invoca cervo: costo aumentato a 1000 oro
+
+
+GRECIA
+
+- toxotes: difesa aumentata a 4, velocità ridotta a 70, velocità d'attacco ridotta di circa 14%
+- carro da guerra: gittata aumentata a 40
+- sacerdote: velocità di apprendimento ridotta di circa 30%
+- preparazione militare: ha effetto anche sui carri
+- immagazzina viveri: costo aumentato a 1000 oro, aggiunto guadagno del 50%
+- invoca leone: nuovo potenziamento ricercabile nell'acropoli, costo 1000 oro, tempo di ricerca 30 secondi, i sacerdoti possono sacrificarsi per trasformarsi in leoni (anche alla morte normale)
+- assolda sentinelle: costo ridotto a 800 oro, aggiunto effetto sonoro
+
+
+INTERFACCIA
+
+- risolto il problema per cui era possibile vedere le risorse di porti nemici
+- risolto il problema per cui le icone di alcune unità e del bottino di guerra assumevano colori strani durante la pausa
+- risolto il problema per cui le icone di alcune abilità degli eroi non si vedevano bene nella guida
+- risolto il problema per cui il riquadro di selezione in alto a sinistra tagliava parte dell'icona quando si giocava come Iberia
+- aumentato lo spazio tra le icone delle statistiche di ciò che è selezionato (per evitare sovrapposizioni con numeri grandi)
+- aggiunto indicatore del livello effettivo alla selezione di unità
+- aggiunto bordino a tutti i tooltip
+- migliorato il tooltip delle icone di selezione rapida
+- bottone di selezione del gruppo principale: sostituito il capo normanno con Thoric
+- riorganizzati i menù strategia e multigiocatore
+- mantenuta visibile la versione del gioco in ogni sezione del menù principale
+
+
+EDITOR
+
+- risolto il problema per cui non si vedevano elementi nella tendina di selezione delle icone degli obiettivi
+- aggiunta nuova sezione per creare fortezze e villaggi predefiniti per ogni popolo
+- aggiunta nuova sezione "Strutture -> Altre -> Detriti naturali" contenente 24 elementi per decorare il terreno
+- aggiunta versione invernale di porti, campi coltivati, paludi e tende di campagna
+- aggiunta versione autunnale di campi coltivati, paludi e vecchie rovine
+- aggiunti alcuni terreni, un albero a foglia caduca, una fessura e il campo non coltivato
+- aggiunti cavalieri, opliti e frombolieri mercenari
+- aggiunto il nome alle decorazioni per farlo apparire quando si mette il mouse su di esse
+
+
+GRANDI BATTAGLIE/SFIDE, CONQUISTE E MAPPE PERSONALIZZATE
+
+- Sbarco in Africa: aggiunti 3 sciamani a ogni villaggio, aggiunta visione di Utica una volta rimossi i viveri (per capire quando conviene attaccare)
+- L'assedio di Numanzia: aggiunto ankh dorato ai guerrieri di Fand generabili coi forti commerciali, aggiunto amuleto di Atena agli elefanti da guerra generabili coi forti commerciali
+- L'accerchiamento di Alesia: rimossi i guerrieri di Fand dai rinforzi esterni, livello dei rinforzi esterni ridotto a 5, aumentate le risorse iniziali del giocatore
+- Augusto sul Nilo: livello flotta egizia ridotto a 4, livello Sudanesi ridotto a 4, aggiunti rinforzi romani e greci ogni 6, 7 o 8 minuti in base alla difficoltà se si controlla il porto e la città di Pelusio
+- La conquista della Britannia: livello di Agricola aumentato a 15, popolazione di Londinium aumentata a 35
+- Marco Aurelio in Germania: aggiunta ricerca automatica di "forgia armature per pretoriani I", migliorato il comportamento dei nemici, fornita "istruzione" ai nemici
+- Annibale alle porte di Roma: livello truppe iniziali aumentato a 10, aggiunta ricerca automatica di "patto dei mercenari", generazione opliti di Allifae cambiata da unica a periodica ogni 10 minuti
+- Viriato domina l'Hispania: livello di Viriato aumentato a 14, aggiunti altri cavalli vicino alle rovine
+- L'Egitto alle armi: risolto il problema per cui era possibile attaccare i guerrieri alleati, aggiunto obiettivo che chiarisce cosa fare nella prima fase della partita
+- La battaglia di Gergovia: livello di Vercingetorige e Luthal aumentato a 20 e a 15, aggiunta ricerca automatica di alcuni potenziamenti, i nemici ottengono l'insegna del veterano nell'attacco finale
+- Arminio, generale ribelle: risolto il problema/exploit per cui era possibile reclutare valchirie e unità avanzate durante le imboscate (superando il limite)
+- La ribellione di Boadicea: livello di Boadicea aumentato a 15, aggiunta ricerca automatica di alcuni potenziamenti, aumentate le risorse iniziali del giocatore
+- grandi battaglie/sfide e avventure: modificatore livello nascosto cambiato a 5, 0 o -5 in base alla difficoltà
+- conquista: risolto il problema per cui alcuni accampamenti teutonici non avevano 2000 viveri e non potevano riceverne altri
+- Mare Nostrum: risolto il problema per cui era impossibile far entrare unità di rifornimento nel porto orientale della mappa di Iberia
+- bonus conquista Cartagine: limite massimo iniziale di elefanti aumentato a 4
+- bonus conquista Gallia: numero di guerrieri di Fand aumentato a 6
+- Tutti contro Roma: potenziato ulteriormente il nemico romano, aggiunti "vento della saggezza", "peste", "rivolta" e "orda teutonica" ai poteri lanciati
+- Europa Full - 8 Civiltà: risolto il problema per cui molti contenitori di oggetti erano di giocatori non neutrali
+______________________________________
+
 [1.1.0] - 2 giugno 2026
 
 Questa nuova versione della Caesar Mod comprende una quantità immensa di modifiche e ha un importante valore simbolico perché chiude il processo di revisione di tutti gli script di gioco esattamente un anno dopo il rilascio ufficiale della versione 1.0.0: i principali cambiamenti consistono nella risoluzione di tanti (e gravi) problemi/exploit, nel notevole miglioramento dei comportamenti dei comandi delle unità e nell'aggiunta di alcune funzionalità molto comode.
@@ -102,7 +382,7 @@ EROI
 
 UNITÀ SPIRITUALI
 
-- risolto il problema per cui effettuavano l'animazione di difesa per danneggiare le macchine d'assedio statiche
+- risolto il problema per cui usavano l'animazione di difesa per danneggiare le macchine d'assedio statiche
 - risolto il problema per cui venivano considerate per la conquista di forti neutrali e accampamenti
 - risolto il problema per cui "ira di Giove" causava un aumento progressivo dell'uso di memoria durante il gioco (memory leak) e poteva anche essere lanciato sui sacerdoti stessi
 - risolto il problema per cui molti comandi non erano gestiti al click sul terreno (generavano messaggi di errore nei log)
@@ -167,11 +447,11 @@ GENERALE - VARIE
 
 - risolto il problema per cui "sete di sangue" restava attiva tra una partita e l'altra se si usciva prima della fine dell'effetto
 - risolto il problema per cui "danno espansivo" attivava l'effetto del potenziamento "ferocia" da parte di unità già morte
-- la ribellione di Boadicea: risolto il problema per cui non comparivano gli spiriti nella fortezza maledetta
+- La ribellione di Boadicea: risolto il problema per cui non comparivano gli spiriti nella fortezza maledetta
 - Annibale alle porte di Roma: livello Annibale aumentato a 15, livello elefanti aumentato a 10, percentuale potenza rinforzi di Ostia cambiata in debole 40%, normale 35% e forte 25%
-- sbarco in Africa: migliorata la dinamica della scena iniziale, migliorato il dispiegamento degli alleati numidi prima della battaglia finale
+- Sbarco in Africa: migliorata la dinamica della scena iniziale, migliorato il dispiegamento degli alleati numidi prima della battaglia finale
 - Augusto sul Nilo: rimossi tutti gli oggetti dalle navi superpotenziate, livello flotta di Augusto aumentato a 10
-- la conquista della Britannia: rimossi i punti abilità preassegnati di Agricola
+- La conquista della Britannia: rimossi i punti abilità preassegnati di Agricola
 - Rombo: bonus esperienza oggetto "???" ridotto a 100, rimossi oggetti secondari all'eroe neutrale
 ______________________________________
 
@@ -288,7 +568,7 @@ GENERALE - VARIE
 - risolto il problema per cui la tomba dell'eroe cercava di dare talismani anche a unità che li possedevano già o con l'inventario pieno
 - risolto il problema per cui non era gestito il comando di schieramento della formazione (la freccia) con unità diverse da eroi nella selezione (generava un messaggio di errore nei log)
 - risolto il problema per cui il comando di pattuglia per unità non vincolate non teneva traccia correttamente dei punti di partenza/destinazione
-- la ribellione di Boadicea: risolto il problema per cui i corvi evocati attivavano il dialogo dei druidi all'ingresso della caverna e l'imboscata allo scheletro nascosto
+- La ribellione di Boadicea: risolto il problema per cui i corvi evocati attivavano il dialogo dei druidi all'ingresso della caverna e l'imboscata allo scheletro nascosto
 - editor: aggiunto pozzo decorativo (sezione "Strutture -> Altre -> Europa") e strutture romane invernali del villaggio
 - oro del patto dei mercenari: può essere rimosso tramite doppio click se pari a 0
 - pietra sanguinaria: ricarica aumentata a 30 secondi, l'utilizzo mette in ricarica tutte le pietre sanguinarie nell'inventario
@@ -385,8 +665,8 @@ GENERALE - VARIE
 - risolto il problema per cui venivano generati fori gallici e romani con l'aspetto normale anziché invernale tramite generazione casuale con l'editor nonostante la stagione selezionata fosse "inverno"
 - migliorati ulteriormente gli assedi scriptati e i comportamenti di guardia delle avventure
 - sete di sangue: durata ridotta a 30 secondi, bonus attacco aumentato a 6 ma solo in mischia
-- sbarco in Africa: risolto il problema per cui i soldati di Syphax appena resi alleati conquistavano istantaneamente Utica se era in corso il comando di conquista
-- la ribellione di Boadicea: risolto il problema per cui i Trinovanti appena resi alleati conquistavano istantaneamente la fortezza degli Iceni se era in corso il comando di conquista (causando la sconfitta del giocatore)
+- Sbarco in Africa: risolto il problema per cui i soldati di Syphax appena resi alleati conquistavano istantaneamente Utica se era in corso il comando di conquista
+- La ribellione di Boadicea: risolto il problema per cui i Trinovanti appena resi alleati conquistavano istantaneamente la fortezza degli Iceni se era in corso il comando di conquista (causando la sconfitta del giocatore)
 - Augusto sul Nilo: risolto il problema per cui Marco Antonio non aveva oggetti, risolto l'exploit per cui era possibile attirare lui e Cleopatra lontano da Alessandria senza che i loro eserciti li seguissero
 - unità di rifornimento su terra: spostato punto di uscita dai porti in direzione opposta rispetto alle imbarcazioni, aggiunta angolazione casuale per ridurre il rischio che rimangano incastrate nelle strutture
 - villaggi: tempo di frequenza donazione viveri a unità vicine aumentato a 3 secondi
@@ -674,8 +954,8 @@ Anche il reclutamento di nuovi eroi è stato semplificato grazie all'abilità "s
 - fortuna divina: costo ridotto a 1500 oro, probabilità ridotta a 15%
 - tutto per tutto: nuovo potenziamento ricercabile nella taverna, costo 4000 oro, tempo di ricerca 5 secondi, aggiunge 40 popolazione, probabilità 35% di ottenere 10000 oro (ripetibile con una ricarica di 3 minuti)
 - invoca spirito: costo ridotto a 1500 oro
-- evoca lupo: sostituito con "evoca corvo"
-- evoca corvo: nuovo potenziamento ricercabile nel tempio di Thor, costo 800 oro, i druidi possono sacrificarsi per trasformarsi in corvi
+- invoca lupo: sostituito con "evoca corvo"
+- invoca corvo: nuovo potenziamento ricercabile nel tempio di Thor, costo 800 oro, i druidi possono sacrificarsi per trasformarsi in corvi
 - occultamento di massa: nuovo potenziamento ricercabile nel tempio di Thor, costo 2000 oro, i druidi usano automaticamente "occultamento" sulle unità alleate vicine (solo stesso giocatore)
 
 
@@ -750,9 +1030,9 @@ Un ultimo aspetto importante è che la valchiria ora è l'unità anti-arciere pi
 - compra viveri: costo ridotto a 400 oro
 - commercio di viveri: costo cambiato in 2000 viveri, raccoglie 1000 oro nella fortezza
 - benedizione: costo ridotto a 1500 oro
-- evoca lupo: costo aumentato a 800 oro
-- evoca aquila: sostituito con "evoca cervo"
-- evoca cervo: nuovo potenziamento ricercabile nel tempio di Neptus, costo 800 oro, le maghe possono sacrificarsi per trasformarsi in cervi
+- invoca lupo: costo aumentato a 800 oro
+- invoca aquila: sostituito con "evoca cervo"
+- invoca cervo: nuovo potenziamento ricercabile nel tempio di Neptus, costo 800 oro, le maghe possono sacrificarsi per trasformarsi in cervi
 
 
 GALLIA
@@ -795,7 +1075,7 @@ Tuttavia, la vera novità consiste nella possibilità di reclutare Keltill e Lar
 - cintura di forza: costo aumentato a 1000 oro
 - amuleto di erbe: nuovo potenziamento ricercabile nella taverna, costo 1000 oro, i nuovi guerrieri ricevono l'"amuleto di erbe" (+30 vita)
 - invoca spirito: costo ridotto a 1500 oro
-- evoca aquila: costo aumentato a 800 oro
+- invoca aquila: costo aumentato a 800 oro
 - rituale della reincarnazione: nuovo potenziamento ricercabile nella capanna dei druidi, costo 1500 oro, i druidi che muoiono (uccisi o tramite sacrificio rigenerante) si trasformano in orsi o cinghiali dello stesso livello
 
 
@@ -931,7 +1211,7 @@ Anche l'eroe è diventato migliore, gli sono state aggiunte alcune statistiche p
 - invoca la protezione di Apollo: durata aumentata a 2 minuti, soglia danneggiamento porte ridotta a quando sono da riparare, rimosso il vincolo dei nemici vicini, richiedibile una volta per ogni fortezza per ogni giocatore
 - statua di Zeus: costo aumentato a 2500 oro, soglia salute aumentata a 20%
 - addestramento forzato: sostituito con "recluta sentinelle"
-- recluta sentinelle: nuovo potenziamento ricercabile nel foro, costo 1000 oro, aggiunge 10 sentinelle sulle mura
+- assolda sentinelle: nuovo potenziamento ricercabile nel foro, costo 1000 oro, aggiunge 10 sentinelle sulle mura
 
 
 CARTAGINE
@@ -1690,6 +1970,7 @@ DA INVESTIGARE PIÙ A FONDO
 
 NON RISOLVIBILI
 - la funzione "Erase" fa partire gli effetti legati alla morte delle unità (come "poemi epici") e fa aumentare il contatore di unità perse (le sentinelle che rientrano nelle torri sono la causa principale)
+- la funzione "Mutate" di unità militari (es. con "maestro teutonico") porta a valori completamente sballati per il contatore del numero massimo di unità
 - la funzione "Disease" genera dei memory leak se l'unità avvelenata entra in una struttura ed è ancora viva e avvelenata alla chiusura del gioco
 - il foro germanico produce oro nella stessa quantità di viveri se il popolo del proprietario all'inizio della partita non è Germania
 - il cambio di fattore velocità per un eroe funziona solo in fase di combattimento e non di movimento (problema delle funzioni "FormSetupAndMoveTo" e "FormKeepMoving")
